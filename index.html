@@ -290,6 +290,46 @@ td.pk{font-size:13px;color:var(--soft);min-width:9ch}
   .line{grid-template-columns:minmax(0,1fr) repeat(3,62px);gap:0 6px}
   .deal .gets{font-size:17px}
 }
+/* Constitution */
+.cx-search{position:relative;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--ink-line);padding:16px;margin-bottom:22px}
+.cx-search label{display:block;font:800 11px/1 var(--body);letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.cx-row{display:flex;gap:8px}
+.cx-row input{flex:1;min-width:0;font:500 16px/1.3 var(--body);color:var(--fg);background:var(--bg);border:1.5px solid var(--ink-line);border-radius:4px;padding:11px 12px}
+.cx-row input:focus{outline:2px solid var(--red);outline-offset:1px}
+.cx-row button{flex:none;font:800 12px/1 var(--body);letter-spacing:2px;text-transform:uppercase;background:var(--fg);color:var(--bg);border:0;border-radius:4px;padding:0 16px;cursor:pointer}
+.cx-row button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.cx-ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.cx-ex button{font:600 13px/1.2 var(--body);color:var(--soft);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:5px 11px;cursor:pointer;text-align:left}
+.cx-ex button:hover,.cx-ex button:focus-visible{border-color:var(--red);color:var(--fg);outline:none}
+.cx-res{margin-top:14px}
+.cx-res:empty{display:none}
+.cx-note{font-size:14px;color:var(--soft);margin:0 0 10px}
+.cx-hit{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--red);padding:10px 12px;margin-top:8px;cursor:pointer}
+.cx-hit:hover,.cx-hit:focus-visible{border-color:var(--red);outline:none}
+.cx-hit.top{border-left-width:6px}
+.cx-hit small{display:block;font:800 10.5px/1.3 var(--body);letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+.cx-hit span{display:block;font-size:15px;line-height:1.5;color:var(--fg)}
+.cx-hit .ctx{font-size:13px;color:var(--soft);margin-top:4px}
+.cx-hit mark,.cx-doc mark{background:color-mix(in srgb,var(--gold) 30%,transparent);color:inherit;padding:0 1px}
+.cx-toc{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 6px;padding:0;list-style:none;font-size:13px}
+.cx-toc a{text-decoration:none;color:var(--soft)}
+.cx-toc a b{font-family:var(--mono);color:var(--red);margin-right:4px}
+.cx-toc a:hover{color:var(--red)}
+.cx-doc{max-width:74ch}
+.cx-art{padding-top:22px;scroll-margin-top:16px}
+.cx-art h2{display:flex;gap:12px;align-items:baseline;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid var(--ink-line);font-family:var(--display);font-weight:400;font-size:24px;line-height:1.15}
+.cx-art h2 .rn{font-family:var(--mono);font-size:15px;color:var(--red);flex:none}
+.cx-art h3{margin:16px 0 6px;font-size:18px}
+.cx-art ul{margin:0;padding-left:22px}
+.cx-art ul ul{margin-top:6px;padding-left:20px;list-style:circle}
+.cx-art li{margin:0 0 8px;color:var(--soft);font-size:16px;line-height:1.55;scroll-margin-top:90px;border-radius:3px;transition:background-color .6s}
+.cx-art li::marker{color:var(--red)}
+.cx-art blockquote{margin:0 0 10px;padding:10px 14px;border-left:4px solid var(--red);background:var(--tint);font-style:italic;color:var(--fg)}
+.cx-art .flash{background:color-mix(in srgb,var(--gold) 28%,transparent);color:var(--fg)}
+.cx-src{margin-top:24px;font-size:13px;color:var(--dim)}
+.cx-src a{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){.cx-art li{transition:none}}
+@media (max-width:520px){.cx-row{flex-direction:column}.cx-row button{padding:12px}}
 /* Trade History */
 .dl-bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:end;margin-bottom:18px}
 .dl-bar label{display:flex;flex-direction:column;gap:4px;font:800 11px/1 var(--body);letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
@@ -335,6 +375,7 @@ td.pk{font-size:13px;color:var(--soft);min-width:9ch}
       <a href="#hof">Hall of Fame</a>
       <a href="#rip">R.I.P.</a>
       <a href="#lines">Sportsbook</a>
+      <a href="#constitution">Constitution</a>
     </nav>
   </div>
 </header>
@@ -364,6 +405,7 @@ td.pk{font-size:13px;color:var(--soft);min-width:9ch}
   <section class="page" id="p-commish" hidden></section>
   <section class="page" id="p-rip" hidden></section>
   <section class="page" id="p-dynasty" hidden></section>
+  <section class="page" id="p-constitution" hidden></section>
 </main>
 
 <footer><div class="wrap"><span>Bullshitting with the Buttlicker · Gentleman's Dynasty on Sleeper</span><span>Rumors are made up. Stats are real. Lines are for entertainment.</span></div></footer>
@@ -603,7 +645,117 @@ td.pk{font-size:13px;color:var(--soft);min-width:9ch}
     document.getElementById("dlM").onchange=function(){box.setAttribute("data-m",this.value);dlShow=40;renderDeals();};
     var mb=document.getElementById("dlMore"); if(mb) mb.onclick=function(){dlShow+=40;renderDeals();};
   }
-  var pages=["home","recap","rankings","teams","team","rumors","trades","deals","history","lines","story","opinion","col","payouts","hof","commish","rip","dynasty"];
+  /* ---------- Constitution ---------- */
+  var CX=null, CXI=null;
+  var CX_STOP="a an the of to for in on at by is are was be been it its this that what whats what's which who whom how when where why do does did can could should would will shall i me my we our you your he his they their there here if or and but so as with about from into than then any all rule rules league leagues s regard regarding happen happens get gets got say says said tell much many make makes made work works".split(" ");
+  var CX_SYN=[
+    "score scoring point points ppr premium kickoff kick return returns punt punts touchdown td tds yard yardage kicker defense dst fumble interception bonus stat stats reception catch",
+    "fee fees money pay paid payment payout payouts prize prizes venmo cost dues buyin entry owe cash treasurer late winnings win wins winner receive",
+    "trade trades trading deal deals veto vetoes vetoed swap deadline withdrawn",
+    "waiver waivers faab pickup pickups claim claims bid free agent agents add adds transaction transactions",
+    "injured injury injuries ir out doubtful inactive questionable start started starting lineup lineups fine fined",
+    "taxi squad stash",
+    "draft drafts drafting pick picks rookie rookies order snake linear selection selections clock",
+    "playoff playoffs postseason bracket brackets bye byes seed seeding consolation championship champion",
+    "tiebreak tiebreaker tie ties seeding seed record against",
+    "collusion collude cheat cheating tank tanking loan loaning",
+    "inactivity inactive absent vacation busy away ghost quit abandon rafi coowner removed",
+    "chat banter trash talk group",
+    "change changes amend amendment vote votes voting majority offseason",
+    "fine fines penalty penalties punish misconduct conduct",
+    "roster rosters starter starters superflex flex qb rb wr te bench position positions spot spots size",
+    "replace replacement replacing leave leaving departure departures depart owner owners"
+  ];
+  function cxStem(w){w=w.toLowerCase().replace(/[’']s$/,"").replace(/[^a-z0-9$]/g,"");if(w.length>4&&/ies$/.test(w))return w.slice(0,-3)+"y";if(w.length>4&&/(ches|shes|sses|xes)$/.test(w))return w.slice(0,-2);if(w.length>3&&/s$/.test(w)&&!/ss$/.test(w))return w.slice(0,-1);if(w.length>5&&/ing$/.test(w))return w.slice(0,-3);if(w.length>4&&/ed$/.test(w))return w.slice(0,-2);return w;}
+  function cxTok(s){return String(s).toLowerCase().replace(/kick-?off/g,"kickoff").replace(/co-owner/g,"coowner").split(/[^a-z0-9$’']+/).filter(Boolean);}
+  var CX_SYNMAP=null;
+  function cxSynMap(){if(CX_SYNMAP)return CX_SYNMAP;CX_SYNMAP={};CX_SYN.forEach(function(g){var ws=g.split(" ").map(cxStem);ws.forEach(function(w){(CX_SYNMAP[w]=CX_SYNMAP[w]||[]).push(ws);});});return CX_SYNMAP;}
+  function cxIndex(){
+    if(CXI) return CXI; CXI=[];
+    CX.articles.forEach(function(a,ai){
+      var push=function(text,ctx,parent){var e={id:"cx-"+ai+"-"+CXI.length,text:text,art:a.n+". "+a.t,ctx:ctx||"",parent:parent||null,tok:{},atok:{}};CXI.push(e);return e;};
+      var walk=function(list,ctx,st){list.forEach(function(it){if(it.q){push(it.q,ctx).quote=true;st.last=null;return;} var e=push(it.b,ctx,(it.l&&st.last)?st.last.text:null); if(!it.l) st.last=e;});};
+      var top={last:null};
+      a.blocks.forEach(function(b){ if(b.h) walk(b.items,b.h,{last:null}); else walk([b],"",top); });
+    });
+    var df={};
+    CXI.forEach(function(e){cxTok(e.text).concat(cxTok(e.ctx)).concat(e.parent?cxTok(e.parent):[]).forEach(function(w){e.tok[cxStem(w)]=1;});cxTok(e.art).forEach(function(w){e.atok[cxStem(w)]=1;});Object.keys(e.tok).forEach(function(w){df[w]=(df[w]||0)+1;});});
+    CXI.df=df; return CXI;
+  }
+  function cxSearch(q){
+    var idx=cxIndex(), N=idx.length, syn=cxSynMap();
+    var orig=cxTok(q).map(cxStem).filter(function(w){return w&&CX_STOP.indexOf(w)<0;});
+    if(!orig.length) return {orig:[],hits:[]};
+    var terms={}, groups={};
+    orig.forEach(function(w){terms[w]=2;var g={};g[w]=1;(syn[w]||[]).forEach(function(gr){gr.forEach(function(x){g[x]=1;if(!terms[x])terms[x]=1;});});groups[w]=Object.keys(g);});
+    var idf=function(t){return Math.log((N+1)/((idx.df[t]||0)+1))+1;};
+    var hits=idx.map(function(e){var sc=0,direct=0;
+      Object.keys(groups).forEach(function(w){
+        if(e.tok[w]){sc+=2*idf(w);direct++;return;}
+        var best=0;groups[w].forEach(function(x){if(x!==w&&e.tok[x])best=Math.max(best,idf(x));});
+        if(best){sc+=best;return;}
+        if(e.atok[w]) sc+=idf(w)*.5;
+      });
+      sc*=(0.6+0.4*direct/Object.keys(groups).length);
+      if(e.quote) sc*=.6;
+      return {e:e,sc:sc,direct:direct};})
+      .filter(function(h){return h.sc>0;}).sort(function(a,b){return b.sc-a.sc||b.direct-a.direct;});
+    // a sub-rule that scores as well as its parent rule replaces it (its card shows the parent too)
+    hits.slice().forEach(function(h){if(!h.e.parent)return;var pi=-1;hits.forEach(function(x,i){if(x.e.text===h.e.parent&&x.e.art===h.e.art)pi=i;});var ci=hits.indexOf(h);
+      if(pi>=0&&pi<ci&&h.sc>=hits[pi].sc-1e-6){hits.splice(ci,1);hits.splice(pi,1,h);}});
+    return {orig:orig,terms:terms,hits:hits.slice(0,6)};
+  }
+  function cxHi(text,terms){var t=esc(text);return t.replace(/[A-Za-z0-9$’']+/g,function(w){var s=cxStem(w.toLowerCase().replace(/^kick-?off$/,"kickoff"));return terms&&terms[s]?"<mark>"+w+"</mark>":w;});}
+  function constitution(){
+    if(!CX) return '<div class="sec">'+head("League Constitution")+'<p class="stamp">Loading the bylaws…</p></div>';
+    var ex=["What's the rule for a kickoff return?","What happens if I start an injured player?","How do trade vetoes work?","When is the trade deadline?","How many teams make the playoffs?","What does the champion win?","How does the rookie draft order work?","What if I go on vacation?"];
+    var h='<div class="sec">'+head(CX.title,"The league constitution, word for word. Search it or scroll it.")+
+      '<form class="cx-search" id="cxForm" role="search"><label for="cxQ">Ask the bylaws</label><div class="cx-row"><input id="cxQ" type="search" autocomplete="off" placeholder="e.g. what\'s the league rule for a kickoff return?"><button type="submit">Search</button></div>'+
+      '<div class="cx-ex">'+ex.map(function(x){return '<button type="button" data-q="'+esc(x)+'">'+esc(x)+'</button>';}).join("")+'</div><div class="cx-res" id="cxRes" aria-live="polite"></div></form>';
+    h+='<ul class="cx-toc">'+CX.articles.map(function(a,i){return '<li><a href="#constitution" data-jump="cxa-'+i+'"><b>'+esc(a.n)+'</b>'+esc(a.t)+'</a></li>';}).join("")+'</ul>';
+    var idx=cxIndex(), k=0;
+    h+='<div class="cx-doc">'+CX.articles.map(function(a,ai){
+      var out='<section class="cx-art" id="cxa-'+ai+'"><h2><span class="rn">'+esc(a.n)+'.</span>'+esc(a.t)+'</h2>';
+      var list=function(items){
+        var o="",inUl=false,inSub=false,liOpen=false;
+        var closeSub=function(){if(inSub){o+="</ul>";inSub=false;}};
+        var closeLi=function(){closeSub();if(liOpen){o+="</li>";liOpen=false;}};
+        var closeUl=function(){closeLi();if(inUl){o+="</ul>";inUl=false;}};
+        items.forEach(function(it){var e=idx[k++];
+          if(it.q){closeUl();o+='<blockquote id="'+e.id+'">'+esc(it.q)+'</blockquote>';return;}
+          if(!inUl){o+="<ul>";inUl=true;}
+          if(!it.l){closeLi();o+='<li id="'+e.id+'">'+esc(it.b);liOpen=true;}
+          else{if(!liOpen){o+="<li>";liOpen=true;}if(!inSub){o+="<ul>";inSub=true;}o+='<li id="'+e.id+'">'+esc(it.b)+'</li>';}
+        });
+        closeUl();return o;};
+      var tops=[];a.blocks.forEach(function(b){if(b.h){if(tops.length){out+=list(tops);tops=[];}out+='<h3>'+esc(b.h)+'</h3>'+list(b.items);}else tops.push(b);});
+      if(tops.length) out+=list(tops);
+      return out+'</section>';}).join("")+'</div>';
+    h+='<p class="cx-src">Source: <a href="'+esc(CX.source)+'" target="_blank" rel="noopener">the league bylaws in Google Docs</a>. If the two ever disagree, the Google Doc wins.</p></div>';
+    return h;
+  }
+  function cxJump(id){var el=document.getElementById(id);if(!el)return;el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});if(el.tagName!=="SECTION"){el.classList.add("flash");setTimeout(function(){el.classList.remove("flash");},2200);}}
+  function cxRun(q){
+    var box=document.getElementById("cxRes"); if(!box) return;
+    if(!q.trim()){box.innerHTML="";return;}
+    var r=cxSearch(q);
+    if(!r.hits.length){box.innerHTML='<p class="cx-note">Nothing in the bylaws matches that. Try different words, like “waivers”, “veto” or “playoffs”.</p>';return;}
+    var top=r.hits[0], note="";
+    if(!top.direct) note='<p class="cx-note">The bylaws don\'t mention that directly. This is the closest rule:</p>';
+    var card=function(h,i){return '<button type="button" class="cx-hit'+(i===0?' top':'')+'" data-go="'+h.e.id+'"><small>Article '+esc(h.e.art)+(h.e.ctx?' · '+esc(h.e.ctx):'')+'</small>'+(h.e.parent?'<span class="ctx">'+cxHi(h.e.parent,r.terms)+'</span>':'')+'<span>'+cxHi(h.e.text,r.terms)+'</span></button>';};
+    var best=r.hits[0].sc, rest=r.hits.slice(1).filter(function(h){return h.sc>=best*0.35;}).slice(0,4);
+    box.innerHTML=note+card(top,0)+(rest.length?'<p class="cx-note" style="margin-top:12px">Also relevant:</p>'+rest.map(card).join(""):"");
+  }
+  function initConst(){
+    if(!CX){fetch("constitution.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(c){CX=c;route();}).catch(function(){var el=document.getElementById("p-constitution");if(el)el.innerHTML='<div class="sec"><p class="stamp">Couldn\'t load the constitution. Refresh the page to try again.</p></div>';});return;}
+    var f=document.getElementById("cxForm"),q=document.getElementById("cxQ"),t=null;
+    f.addEventListener("submit",function(e){e.preventDefault();cxRun(q.value);});
+    q.addEventListener("input",function(){clearTimeout(t);t=setTimeout(function(){cxRun(q.value);},180);});
+    f.querySelectorAll(".cx-ex button").forEach(function(b){b.addEventListener("click",function(){q.value=b.getAttribute("data-q");cxRun(q.value);});});
+    document.getElementById("cxRes").addEventListener("click",function(e){var b=e.target.closest("[data-go]");if(b)cxJump(b.getAttribute("data-go"));});
+    document.querySelectorAll(".cx-toc a").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();cxJump(a.getAttribute("data-jump"));});});
+  }
+  var pages=["home","recap","rankings","teams","team","rumors","trades","deals","history","lines","story","opinion","col","payouts","hof","commish","rip","dynasty","constitution"];
   function route(){
     if(!D) return;
     var h=(location.hash||"#home").slice(1), view=h, arg=null;
@@ -612,8 +764,8 @@ td.pk{font-size:13px;color:var(--soft);min-width:9ch}
     else if(h.indexOf("col-")===0){view="col";arg=h.slice(4);}
     if(view==="history") view="hof";
     if(pages.indexOf(view)<0) view="home";
-    var html={home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,trades:trades,deals:deals,history:history,lines:lines,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:commish,rip:ring,dynasty:dynasty}[view]();
-    pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){ el.innerHTML=html; try{ mark(el); }catch(e){} if(p==="deals") loadDeals(); }});
+    var html={home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,trades:trades,deals:deals,history:history,lines:lines,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:commish,rip:ring,dynasty:dynasty,constitution:constitution}[view]();
+    pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){ el.innerHTML=html; if(p!=="constitution"){ try{ mark(el); }catch(e){} } if(p==="deals") loadDeals(); if(p==="constitution") initConst(); }});
     var navKey=view==="team"?"teams":view==="story"?"home":view==="col"?"opinion":view;
     document.querySelectorAll("#nav a").forEach(function(a){if(a.getAttribute("href")==="#"+navKey) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");});
     window.scrollTo(0,0);
