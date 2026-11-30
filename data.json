@@ -1,5 +1,5 @@
 {
- "updated": "Sunday, Nov 29, 2026 · 7:55 PM ET",
+ "updated": "Sunday, Nov 29, 2026 · 8:10 PM ET",
  "week": 12,
  "ticker": [
   [
@@ -41,6 +41,12 @@
  ],
  "wire": [
   {
+   "h": "Denzel Boston listed Out before Sunday night",
+   "t": "Sleeper moved Denzel Boston to Out ahead of Raiders at Browns. He's in the StrngeJhnsonHurtsmyBoutte lineup, and the only Cleveland player on the bench is Shedeur Sanders, a quarterback who can't play wide receiver. That's two zeros in Bill_Buttlicker's lineup this week, and the deficit to Dude, Your Getting a Dell stays at 14.30 with nothing coming back.",
+   "src": "League matchups",
+   "url": "https://sleeper.com/leagues/1312534094717943808"
+  },
+  {
    "h": "Rhamondre Stevenson's four touchdowns put the 0‑11 team in front",
    "t": "Rhamondre Stevenson ran for 109 yards and three touchdowns and caught another in New England's 35-10 win over the Chargers. That's 41.0 for Dude, Your Getting a Dell, which leads StrngeJhnsonHurtsmyBoutte 98.24 to 83.94 with Tre Tucker and Mike Washington Jr. left tonight.",
    "src": "NFL.com",
@@ -81,12 +87,6 @@
    "t": "LigmaBrocksAndLoveMyPenix beat Bourbon Lover 118.36 to 108.78; both teams are done. Rome Odunze (25.2), Mac Jones (23.3) and Ollie Gordon II (17.3) scored on the bench. Catfan94 is 11‑1.",
    "src": "League matchups",
    "url": "https://sleeper.com/leagues/1312534094717943808"
-  },
-  {
-   "h": "Parker Washington started. Parker Washington was out.",
-   "t": "Parker Washington (shoulder) was ruled out Friday and stayed in the StrngeJhnsonHurtsmyBoutte lineup for a zero. Devaughn Vele scored 10.7 on the bench, which still wouldn't have been enough.",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-justin-herbert-concussion-ruled-out-parker-washington-shoulder-bhayshul-tuten-anklefoot-out-for-sunday-233228652.html"
   }
  ],
  "stories": [
@@ -94,9 +94,9 @@
    "id": "sun-dell",
    "kicker": "Sunday Results",
    "title": "Dude, Your Getting a Dell is about to win a game, and it's against me",
-   "dek": "Rhamondre Stevenson scored 41.0. Parker Washington scored zero, from my lineup, because I never took him out.",
+   "dek": "Rhamondre Stevenson scored 41.0. Parker Washington scored zero, and Denzel Boston was just listed Out, both from my lineup.",
    "body": [
-    "Here it is. Dude, Your Getting a Dell leads StrngeJhnsonHurtsmyBoutte 98.24 to 83.94 going into Sunday night, and the 0‑11 team still has Tre Tucker and Mike Washington Jr. in Cleveland. I have Denzel Boston, who's Questionable. The model makes it Dude, Your Getting a Dell by 19.74, 74 percent. Br0phy is about to get his first win of the season, and he's getting it from me.",
+    "Here it is. Dude, Your Getting a Dell leads StrngeJhnsonHurtsmyBoutte 98.24 to 83.94 going into Sunday night, and the 0‑11 team still has Tre Tucker and Mike Washington Jr. in Cleveland. I had Denzel Boston, and Sleeper just moved him to Out, so I have nobody. The model makes it Dude, Your Getting a Dell by 27.75, 81 percent. Br0phy is about to get his first win of the season, and he's getting it from me.",
     "Rhamondre Stevenson did most of it: 109 rushing yards, three rushing touchdowns and a receiving one in New England's 35-10 win over the Chargers. That's 41.0 points. Jacoby Brissett added 19.44, Deebo Samuel Sr. 14.9, Stefon Diggs 11.6.",
     "And me. Parker Washington was ruled out Friday. I wrote about it Saturday. I wrote about it again this morning, on this site, which I run. He stayed in the lineup and scored zero. Devaughn Vele scored 10.7 on the bench. Jacory Croskey-Merritt scored 15.2 on the bench. Makai Lemon scored 13.6 on the bench. I left 81.6 points sitting there.",
     "For the record, Vele in Washington's spot only gets me to 94.64, and the projection still says I lose by about 9. So it wasn't the swap that lost this. It was the swap that would have made it look like I tried. I'm 3‑8, about to be 3‑9, and I own 12 first-round picks over the next three drafts. Use them on someone who can set a lineup."
@@ -714,7 +714,7 @@
    ],
    "body": [
     "Parker Washington is out and still in the lineup. Devaughn Vele is on the bench. 24.5 points from Makai Lemon and Konata Mumpfield on the bench already. 12 first-round picks over the next three drafts.",
-    "Sunday: Parker Washington (out) is still in my lineup and Denzel Boston is Questionable. 10.5-point dog to the 0‑11 team; Devaughn Vele in makes it a coin flip. 12 first-round picks over the next three drafts.",
+    "Sunday night: Parker Washington (out) scored zero in my lineup and Denzel Boston is now listed Out. Down 14.30 to the 0‑11 team with nobody left. 12 first-round picks over the next three drafts.",
     "Sunday night: Parker Washington (out) started and scored zero. Chris Rodriguez Jr. 21.8, Tyler Allgeier 19.6. 81.6 on the bench. Down 14.30 to the 0‑11 team."
    ]
   },
@@ -966,10 +966,10 @@
   {
    "fav": "Dude, Your Getting a Dell",
    "dog": "StrngeJhnsonHurtsmyBoutte",
-   "spread": "-19.5",
+   "spread": "-27.8",
    "total": "207.7",
-   "note": "Dude, Your Getting a Dell leads 98.24 to 83.94 with Tre Tucker and Mike Washington Jr. tonight. StrngeJhnsonHurtsmyBoutte has Denzel Boston (Questionable). Model says 19.74. Parker Washington's zero stayed in the lineup.",
-   "prob": 74
+   "note": "Dude, Your Getting a Dell leads 98.24 to 83.94 with Tre Tucker and Mike Washington Jr. tonight. Sleeper now lists Denzel Boston as Out, so StrngeJhnsonHurtsmyBoutte has nobody left. Model says 27.75. Parker Washington's zero stayed in the lineup, and now Boston's will too.",
+   "prob": 81
   },
   {
    "fav": "I Chase Brown Kids",
