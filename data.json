@@ -47,6 +47,12 @@
    "url": "https://sleeper.com/leagues/1312534094717943808"
   },
   {
+   "h": "Clinching scenarios are set for Week 14",
+   "t": "Clinched: LigmaBrocksAndLoveMyPenix and Hold My DK (byes), Catfan94’s Farm Team (3 seed), Kraft for Cash. The Champ and Jefferson’s Reserve each clinch with a win or an Asian Jim loss. Asian Jim needs a win, a loss above it and a 148.20-point swing on Jefferson’s Reserve.",
+   "src": "League standings",
+   "url": "https://sleeper.com/leagues/1312534094717943808"
+  },
+  {
    "h": "Seahawks 36, Cowboys 10; Charbonnet runs for 111",
    "t": "Zach Charbonnet had 111 yards and two touchdowns on 23 carries (27.0 for StrngeJhnsonHurtsmyBoutte). Emanuel Wilson added 87 yards and scored 13.2 on the Jefferson’s Reserve bench. Prescott threw two interceptions and lost a fumble; Jaxon Smith-Njigba was held to two catches for 32 yards.",
    "src": "NFL.com",
@@ -77,12 +83,6 @@
    "url": "https://www.fantasypros.com/nfl/news/624999/tee-higgins-hamstring-status-uncertain-week-14.php"
   },
   {
-   "h": "Gibbs day-to-day with a low-ankle sprain",
-   "t": "Jahmyr Gibbs is day-to-day with a low-ankle sprain before Detroit hosts Tennessee. He averages 30.78 for LigmaBrocksAndLoveMyPenix, which plays Dude, Your Getting a Dell and is favored by 97.7 anyway.",
-   "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-14-latest-news-updates-for-jahmyr-gibbs-jayden-daniels-more-players-for-fantasy-football-183703976.html"
-  },
-  {
    "h": "Seven lineups start a player on bye",
    "t": "Arizona and Dallas are on bye in Week 14. Still starting as of this morning: CeeDee Lamb (Kraft for Cash), George Pickens (LigmaBrocksAndLoveMyPenix), Javonte Williams (I Chase Brown Kids), Dak Prescott (Bourbon Lover), Trey McBride (Asian Jim), Kedon Slovis (Dude, Your Getting a Dell) and Tyler Allgeier (StrngeJhnsonHurtsmyBoutte).",
    "src": "League matchups",
@@ -104,15 +104,20 @@
    ]
   },
   {
-   "id": "tue-picture",
-   "kicker": "Playoff Picture",
-   "title": "One week left: five spots taken, one door barely open",
-   "dek": "LigmaBrocksAndLoveMyPenix and Hold My DK have the byes. The Champ and Kraft for Cash are separated by 6.72 points for. Asian Jim needs a miracle with a practice-squad quarterback.",
+   "id": "tue-clinch",
+   "kicker": "Clinching Scenarios",
+   "title": "Clinching scenarios: five teams are in, and Week 14 settles the seeds and the last spot",
+   "dek": "LigmaBrocksAndLoveMyPenix and Hold My DK have byes. Catfan94’s Farm Team is the 3 seed. Kraft for Cash is in. The Champ and Jefferson’s Reserve each clinch with a win. Asian Jim needs a win, help and a 148.20-point swing.",
    "body": [
-    "Six teams make it and the top two get first-round byes. LigmaBrocksAndLoveMyPenix and Hold My DK are both 12‑1 and both have byes locked. Catfan94 leads TheMoneyTeam2302 by 132.50 points for for the top seed, so Hold My DK needs to win while Dude, Your Getting a Dell beats LigmaBrocksAndLoveMyPenix, or finish with the same record and outscore it by more than 132.50 this week.",
-    "Catfan94’s Farm Team is locked into the 3 seed at 10‑3. Kraft for Cash is 8‑5 and clinched. The Champ is 7‑6 with 1785.30 points for, 6.72 behind Kraft for Cash's 1792.02. If The Champ beats OBJAY and Kraft for Cash loses to me, they're both 8‑6 and points for decides the 4 and 5 seeds.",
-    "Jefferson’s Reserve is 7‑6 with 1608.24 points for. Asian Jim is 6‑7 with 1460.04. For Asian Jim to get in, it has to beat I Chase Brown Kids, The Champ and Jefferson’s Reserve both have to lose, and Asian Jim has to outscore Jefferson’s Reserve by 148.20 this week. Asian Jim is a 13.1-point underdog with Trey McBride on bye and Daniel Jones still starting.",
-    "I Chase Brown Kids, OBJAY, Bourbon Lover, me and Dude, Your Getting a Dell are done. Week 15 as it stands: Catfan94’s Farm Team vs Jefferson’s Reserve and Kraft for Cash vs The Champ."
+    "How it works, per the bylaws: six teams make the playoffs starting Week 15, and the top two seeds get first-round byes. Ties are broken by points for, then points against. Week 15 is 3 vs 6 and 4 vs 5. We ran every Week 14 outcome. Here's what each team needs.",
+    "LigmaBrocksAndLoveMyPenix (12‑1), CLINCHED: first-round bye. Locks the 1 seed with a win over Dude, Your Getting a Dell or a Hold My DK loss. If both win or both lose, it keeps the 1 seed unless Hold My DK outscores it by more than 132.50 this week.",
+    "Hold My DK (12‑1), CLINCHED: first-round bye. Gets the 1 seed if it beats Jefferson’s Reserve and LigmaBrocksAndLoveMyPenix loses to Dude, Your Getting a Dell. If both teams win or both lose, Hold My DK needs to outscore LigmaBrocksAndLoveMyPenix by more than 132.50. Otherwise it's the 2 seed.",
+    "Catfan94’s Farm Team (10‑3), CLINCHED: 3 seed. Nobody below it can reach 10 wins, and it can't catch two 12‑1 teams. Week 14 against Bourbon Lover is a scrimmage.",
+    "Kraft for Cash (8‑5), CLINCHED: playoff spot. Locks the 4 seed by beating me or with a loss by The Champ. If Kraft for Cash loses and The Champ wins, they're both 8‑6 and The Champ takes the 4 seed by outscoring Kraft for Cash by more than 6.72. If Jefferson’s Reserve also beats Hold My DK, it's a three-way tie at 8‑6, and Jefferson’s Reserve would need to outscore Kraft for Cash by more than 183.78 to pass it. Worst case is the 6 seed.",
+    "The Champ (7‑6), CLINCHES with a win over OBJAY or an Asian Jim loss. If The Champ loses and Asian Jim wins, Asian Jim passes it only by outscoring The Champ by more than 325.26, so the spot is all but locked. Can finish anywhere from 4 to 7.",
+    "Jefferson’s Reserve (7‑6), CLINCHES with a win over Hold My DK or an Asian Jim loss. It's out only if it loses, Asian Jim beats I Chase Brown Kids, and Asian Jim outscores Jefferson’s Reserve by more than 148.20 this week. Can finish anywhere from 4 to 7.",
+    "Asian Jim (6‑7), ALIVE. Needs all three: beat I Chase Brown Kids, have Jefferson’s Reserve or The Champ lose, and outscore that team by more than 148.20 (Jefferson’s Reserve) or 325.26 (The Champ). Asian Jim's best score this season is 145.68.",
+    "ELIMINATED: I Chase Brown Kids, OBJAY, Bourbon Lover, StrngeJhnsonHurtsmyBoutte and Dude, Your Getting a Dell."
    ]
   },
   {
@@ -348,7 +353,7 @@
    "own": "Catfan94",
    "rec": "12‑1",
    "ap": "122-21",
-   "take": "173.54, nine straight wins, a bye locked, and Saquon Barkley scored 25.3 on the bench. Favored by 97.7 in Week 14."
+   "take": "Clinched a first-round bye. 173.54, nine straight wins, and Saquon Barkley scored 25.3 on the bench. Favored by 97.7 in Week 14."
   },
   {
    "rk": 2,
@@ -357,7 +362,7 @@
    "own": "TheMoneyTeam2302",
    "rec": "12‑1",
    "ap": "115-28",
-   "take": "Survived OBJAY by 5.78 to get to 12‑1. Needs help to pass LigmaBrocksAndLoveMyPenix for the 1 seed; 132.50 points for behind."
+   "take": "Clinched a first-round bye. Survived OBJAY by 5.78 to get to 12‑1. Needs help to pass LigmaBrocksAndLoveMyPenix for the 1 seed; 132.50 points for behind."
   },
   {
    "rk": 3,
@@ -366,7 +371,7 @@
    "own": "jrsmith1391",
    "rec": "10‑3",
    "ap": "111-32",
-   "take": "Six straight wins and the 3 seed locked. Brock Purdy scored 36.82 and nobody else on the roster had to try."
+   "take": "Clinched the 3 seed. Six straight wins. Brock Purdy scored 36.82 and nobody else on the roster had to try."
   },
   {
    "rk": 4,
@@ -375,7 +380,7 @@
    "own": "BTaylor1",
    "rec": "8‑5",
    "ap": "89-54",
-   "take": "Clinched. CeeDee Lamb outscored the two Bourbon Lover quarterbacks in his own game. Lamb is on bye this week, so start Jonathan Taylor."
+   "take": "Clinched a playoff spot. CeeDee Lamb outscored the two Bourbon Lover quarterbacks in his own game. Lamb is on bye this week, so start Jonathan Taylor."
   },
   {
    "rk": 5,
@@ -384,7 +389,7 @@
    "own": "TJohn91",
    "rec": "7‑6",
    "ap": "87-56",
-   "take": "Two trades Sunday morning and a win Sunday night. 7‑6, 6.72 points for behind Kraft for Cash for the 4 seed, and favored by 17.5 over OBJAY."
+   "take": "Clinches with a win or an Asian Jim loss. Two trades Sunday morning and a win Sunday night. 7‑6, 6.72 points for behind Kraft for Cash for the 4 seed, and favored by 17.5 over OBJAY."
   },
   {
    "rk": 6,
@@ -393,7 +398,7 @@
    "own": "jmello16",
    "rec": "7‑6",
    "ap": "68-75",
-   "take": "Justin Jefferson scored 40.4 and carried it to 7‑6. Emanuel Wilson ran for 87 yards on the bench. Needs one win or a lot of luck against Hold My DK."
+   "take": "Clinches with a win or an Asian Jim loss. Justin Jefferson scored 40.4 and carried it to 7‑6. Emanuel Wilson ran for 87 yards on the bench. Needs one win or a lot of luck against Hold My DK."
   },
   {
    "rk": 7,
@@ -402,7 +407,7 @@
    "own": "ManicOrientals",
    "rec": "6‑7",
    "ap": "57-86",
-   "take": "61.00 with a practice-squad quarterback. Still alive on paper; Trey McBride is on bye and still starting."
+   "take": "Alive. 61.00 with a practice-squad quarterback. Trey McBride is on bye and still starting."
   },
   {
    "rk": 8,
@@ -411,7 +416,7 @@
    "own": "ZachCarroll09",
    "rec": "5‑8",
    "ap": "63-80",
-   "take": "Javonte Williams scored 6.6 Monday and that was the season. Out at 5‑8, with Cam Ward and Carnell Tate as the reasons to like next year."
+   "take": "Eliminated. Javonte Williams scored 6.6 Monday and that was the season. Out at 5‑8, with Cam Ward and Carnell Tate as the reasons to like next year."
   },
   {
    "rk": 9,
@@ -420,7 +425,7 @@
    "own": "JAY2913",
    "rec": "4‑9",
    "ap": "58-85",
-   "take": "134.08 and lost, again. Six first-round picks over the next three drafts is the real story."
+   "take": "Eliminated. 134.08 and lost, again. Six first-round picks over the next three drafts is the real story."
   },
   {
    "rk": 10,
@@ -429,7 +434,7 @@
    "own": "Bill_Buttlicker",
    "rec": "3‑10",
    "ap": "35-108",
-   "take": "Scored 119.10, more than two playoff teams scored in Week 13. Lost by 54.44. Shedeur Sanders is on my taxi squad."
+   "take": "Eliminated. Scored 119.10, more than two playoff teams scored in Week 13. Lost by 54.44. Shedeur Sanders is on my taxi squad."
   },
   {
    "rk": 11,
@@ -438,7 +443,7 @@
    "own": "paknight12",
    "rec": "3‑10",
    "ap": "45-98",
-   "take": "Sold Tony Pollard, got 81.40. Dak Prescott is on bye and there’s no other healthy quarterback on the roster."
+   "take": "Eliminated. Sold Tony Pollard, got 81.40. Dak Prescott is on bye and there’s no other healthy quarterback on the roster."
   },
   {
    "rk": 12,
@@ -447,7 +452,7 @@
    "own": "Br0phy",
    "rec": "1‑12",
    "ap": "8-135",
-   "take": "Kedon Slovis 29.86, everybody else 39.30. Slovis is on bye this week."
+   "take": "Eliminated. Kedon Slovis 29.86, everybody else 39.30. Slovis is on bye this week."
   }
  ],
  "teams": [
@@ -477,7 +482,8 @@
    ],
    "body": [
     "Beat OBJAY 139.86-134.08 to go 12‑1. Caleb Williams 27.16, Christian McCaffrey 24.8, Drake London 21.3. Nico Collins scored 3.5 in his first start after the trade. Mason Rudolph scored 16.14 on the bench while Patrick Mahomes started and scored 13.7.",
-    "Bye locked. TheMoneyTeam2302 needs to beat Jefferson’s Reserve and have LigmaBrocksAndLoveMyPenix lose to Dude, Your Getting a Dell to take the 1 seed. No picks in rounds one through four for three drafts; all in on now."
+    "Bye locked. TheMoneyTeam2302 needs to beat Jefferson’s Reserve and have LigmaBrocksAndLoveMyPenix lose to Dude, Your Getting a Dell to take the 1 seed. No picks in rounds one through four for three drafts; all in on now.",
+    "Playoff status: Clinched a first-round bye; needs help or 132.50 points for to take the 1 seed."
    ]
   },
   {
@@ -508,7 +514,8 @@
    ],
    "body": [
     "Beat StrngeJhnsonHurtsmyBoutte 173.54-119.10, the top score of the week. Jordan Love 31.76, Josh Allen 30.18, Rome Odunze 27.9, Ja'Marr Chase 27.2. Saquon Barkley scored 25.3 on the bench.",
-    "12‑1, nine straight wins, bye locked, and 132.50 points for ahead of Hold My DK for the 1 seed. George Pickens is on bye and still in the Week 14 lineup. Jahmyr Gibbs is day-to-day with a low-ankle sprain."
+    "12‑1, nine straight wins, bye locked, and 132.50 points for ahead of Hold My DK for the 1 seed. George Pickens is on bye and still in the Week 14 lineup. Jahmyr Gibbs is day-to-day with a low-ankle sprain.",
+    "Playoff status: Clinched a first-round bye; the 1 seed is its unless Hold My DK passes it."
    ]
   },
   {
@@ -537,7 +544,8 @@
    ],
    "body": [
     "Beat Dude, Your Getting a Dell 156.62-69.16. Brock Purdy 36.82, Bucky Irving 21.3, Christian Watson 21.3, Kenneth Walker III 20.0. KC Concepcion Jr. scored 18.4 on the bench.",
-    "10‑3, six straight wins, locked into the 3 seed. Week 15 opponent will be the 6 seed, Jefferson’s Reserve as it stands."
+    "10‑3, six straight wins, locked into the 3 seed. Week 15 opponent will be the 6 seed, Jefferson’s Reserve as it stands.",
+    "Playoff status: Clinched the 3 seed."
    ]
   },
   {
@@ -568,7 +576,8 @@
    ],
    "body": [
     "Beat I Chase Brown Kids 128.86-101.70 the same day it traded for Puka Nacua (out for the year) and Tony Pollard (13.7 in his first start). Matthew Golden 24.1, Keenan Allen 22.4.",
-    "7‑6. Win and it's in; win and Kraft for Cash loses and it's a points-for race for the 4 seed, 6.72 behind. Tee Higgins is uncertain with a hamstring and still in the lineup."
+    "7‑6. Win and it's in; win and Kraft for Cash loses and it's a points-for race for the 4 seed, 6.72 behind. Tee Higgins is uncertain with a hamstring and still in the lineup.",
+    "Playoff status: Clinches with a win or an Asian Jim loss."
    ]
   },
   {
@@ -593,7 +602,8 @@
    ],
    "body": [
     "Beat Bourbon Lover 116.56-81.40 to clinch. CeeDee Lamb 21.9, Bryce Young 24.2, Tetairoa McMillan 21.4, Jonah Coleman 17.8. Justin Herbert scored 5.46 at superflex.",
-    "8‑5 and in. Lamb is on a Dallas bye and still in the lineup, with Jonathan Taylor (17.5 a game) and Zay Flowers on the bench. Lose to me and The Champ can pass it on points for."
+    "8‑5 and in. Lamb is on a Dallas bye and still in the lineup, with Jonathan Taylor (17.5 a game) and Zay Flowers on the bench. Lose to me and The Champ can pass it on points for.",
+    "Playoff status: Clinched a playoff spot; locks the 4 seed with a win or a loss by The Champ."
    ]
   },
   {
@@ -615,7 +625,8 @@
    ],
    "body": [
     "Beat Asian Jim 113.38-61.00. Justin Jefferson scored 40.4. Kirk Cousins scored 29.18 and Emanuel Wilson 13.2 on the bench.",
-    "7‑6 and 148.20 points for ahead of Asian Jim. A win over Hold My DK gets jmello16 into the playoffs in his first season; a loss means sweating I Chase Brown Kids vs Asian Jim."
+    "7‑6 and 148.20 points for ahead of Asian Jim. A win over Hold My DK gets jmello16 into the playoffs in his first season; a loss means sweating I Chase Brown Kids vs Asian Jim.",
+    "Playoff status: Clinches with a win or an Asian Jim loss."
    ]
   },
   {
@@ -646,7 +657,8 @@
    ],
    "body": [
     "Lost to Hold My DK 134.08-139.86, the fourth-best score of the week. Pat Bryant 30.0, Bo Nix 28.92, Spencer Rattler 17.56. Kyle McCord scored 13.28 on the taxi squad.",
-    "4‑9, five straight losses, eliminated. Week 14 vs The Champ. JAY2913 owns six first-round picks over the next three drafts, second only to me."
+    "4‑9, five straight losses, eliminated. Week 14 vs The Champ. JAY2913 owns six first-round picks over the next three drafts, second only to me.",
+    "Playoff status: Eliminated."
    ]
   },
   {
@@ -672,7 +684,8 @@
    ],
    "body": [
     "Lost to The Champ 101.70-128.86. Cam Ward 32.1, Carnell Tate 31.7. Javonte Williams scored 6.6 on Monday night. Blake Corum scored 14.0 on the bench while Brian Thomas Jr. scored 0.0.",
-    "5‑8 and eliminated. Jayden Daniels' MRI came back clean. Week 14 vs Asian Jim, with a chance to end ManicOrientals' season too."
+    "5‑8 and eliminated. Jayden Daniels' MRI came back clean. Week 14 vs Asian Jim, with a chance to end ManicOrientals' season too.",
+    "Playoff status: Eliminated."
    ]
   },
   {
@@ -699,7 +712,8 @@
    ],
    "body": [
     "Lost to Jefferson’s Reserve 61.00-113.38, the lowest score of the week. Daniel Jones started and scored 0; he's on Atlanta's practice squad. Jaxon Smith-Njigba scored 5.2 on Monday night. Hunter Henry scored 11.8 on the bench.",
-    "6‑7. Needs a win, losses by The Champ and Jefferson’s Reserve, and a 148.20-point swing on Jefferson’s Reserve. Jones and Trey McBride (bye) are still starting."
+    "6‑7. Needs a win, losses by The Champ and Jefferson’s Reserve, and a 148.20-point swing on Jefferson’s Reserve. Jones and Trey McBride (bye) are still starting.",
+    "Playoff status: Alive: needs a win, a loss above it, and a 148.20-point swing."
    ]
   },
   {
@@ -726,7 +740,8 @@
    ],
    "body": [
     "Lost to LigmaBrocksAndLoveMyPenix 119.10-173.54. Zach Charbonnet 27.0, Tommy DeVito 25.7, Tyler Allgeier 25.3. AJ Barner scored 17.1 on the bench while Dalton Schultz started and scored 1.5. Shedeur Sanders scored 29.86 on the taxi squad.",
-    "3‑10. Week 14 vs Kraft for Cash. Allgeier is on an Arizona bye and still in my lineup. Twelve first-round picks over the next three drafts."
+    "3‑10. Week 14 vs Kraft for Cash. Allgeier is on an Arizona bye and still in my lineup. Twelve first-round picks over the next three drafts.",
+    "Playoff status: Eliminated."
    ]
   },
   {
@@ -755,7 +770,8 @@
    ],
    "body": [
     "Lost to Kraft for Cash 81.40-116.56. Dak Prescott 11.82, Sam Darnold 6.28, Khalil Shakir 20.0, Aaron Jones Sr. 17.8.",
-    "3‑10, five straight losses. Prescott is on bye in Week 14 and Lamar Jackson and Drew Lock are on IR, so paknight12 needs a quarterback off waivers to field a full lineup against Catfan94’s Farm Team."
+    "3‑10, five straight losses. Prescott is on bye in Week 14 and Lamar Jackson and Drew Lock are on IR, so paknight12 needs a quarterback off waivers to field a full lineup against Catfan94’s Farm Team.",
+    "Playoff status: Eliminated."
    ]
   },
   {
@@ -783,7 +799,8 @@
    ],
    "body": [
     "Lost to Catfan94’s Farm Team 69.16-156.62. Kedon Slovis 29.86, Rhamondre Stevenson 16.1. Deebo Samuel Sr. and Dallas Goedert started and scored 0.",
-    "1‑12. Week 14 vs LigmaBrocksAndLoveMyPenix. Slovis is on an Arizona bye and Tyreek Hill has no team; both are on the roster, Slovis in the lineup. Jacoby Brissett is on the bench."
+    "1‑12. Week 14 vs LigmaBrocksAndLoveMyPenix. Slovis is on an Arizona bye and Tyreek Hill has no team; both are on the roster, Slovis in the lineup. Jacoby Brissett is on the bench.",
+    "Playoff status: Eliminated."
    ]
   }
  ],
