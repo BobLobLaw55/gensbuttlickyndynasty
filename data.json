@@ -1,140 +1,141 @@
 {
- "updated": "Monday, Dec 7, 2026 · 7:11 AM ET",
- "week": 13,
+ "updated": "Tuesday, Dec 8, 2026 · 7:10 AM ET",
+ "week": 14,
  "ticker": [
   [
+   "LigmaBrocksAndLoveMyPenix",
+   "173.54",
+   "StrngeJhnsonHurtsmyBoutte",
+   "119.10"
+  ],
+  [
    "Catfan94’s Farm Team",
-   "179.12",
-   "Kraft for Cash",
-   "153.36"
+   "156.62",
+   "Dude, Your Getting a Dell",
+   "69.16"
   ],
   [
    "Hold My DK",
-   "154.96",
-   "The Champ",
-   "118.46"
-  ],
-  [
-   "Asian Jim",
-   "125.12",
+   "139.86",
    "OBJAY",
-   "94.08"
+   "134.08"
   ],
   [
-   "LigmaBrocksAndLoveMyPenix",
-   "118.36",
-   "Bourbon Lover",
-   "108.78"
-  ],
-  [
+   "The Champ",
+   "128.86",
    "I Chase Brown Kids",
-   "118.16",
-   "Jefferson’s Reserve",
-   "114.36"
+   "101.70"
   ],
   [
-   "Dude, Your Getting a Dell",
-   "104.04",
-   "StrngeJhnsonHurtsmyBoutte",
-   "83.94"
+   "Kraft for Cash",
+   "116.56",
+   "Bourbon Lover",
+   "81.40"
+  ],
+  [
+   "Jefferson’s Reserve",
+   "113.38",
+   "Asian Jim",
+   "61.00"
   ]
  ],
  "wire": [
   {
-   "h": "The Champ trades Nico Collins for Puka Nacua",
-   "t": "Sunday at 11:11 AM, TJohn91 sent Nico Collins and Davante Adams (IR) to Hold My DK for Puka Nacua (IR). Collins started for Hold My DK on Sunday night and scored 3.5. Nacua had MCL surgery in November and isn't expected back this season.",
-   "src": "League transactions",
+   "h": "Kraft for Cash clinches a playoff spot",
+   "t": "CeeDee Lamb scored 21.9 on Monday night. Dak Prescott (11.82) and Sam Darnold (6.28) scored 18.10 combined for Bourbon Lover. Final: Kraft for Cash 116.56, Bourbon Lover 81.40. BTaylor1 is 8‑5 and in.",
+   "src": "League matchups",
    "url": "https://sleeper.com/leagues/1312534094717943808"
   },
   {
-   "h": "Tony Pollard to The Champ for two 2028 seconds",
-   "t": "Forty minutes later TJohn91 bought Tony Pollard from Bourbon Lover for two 2028 second-round picks, the ones originally belonging to Asian Jim and I Chase Brown Kids. Pollard went straight into The Champ's lineup and scored 13.7.",
-   "src": "League transactions",
-   "url": "https://sleeper.com/leagues/1312534094717943808"
-  },
-  {
-   "h": "Nacua had MCL surgery, out 'a couple of months'",
-   "t": "Sean McVay said Puka Nacua had MCL surgery and will miss a couple of months, which runs past the fantasy playoffs. He's now on The Champ's IR, which makes him a 2027 asset.",
-   "src": "4for4",
-   "url": "https://www.4for4.com/news/puka-nacua-undergoes-mcl-surgery-expected-miss-couple-months"
-  },
-  {
-   "h": "Daniels leaves early; X-rays negative",
-   "t": "Jayden Daniels hurt his left ankle on Washington's first series and was ruled out at halftime. X-rays were negative and he gets more tests Monday. Marcus Mariota went 14 of 24 for 240 yards. Daniels scored 0.4 for I Chase Brown Kids.",
+   "h": "Seahawks 36, Cowboys 10; Charbonnet runs for 111",
+   "t": "Zach Charbonnet had 111 yards and two touchdowns on 23 carries (27.0 for StrngeJhnsonHurtsmyBoutte). Emanuel Wilson added 87 yards and scored 13.2 on the Jefferson’s Reserve bench. Prescott threw two interceptions and lost a fumble; Jaxon Smith-Njigba was held to two catches for 32 yards.",
    "src": "NFL.com",
-   "url": "https://www.nfl.com/news/commanders-qb-jayden-daniels-ankle-injury-titans"
+   "url": "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas"
   },
   {
-   "h": "Cam Ward and Carnell Tate light up Washington",
-   "t": "Tennessee won 27-20. Carnell Tate caught an 83-yard touchdown on the first play and finished with 187 yards; Cam Ward threw two touchdowns and ran for one. That's 32.1 and 31.7 for I Chase Brown Kids.",
-   "src": "Tennessee Titans",
-   "url": "https://www.tennesseetitans.com/news/titans-beat-commanders-27-20-to-get-second-win-of-season"
+   "h": "Daniels’ MRI is clean; he’s expected to practice",
+   "t": "Jayden Daniels' ankle MRI came back clean and he's expected to practice this week, aiming to play Houston in Week 14. He's still listed Out in Sleeper and starting for I Chase Brown Kids.",
+   "src": "FantasyPros",
+   "url": "https://www.fantasypros.com/nfl/news/624986/jayden-daniels-ankle-comes-back-with-clean-mri.php"
   },
   {
-   "h": "Penix leaves after one series; Dalton finishes",
-   "t": "Michael Penix Jr. hurt his left shoulder on Atlanta's first drive and didn't return in a 20-12 loss to Detroit. Andy Dalton went 23 of 40 for 253 yards. Penix was on the LigmaBrocksAndLoveMyPenix bench. Daniel Jones started for Asian Jim and scored 0.",
-   "src": "Atlanta Journal-Constitution",
-   "url": "https://www.ajc.com/sports/2026/12/falcons-fall-to-lions-in-fifth-straight-loss-as-penix-exits-with-injury/"
+   "h": "Penix out at Cleveland; Dalton starts, Jones is third",
+   "t": "Kevin Stefanski ruled Michael Penix Jr. out for Week 14. Andy Dalton starts. Daniel Jones, newly signed to the practice squad, is third on the depth chart behind Dalton and Jack Strand. Jones is still in the Asian Jim starting lineup.",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"
   },
   {
-   "h": "Cowboys at Seahawks tonight decides one playoff spot",
-   "t": "Dallas ruled out Jake Ferguson (Kraft for Cash bench) and four others; Dak Prescott, CeeDee Lamb, George Pickens and Javonte Williams carry no designation. Lamb plays for Kraft for Cash; Prescott and Sam Darnold play for Bourbon Lover in the same game.",
-   "src": "Inside The Star",
-   "url": "https://insidethestar.com/week-13-injury-report-cowboys-rule-out-5-for-monday-night"
+   "h": "Maye sits out Monday; DeVito played last week",
+   "t": "Drake Maye didn't take part in Monday's walkthrough with a fibula injury ahead of Thursday's game against Minnesota. Tommy DeVito played in last week's win over Buffalo and is in my lineup again. Rhamondre Stevenson was limited.",
+   "src": "Sports Illustrated",
+   "url": "https://www.si.com/nfl/patriots/onsi/patriots-week-14-injury-report-getting-healthier-ahead-of-vikings-matchup"
   },
   {
-   "h": "Hold My DK beats OBJAY by 5.78",
-   "t": "Final: Hold My DK 139.86, OBJAY 134.08. Caleb Williams 27.16, Christian McCaffrey 24.8 and Drake London 21.3 held off Pat Bryant's 30.0 and Bo Nix's 28.92. Hold My DK is 12‑1.",
+   "h": "Tee Higgins is a \"we'll see\" for Kansas City",
+   "t": "Zac Taylor answered \"we'll see\" on Tee Higgins (hamstring). Higgins is in The Champ's Week 14 lineup against OBJAY, and the Bengals play at 1 PM Sunday, so TJohn91 gets one more practice report before deciding.",
+   "src": "FantasyPros",
+   "url": "https://www.fantasypros.com/nfl/news/624999/tee-higgins-hamstring-status-uncertain-week-14.php"
+  },
+  {
+   "h": "Gibbs day-to-day with a low-ankle sprain",
+   "t": "Jahmyr Gibbs is day-to-day with a low-ankle sprain before Detroit hosts Tennessee. He averages 30.78 for LigmaBrocksAndLoveMyPenix, which plays Dude, Your Getting a Dell and is favored by 97.7 anyway.",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-14-latest-news-updates-for-jahmyr-gibbs-jayden-daniels-more-players-for-fantasy-football-183703976.html"
+  },
+  {
+   "h": "Seven lineups start a player on bye",
+   "t": "Arizona and Dallas are on bye in Week 14. Still starting as of this morning: CeeDee Lamb (Kraft for Cash), George Pickens (LigmaBrocksAndLoveMyPenix), Javonte Williams (I Chase Brown Kids), Dak Prescott (Bourbon Lover), Trey McBride (Asian Jim), Kedon Slovis (Dude, Your Getting a Dell) and Tyler Allgeier (StrngeJhnsonHurtsmyBoutte).",
    "src": "League matchups",
    "url": "https://sleeper.com/leagues/1312534094717943808"
   }
  ],
  "stories": [
   {
-   "id": "mon-champ",
-   "kicker": "Trade Desk",
-   "title": "TJohn91 traded Nico Collins for Puka Nacua, then bought Tony Pollard, all before 1 PM",
-   "dek": "The two-time champ, 6‑6 going into Sunday, sold a healthy starter for a 2027 receiver and paid two seconds for a 29-year-old running back. Then put up 128.86.",
+   "id": "tue-recap13",
+   "kicker": "Week 13 Recap",
+   "title": "Week 13: Kraft for Cash clinches, two teams hit 7‑6, and Asian Jim starts a practice-squad quarterback",
+   "dek": "Dak Prescott threw three turnovers on Monday night and CeeDee Lamb still outscored him and Sam Darnold combined. LigmaBrocksAndLoveMyPenix put 173.54 on me.",
    "body": [
-    "At 11:11 AM Sunday, The Champ sent Nico Collins and Davante Adams to Hold My DK for Puka Nacua. Nacua had MCL surgery in November and McVay said he'd miss a couple of months, so this is a trade for 2027. Nacua is 25. Collins is 27 and averaged 15.28 a game this season. Adams is 33 and on IR.",
-    "At 11:50 AM, TJohn91 sent two 2028 second-round picks (originally Asian Jim's and I Chase Brown Kids') to Bourbon Lover for Tony Pollard, 15.65 a game. Pollard started and scored 13.7.",
-    "It worked on day one. The Champ scored 128.86 with Matthew Golden at 24.1 and Keenan Allen at 22.4, and leads I Chase Brown Kids by 33.76. Javonte Williams is the only player left on either side, tonight, and he averages 18.93. He did score 33.3 in Week 12, so nobody's popping anything yet.",
-    "Hold My DK, meanwhile, got Collins for the stretch run and scored 3.5 from him on Sunday night. TheMoneyTeam2302 sold the next three drafts to win now and keeps adding. TJohn91 is doing the opposite thing and the same thing at once: buying a young star for next year and a running back for this one.",
-    "If The Champ's lead holds tonight, it's 7‑6 and a Week 14 win against OBJAY puts it in the playoffs. Two titles in two years, and he's not done shopping."
+    "Kraft for Cash beat Bourbon Lover 116.56 to 81.40 and clinched a playoff spot. CeeDee Lamb scored 21.9 on Monday night; Dak Prescott (11.82) and Sam Darnold (6.28) scored 18.10 between them for paknight12. Bryce Young had 24.2 and Tetairoa McMillan 21.4. BTaylor1 is 8‑5.",
+    "LigmaBrocksAndLoveMyPenix beat me 173.54 to 119.10, the top score of the week. Jordan Love 31.76, Josh Allen 30.18, Rome Odunze 27.9, Ja'Marr Chase 27.2, with Saquon Barkley's 25.3 on the bench. Catfan94 is 12‑1 and has won nine straight. I got 27.0 from Zach Charbonnet, 25.7 from Tommy DeVito and 25.3 from Tyler Allgeier and lost by 54.44.",
+    "Catfan94’s Farm Team beat Dude, Your Getting a Dell 156.62 to 69.16, the biggest margin of the week. Brock Purdy scored 36.82. Hold My DK beat OBJAY 139.86 to 134.08; OBJAY had the fourth-best score of the week and lost.",
+    "The Champ held on against I Chase Brown Kids 128.86 to 101.70; Javonte Williams scored 6.6 on Monday. That ends I Chase Brown Kids' season at 5‑8 with a week to play. Jefferson’s Reserve beat Asian Jim 113.38 to 61.00. Jaxon Smith-Njigba scored 5.2 and Daniel Jones, who's on Atlanta's practice squad, started and scored 0.",
+    "Both The Champ and Jefferson’s Reserve are 7‑6 going into the final regular-season week. Asian Jim is 6‑7 and needs a win, two losses above it and a 148.20-point swing in points for."
    ]
   },
   {
-   "id": "mon-kraft",
-   "kicker": "Monday Night",
-   "title": "CeeDee Lamb against his own quarterback for Kraft for Cash's playoff spot",
-   "dek": "Kraft for Cash leads Bourbon Lover 94.66 to 63.30. Lamb plays for one side. Dak Prescott and Sam Darnold play for the other, in the same game.",
+   "id": "tue-picture",
+   "kicker": "Playoff Picture",
+   "title": "One week left: five spots taken, one door barely open",
+   "dek": "LigmaBrocksAndLoveMyPenix and Hold My DK have the byes. The Champ and Kraft for Cash are separated by 6.72 points for. Asian Jim needs a miracle with a practice-squad quarterback.",
    "body": [
-    "Kraft for Cash is 7‑5. A win tonight makes it 8‑5, and that clinches a playoff spot. Bryce Young scored 24.2 and Tetairoa McMillan 21.4. Justin Herbert played and scored 5.46.",
-    "Bourbon Lover is down 31.36 with two quarterbacks to go: Dak Prescott (26.90 a game) and Sam Darnold (17.04). Kraft for Cash has CeeDee Lamb (21.05). Using season averages, it's 115.71 to 107.24, Kraft for Cash by 8.5. That's about a 61 percent shot.",
-    "The fun part: every yard Prescott throws to Lamb counts for both teams. The less fun part, for paknight12: Bourbon Lover is 3‑9 and just sold Tony Pollard for two 2028 seconds. Spoiling Kraft for Cash is the only playoff it's going to see.",
-    "If Bourbon Lover comes back, Kraft for Cash is 7‑6 and plays me in Week 14. I'd like to say that's a problem for Kraft for Cash."
+    "Six teams make it and the top two get first-round byes. LigmaBrocksAndLoveMyPenix and Hold My DK are both 12‑1 and both have byes locked. Catfan94 leads TheMoneyTeam2302 by 132.50 points for for the top seed, so Hold My DK needs to win while Dude, Your Getting a Dell beats LigmaBrocksAndLoveMyPenix, or finish with the same record and outscore it by more than 132.50 this week.",
+    "Catfan94’s Farm Team is locked into the 3 seed at 10‑3. Kraft for Cash is 8‑5 and clinched. The Champ is 7‑6 with 1785.30 points for, 6.72 behind Kraft for Cash's 1792.02. If The Champ beats OBJAY and Kraft for Cash loses to me, they're both 8‑6 and points for decides the 4 and 5 seeds.",
+    "Jefferson’s Reserve is 7‑6 with 1608.24 points for. Asian Jim is 6‑7 with 1460.04. For Asian Jim to get in, it has to beat I Chase Brown Kids, The Champ and Jefferson’s Reserve both have to lose, and Asian Jim has to outscore Jefferson’s Reserve by 148.20 this week. Asian Jim is a 13.1-point underdog with Trey McBride on bye and Daniel Jones still starting.",
+    "I Chase Brown Kids, OBJAY, Bourbon Lover, me and Dude, Your Getting a Dell are done. Week 15 as it stands: Catfan94’s Farm Team vs Jefferson’s Reserve and Kraft for Cash vs The Champ."
    ]
   },
   {
-   "id": "mon-reserve",
-   "kicker": "Elimination Week",
-   "title": "Justin Jefferson scores 40.4 and covers for a zero in the Jefferson’s Reserve lineup",
-   "dek": "Asian Jim scored 55.80 with Jaxon Smith-Njigba still to play. He'd need 57.58.",
-   "body": [
-    "Jefferson’s Reserve kept Bhayshul Tuten (ruled out Friday) in the lineup, left Kirk Cousins on the bench, watched Cousins score 29.18, and is up 57.58 anyway. Justin Jefferson caught 40.4 points' worth of Kirk Cousins passes. That's the whole story. Final: 113.38.",
-    "Asian Jim got 0 from Daniel Jones, 3.9 from Malachi Fields, 1.9 from Tre' Harris and 4.7 from Austin Ekeler. Hunter Henry scored 11.8 on the bench. Jaxon Smith-Njigba plays tonight with Asian Jim at 55.80, and he needs 57.58.",
-    "That puts Jefferson’s Reserve at 7‑6 and Asian Jim at 6‑7. Jefferson’s Reserve plays Hold My DK in Week 14, and a win gets it in. Asian Jim would need a win and a lot of help, and it trails Jefferson’s Reserve by 153.40 points for before Smith-Njigba plays."
-   ]
-  },
-  {
-   "id": "mon-me",
+   "id": "tue-me",
    "kicker": "Quarterback Room",
-   "title": "I benched Brenton Strange. Then I started the wrong quarterback.",
-   "dek": "Tommy DeVito scored 25.7. Shedeur Sanders scored 29.86 on my bench. Down 77.14 to LigmaBrocksAndLoveMyPenix with Zach Charbonnet left.",
+   "title": "Shedeur Sanders scored 29.86 on my taxi squad, and Tyler Allgeier is starting on a bye",
+   "dek": "Last edition I said I started the wrong quarterback. Correction: I couldn’t have started the right one. He’s on the taxi squad. That’s worse.",
    "body": [
-    "Credit where it's due: after a whole Sunday edition of me yelling at myself, I took Brenton Strange out. Dalton Schultz started at tight end and scored 1.5. Juwan Johnson, on the bench, scored 0.3. So I made the right move and it was worth 1.2 points.",
-    "Tommy DeVito scored 25.7, which is great. Shedeur Sanders scored 29.86 on my bench, which is less great. Tyler Allgeier scored 25.3. I'm at 92.10 and LigmaBrocksAndLoveMyPenix is at 169.24 with George Pickens still to play.",
-    "Week 14 I get Kraft for Cash, which might need the game. Allgeier plays for Arizona, and Arizona's on bye. He's still in my Week 14 lineup. I'll fix it. I say that every week."
+    "I roasted myself for starting Tommy DeVito over Shedeur Sanders. Turns out Sanders is on my taxi squad, so he wasn't startable unless I promoted him. I did not promote him. So the mistake wasn't Sunday, it was every day since August.",
+    "AJ Barner scored 17.1 on my bench while Dalton Schultz started at tight end and scored 1.5. I benched Brenton Strange to fix the tight end spot and picked the wrong replacement. Juwan Johnson's on the bench too.",
+    "Week 14 is Kraft for Cash, which already clinched. Tyler Allgeier is still in my lineup and Arizona is on bye. I'm a 31.6-point underdog. If I win, The Champ can pass Kraft for Cash for the 4 seed on points for. So I'm playing for TJohn91. Great.",
+    "Twelve first-round picks over the next three drafts. Nobody else has more than six. The plan is still the plan."
+   ]
+  },
+  {
+   "id": "tue-jim",
+   "kicker": "Elimination Week",
+   "title": "Asian Jim is 6‑7 and Daniel Jones is still in the lineup",
+   "dek": "Jones is third on Atlanta's depth chart. Trey McBride is on bye. Asian Jim needs a 148.20-point swing.",
+   "body": [
+    "Asian Jim scored 61.00 in Week 13, the lowest score of the week, with Daniel Jones scoring 0 at quarterback. Jones signed with Atlanta's practice squad and is behind Andy Dalton and Jack Strand.",
+    "As of this morning, Jones is still starting in Week 14, and so is Trey McBride, whose Arizona team is on bye. Austin Ekeler (5.31 a game) and Tre' Harris (6.43) are starting too.",
+    "ManicOrientals made the playoffs in 2024 and 2025. Missing this year would be the first time. Asian Jim plays I Chase Brown Kids, which is already out, and is a 13.1-point underdog before anyone fixes anything."
    ]
   }
  ],
@@ -142,120 +143,120 @@
   [
    "LigmaBrocksAndLoveMyPenix",
    "Catfan94",
-   "11-1",
-   "1979.20",
-   "1518.38",
-   "111-21",
-   "W8"
+   "12-1",
+   "2152.74",
+   "1637.48",
+   "122-21",
+   "W9"
   ],
   [
    "Hold My DK",
    "TheMoneyTeam2302",
-   "11-1",
-   "1880.38",
-   "1432.48",
-   "106-26",
-   "W4"
+   "12-1",
+   "2020.24",
+   "1566.56",
+   "115-28",
+   "W5"
   ],
   [
    "Catfan94’s Farm Team",
    "jrsmith1391",
-   "9-3",
-   "1808.16",
-   "1474.20",
-   "101-31",
-   "W5"
+   "10-3",
+   "1964.78",
+   "1543.36",
+   "111-32",
+   "W6"
   ],
   [
    "Kraft for Cash",
    "BTaylor1",
-   "7-5",
-   "1675.46",
-   "1490.72",
-   "84-48",
-   "L1"
+   "8-5",
+   "1792.02",
+   "1572.12",
+   "89-54",
+   "W1"
   ],
   [
    "The Champ",
    "TJohn91",
-   "6-6",
-   "1656.44",
-   "1452.22",
-   "80-52",
-   "L1"
+   "7-6",
+   "1785.30",
+   "1553.92",
+   "87-56",
+   "W1"
   ],
   [
    "Jefferson’s Reserve",
    "jmello16",
-   "6-6",
-   "1494.86",
-   "1644.34",
-   "64-68",
-   "L1"
+   "7-6",
+   "1608.24",
+   "1705.34",
+   "68-75",
+   "W1"
   ],
   [
    "Asian Jim",
    "ManicOrientals",
-   "6-6",
-   "1399.04",
-   "1478.44",
-   "57-75",
-   "W1"
+   "6-7",
+   "1460.04",
+   "1591.82",
+   "57-86",
+   "L1"
   ],
   [
    "I Chase Brown Kids",
    "ZachCarroll09",
-   "5-7",
-   "1473.80",
-   "1544.30",
-   "60-72",
-   "W1"
+   "5-8",
+   "1575.50",
+   "1673.16",
+   "63-80",
+   "L1"
   ],
   [
    "OBJAY",
    "JAY2913",
-   "4-8",
-   "1370.06",
-   "1580.68",
-   "50-82",
-   "L4"
+   "4-9",
+   "1504.14",
+   "1720.54",
+   "58-85",
+   "L5"
   ],
   [
    "Bourbon Lover",
    "paknight12",
-   "3-9",
-   "1303.86",
-   "1594.26",
-   "43-89",
-   "L4"
+   "3-10",
+   "1385.26",
+   "1710.82",
+   "45-98",
+   "L5"
   ],
   [
    "StrngeJhnsonHurtsmyBoutte",
    "Bill_Buttlicker",
-   "3-9",
-   "1224.76",
-   "1507.20",
-   "29-103",
-   "L3"
+   "3-10",
+   "1343.86",
+   "1680.74",
+   "35-108",
+   "L4"
   ],
   [
    "Dude, Your Getting a Dell",
    "Br0phy",
-   "1-11",
-   "959.70",
-   "1508.50",
-   "7-125",
-   "W1"
+   "1-12",
+   "1028.86",
+   "1665.12",
+   "8-135",
+   "L1"
   ]
  ],
  "recap": {
   "feature": {
-   "title": "Week 12: Chuba Hubbard scores 46.0, Catfan94’s Farm Team hangs 179.12, and Dude, Your Getting a Dell finally wins",
+   "title": "Week 13: LigmaBrocksAndLoveMyPenix scores 173.54, Kraft for Cash clinches, and Asian Jim scores 61.00",
    "body": [
-    "Catfan94’s Farm Team beat Kraft for Cash 179.12 to 153.36, the top score of the week. DeVonta Smith 41.5, Bucky Irving 32.7, D'Andre Swift 28.7, Amon-Ra St. Brown 21.6, Deshaun Watson 19.4, Baker Mayfield 17.42. Joe Milton's 38.74 sat on the bench. Kraft for Cash got 33.9 from Jonathan Taylor and 24.16 from Bryce Young and lost with Jalen Coker's 27.2 on the bench.",
-    "Hold My DK beat The Champ 154.96 to 118.46, the biggest margin of the week. Chuba Hubbard scored 46.0 on Monday night and Caleb Williams 28.8. Joe Burrow led The Champ with 22.14.",
-    "Asian Jim beat OBJAY 125.12 to 94.08 with Malachi Fields at 23.5 and Jaxon Smith-Njigba's 26.8 on the bench. LigmaBrocksAndLoveMyPenix beat Bourbon Lover 118.36 to 108.78 behind Jahmyr Gibbs' 51.2; Josh Allen scored 5.54. I Chase Brown Kids beat Jefferson’s Reserve 118.16 to 114.36 with Javonte Williams at 33.3 and Bijan Robinson at 29.3.",
-    "Dude, Your Getting a Dell beat StrngeJhnsonHurtsmyBoutte 104.04 to 83.94. Rhamondre Stevenson scored 41.0. Bill_Buttlicker scored the lowest total of the week with two zeros in the lineup."
+    "LigmaBrocksAndLoveMyPenix beat StrngeJhnsonHurtsmyBoutte 173.54 to 119.10, the top score of the week. Jordan Love 31.76, Josh Allen 30.18, Rome Odunze 27.9, Ja'Marr Chase 27.2, Jahmyr Gibbs 23.5. Saquon Barkley's 25.3 sat on the bench. Zach Charbonnet scored 27.0 for me on Monday night.",
+    "Catfan94’s Farm Team beat Dude, Your Getting a Dell 156.62 to 69.16, the biggest margin of the week, behind Brock Purdy's 36.82. Kedon Slovis scored 29.86 for Dude, Your Getting a Dell; the rest of the lineup scored 39.30.",
+    "Hold My DK beat OBJAY 139.86 to 134.08. Pat Bryant scored 30.0 and Bo Nix 28.92 for OBJAY. The Champ beat I Chase Brown Kids 128.86 to 101.70 the morning it traded for Puka Nacua and Tony Pollard; Cam Ward (32.1) and Carnell Tate (31.7) weren't enough.",
+    "Kraft for Cash beat Bourbon Lover 116.56 to 81.40 to clinch. Jefferson’s Reserve beat Asian Jim 113.38 to 61.00, the lowest score of the week, with Justin Jefferson at 40.4."
    ]
   },
   "weeks": [
@@ -330,6 +331,12 @@
     "blowout": "Hold My DK 154.96 over The Champ 118.46 (+36.50)",
     "beat": "Kraft for Cash scores 153.36, the second-best score of the week, and loses to the 179.12 Catfan94’s Farm Team with Jalen Coker's 27.2 on the bench.",
     "bed": "StrngeJhnsonHurtsmyBoutte, 83.94, in a loss to Dude, Your Getting a Dell. The 0‑11 team."
+   },
+   {
+    "w": 13,
+    "blowout": "Catfan94’s Farm Team 156.62 over Dude, Your Getting a Dell 69.16 (+87.46)",
+    "beat": "OBJAY scores 134.08, the fourth-best score of the week, and loses to Hold My DK by 5.78.",
+    "bed": "Asian Jim, 61.00, in a loss to Jefferson’s Reserve. Daniel Jones, on Atlanta's practice squad, started and scored 0."
    }
   ]
  },
@@ -339,108 +346,108 @@
    "prev": 1,
    "team": "LigmaBrocksAndLoveMyPenix",
    "own": "Catfan94",
-   "rec": "11‑1",
-   "ap": "111-21",
-   "take": "169.24 with Saquon Barkley's 25.3 on the bench. They could start the bench and make the playoffs."
+   "rec": "12‑1",
+   "ap": "122-21",
+   "take": "173.54, nine straight wins, a bye locked, and Saquon Barkley scored 25.3 on the bench. Favored by 97.7 in Week 14."
   },
   {
    "rk": 2,
    "prev": 2,
    "team": "Hold My DK",
    "own": "TheMoneyTeam2302",
-   "rec": "11‑1",
-   "ap": "106-26",
-   "take": "12‑1, beat OBJAY by 5.78, and added Nico Collins on Sunday morning. TheMoneyTeam2302 has no picks left and doesn't care."
+   "rec": "12‑1",
+   "ap": "115-28",
+   "take": "Survived OBJAY by 5.78 to get to 12‑1. Needs help to pass LigmaBrocksAndLoveMyPenix for the 1 seed; 132.50 points for behind."
   },
   {
    "rk": 3,
    "prev": 3,
    "team": "Catfan94’s Farm Team",
    "own": "jrsmith1391",
-   "rec": "9‑3",
-   "ap": "101-31",
-   "take": "Brock Purdy 36.82, up 91.16. Joe Milton started over Baker Mayfield and it didn't matter."
+   "rec": "10‑3",
+   "ap": "111-32",
+   "take": "Six straight wins and the 3 seed locked. Brock Purdy scored 36.82 and nobody else on the roster had to try."
   },
   {
    "rk": 4,
    "prev": 4,
    "team": "Kraft for Cash",
    "own": "BTaylor1",
-   "rec": "7‑5",
-   "ap": "84-48",
-   "take": "Up 31.36 on Bourbon Lover with CeeDee Lamb left. Hold that and it's in."
+   "rec": "8‑5",
+   "ap": "89-54",
+   "take": "Clinched. CeeDee Lamb outscored the two Bourbon Lover quarterbacks in his own game. Lamb is on bye this week, so start Jonathan Taylor."
   },
   {
    "rk": 5,
    "prev": 5,
    "team": "The Champ",
    "own": "TJohn91",
-   "rec": "6‑6",
-   "ap": "80-52",
-   "take": "Two trades before 1 PM and 128.86 by 8 PM. TJohn91 bought next year and this year on the same morning."
+   "rec": "7‑6",
+   "ap": "87-56",
+   "take": "Two trades Sunday morning and a win Sunday night. 7‑6, 6.72 points for behind Kraft for Cash for the 4 seed, and favored by 17.5 over OBJAY."
   },
   {
    "rk": 6,
    "prev": 6,
    "team": "Jefferson’s Reserve",
    "own": "jmello16",
-   "rec": "6‑6",
-   "ap": "64-68",
-   "take": "Justin Jefferson scored 40.4 and covered a zero at running back and 29.18 on the bench. Win Week 14 and it's in."
+   "rec": "7‑6",
+   "ap": "68-75",
+   "take": "Justin Jefferson scored 40.4 and carried it to 7‑6. Emanuel Wilson ran for 87 yards on the bench. Needs one win or a lot of luck against Hold My DK."
   },
   {
    "rk": 7,
    "prev": 8,
-   "team": "I Chase Brown Kids",
-   "own": "ZachCarroll09",
-   "rec": "5‑7",
-   "ap": "60-72",
-   "take": "Cam Ward 32.1, Carnell Tate 31.7, finally a lineup with no bye guys. Needs 33.77 from Javonte Williams tonight."
+   "team": "Asian Jim",
+   "own": "ManicOrientals",
+   "rec": "6‑7",
+   "ap": "57-86",
+   "take": "61.00 with a practice-squad quarterback. Still alive on paper; Trey McBride is on bye and still starting."
   },
   {
    "rk": 8,
    "prev": 7,
-   "team": "Asian Jim",
-   "own": "ManicOrientals",
-   "rec": "6‑6",
-   "ap": "57-75",
-   "take": "55.80. Daniel Jones started and scored 0. Needs 57.58 from Jaxon Smith-Njigba tonight."
+   "team": "I Chase Brown Kids",
+   "own": "ZachCarroll09",
+   "rec": "5‑8",
+   "ap": "63-80",
+   "take": "Javonte Williams scored 6.6 Monday and that was the season. Out at 5‑8, with Cam Ward and Carnell Tate as the reasons to like next year."
   },
   {
    "rk": 9,
    "prev": 9,
    "team": "OBJAY",
    "own": "JAY2913",
-   "rec": "4‑8",
-   "ap": "50-82",
-   "take": "134.08 and lost. Pat Bryant and Bo Nix combined for 58.92 and it wasn't enough."
+   "rec": "4‑9",
+   "ap": "58-85",
+   "take": "134.08 and lost, again. Six first-round picks over the next three drafts is the real story."
   },
   {
    "rk": 10,
-   "prev": 10,
-   "team": "Bourbon Lover",
-   "own": "paknight12",
-   "rec": "3‑9",
-   "ap": "43-89",
-   "take": "Sold Tony Pollard for two seconds. Has Dak Prescott and Sam Darnold tonight to wreck Kraft for Cash's clinch."
-  },
-  {
-   "rk": 11,
    "prev": 11,
    "team": "StrngeJhnsonHurtsmyBoutte",
    "own": "Bill_Buttlicker",
-   "rec": "3‑9",
-   "ap": "29-103",
-   "take": "Fixed the tight end, picked the wrong quarterback, and has a bye-week running back in Week 14. Mine."
+   "rec": "3‑10",
+   "ap": "35-108",
+   "take": "Scored 119.10, more than two playoff teams scored in Week 13. Lost by 54.44. Shedeur Sanders is on my taxi squad."
+  },
+  {
+   "rk": 11,
+   "prev": 10,
+   "team": "Bourbon Lover",
+   "own": "paknight12",
+   "rec": "3‑10",
+   "ap": "45-98",
+   "take": "Sold Tony Pollard, got 81.40. Dak Prescott is on bye and there’s no other healthy quarterback on the roster."
   },
   {
    "rk": 12,
    "prev": 12,
    "team": "Dude, Your Getting a Dell",
    "own": "Br0phy",
-   "rec": "1‑11",
-   "ap": "7-125",
-   "take": "Two Out players started again. Kedon Slovis scored 29.86 and was the bright spot."
+   "rec": "1‑12",
+   "ap": "8-135",
+   "take": "Kedon Slovis 29.86, everybody else 39.30. Slovis is on bye this week."
   }
  ],
  "teams": [
@@ -448,48 +455,49 @@
    "key": "dk",
    "name": "Hold My DK",
    "own": "TheMoneyTeam2302",
-   "rec": "11-1",
-   "pf": "1880.38",
-   "ap": "106-26",
+   "rec": "12-1",
+   "pf": "2020.24",
+   "ap": "115-28",
    "since": "2024",
    "titles": 0,
    "past": [
     "TheyLookedGoodInShorts (2025, 5-9)",
     "The Money Team (2024, 5-9)"
    ],
-   "w7": "Week 13: beat OBJAY 139.86-134.08 (final). Week 14: vs Jefferson’s Reserve",
+   "w7": "Week 13: beat OBJAY 139.86-134.08. Week 14: vs Jefferson’s Reserve, favored by 31.7 (85%)",
    "inj": [
     "Brian Robinson Jr. (IR)",
     "Caleb Williams (questionable)",
     "Chris Brazzell II (IR)",
     "Davante Adams (IR)",
+    "DeMario Douglas (questionable)",
     "Drake London (questionable)",
     "James Conner (IR)",
     "Terrance Ferguson (IR)"
    ],
    "body": [
-    "Beat OBJAY 139.86-134.08 to go 12‑1. Caleb Williams 27.16, Christian McCaffrey 24.8, Drake London 21.3. Patrick Mahomes scored 13.7 while Mason Rudolph scored 16.14 on the bench.",
-    "Traded Puka Nacua to The Champ Sunday morning for Nico Collins and Davante Adams (IR). Collins started on Sunday night and scored 3.5. Week 14 vs Jefferson’s Reserve, which needs the game more than TheMoneyTeam2302 does."
+    "Beat OBJAY 139.86-134.08 to go 12‑1. Caleb Williams 27.16, Christian McCaffrey 24.8, Drake London 21.3. Nico Collins scored 3.5 in his first start after the trade. Mason Rudolph scored 16.14 on the bench while Patrick Mahomes started and scored 13.7.",
+    "Bye locked. TheMoneyTeam2302 needs to beat Jefferson’s Reserve and have LigmaBrocksAndLoveMyPenix lose to Dude, Your Getting a Dell to take the 1 seed. No picks in rounds one through four for three drafts; all in on now."
    ]
   },
   {
    "key": "ligma",
    "name": "LigmaBrocksAndLoveMyPenix",
    "own": "Catfan94",
-   "rec": "11-1",
-   "pf": "1979.20",
-   "ap": "111-21",
+   "rec": "12-1",
+   "pf": "2152.74",
+   "ap": "122-21",
    "since": "2024",
    "titles": 0,
    "past": [
     "LigmaBrocksAndLoveMyPenix (2025, 12-2, runner-up)",
     "Yall Love PurdyWhitePenix (2024, 7-7)"
    ],
-   "w7": "Week 13: leads StrngeJhnsonHurtsmyBoutte 169.24-92.10, George Pickens left (favored by 83.3). Week 14: vs Dude, Your Getting a Dell",
+   "w7": "Week 13: beat StrngeJhnsonHurtsmyBoutte 173.54-119.10. Week 14: vs Dude, Your Getting a Dell, favored by 97.7 (99%)",
    "inj": [
     "Brock Bowers (out)",
     "De'Von Achane (IR)",
-    "Jahmyr Gibbs (questionable)",
+    "Jahmyr Gibbs (day-to-day)",
     "Jameson Williams (questionable)",
     "Jayden Higgins (IR)",
     "Kimani Vidal (out)",
@@ -499,24 +507,24 @@
     "Tank Bigsby (IR)"
    ],
    "body": [
-    "169.24 with Pickens still to play. Jordan Love 31.76, Josh Allen 30.18, Rome Odunze 27.9, Ja'Marr Chase 27.2, Jahmyr Gibbs 23.5, Isaiah Likely 20.2. Saquon Barkley scored 25.3 on the bench.",
-    "About to be 12‑1 and leads Hold My DK by 128.20 points for before Pickens plays. Michael Penix Jr. left Sunday's game with a shoulder injury; he was on the bench. Week 14 is Dude, Your Getting a Dell."
+    "Beat StrngeJhnsonHurtsmyBoutte 173.54-119.10, the top score of the week. Jordan Love 31.76, Josh Allen 30.18, Rome Odunze 27.9, Ja'Marr Chase 27.2. Saquon Barkley scored 25.3 on the bench.",
+    "12‑1, nine straight wins, bye locked, and 132.50 points for ahead of Hold My DK for the 1 seed. George Pickens is on bye and still in the Week 14 lineup. Jahmyr Gibbs is day-to-day with a low-ankle sprain."
    ]
   },
   {
    "key": "farm",
    "name": "Catfan94’s Farm Team",
    "own": "jrsmith1391",
-   "rec": "9-3",
-   "pf": "1808.16",
-   "ap": "101-31",
+   "rec": "10-3",
+   "pf": "1964.78",
+   "ap": "111-32",
    "since": "2024",
    "titles": 0,
    "past": [
     "Allen’s Degenrates (2025, 6-8)",
     "Team Cheugy (2024, runner-up)"
    ],
-   "w7": "Week 13: leads Dude, Your Getting a Dell 156.62-65.46, Rashid Shaheed left for the opponent (favored by 87.3). Week 14: vs Bourbon Lover",
+   "w7": "Week 13: beat Dude, Your Getting a Dell 156.62-69.16. Week 14: vs Bourbon Lover, favored by 72.9 (99%)",
    "inj": [
     "Colston Loveland (out)",
     "Deshaun Watson (IR)",
@@ -528,24 +536,24 @@
     "Terry McLaurin (IR)"
    ],
    "body": [
-    "Brock Purdy 36.82, Bucky Irving 21.3, Christian Watson 21.3, Kenneth Walker III 20.0. Baker Mayfield scored 22.36 on the bench while Joe Milton started and scored 14.3.",
-    "Locked into the playoffs and about to be 10‑3. Week 14 vs Bourbon Lover, then the bracket."
+    "Beat Dude, Your Getting a Dell 156.62-69.16. Brock Purdy 36.82, Bucky Irving 21.3, Christian Watson 21.3, Kenneth Walker III 20.0. KC Concepcion Jr. scored 18.4 on the bench.",
+    "10‑3, six straight wins, locked into the 3 seed. Week 15 opponent will be the 6 seed, Jefferson’s Reserve as it stands."
    ]
   },
   {
    "key": "champ",
    "name": "The Champ",
    "own": "TJohn91",
-   "rec": "6-6",
-   "pf": "1656.44",
-   "ap": "80-52",
+   "rec": "7-6",
+   "pf": "1785.30",
+   "ap": "87-56",
    "since": "2024",
    "titles": 2,
    "past": [
     "The Champ (2025, champion)",
     "Dirty Mike & The Boys (2024, champion)"
    ],
-   "w7": "Week 13: leads I Chase Brown Kids 128.86-95.10, Javonte Williams left for the opponent (favored by 14.8). Week 14: vs OBJAY",
+   "w7": "Week 13: beat I Chase Brown Kids 128.86-101.70. Week 14: vs OBJAY, favored by 17.5 (71%)",
    "inj": [
     "A.J. Brown (IR)",
     "Isiah Pacheco (IR)",
@@ -559,45 +567,46 @@
     "TreVeyon Henderson (IR)"
    ],
    "body": [
-    "Two trades Sunday morning: Nico Collins and Davante Adams to Hold My DK for Puka Nacua, then two 2028 seconds to Bourbon Lover for Tony Pollard. Pollard scored 13.7 in his first start. Nacua is out for the season after MCL surgery.",
-    "Matthew Golden 24.1, Keenan Allen 22.4, Jared Goff 17.82. Joe Burrow scored 10.24. If the lead holds tonight, The Champ is 7‑6 and beating OBJAY in Week 14 gets it in."
+    "Beat I Chase Brown Kids 128.86-101.70 the same day it traded for Puka Nacua (out for the year) and Tony Pollard (13.7 in his first start). Matthew Golden 24.1, Keenan Allen 22.4.",
+    "7‑6. Win and it's in; win and Kraft for Cash loses and it's a points-for race for the 4 seed, 6.72 behind. Tee Higgins is uncertain with a hamstring and still in the lineup."
    ]
   },
   {
    "key": "kraft",
    "name": "Kraft for Cash",
    "own": "BTaylor1",
-   "rec": "7-5",
-   "pf": "1675.46",
-   "ap": "84-48",
+   "rec": "8-5",
+   "pf": "1792.02",
+   "ap": "89-54",
    "since": "2024",
    "titles": 0,
    "past": [
     "2 Scoops of Herbert (2025, 11-3, third place)",
     "2 Scoops of Herbert (2024, 4-10)"
    ],
-   "w7": "Week 13: leads Bourbon Lover 94.66-63.30, CeeDee Lamb left (favored by 8.5). Week 14: vs StrngeJhnsonHurtsmyBoutte",
+   "w7": "Week 13: beat Bourbon Lover 116.56-81.40. Week 14: vs StrngeJhnsonHurtsmyBoutte, favored by 31.6 (85%)",
    "inj": [
     "Isaac Guerendo (PUP)",
     "Jake Ferguson (out)",
+    "Kyren Williams (questionable)",
     "Quinshon Judkins (questionable)"
    ],
    "body": [
-    "Bryce Young 24.2, Tetairoa McMillan 21.4, Jonah Coleman 17.8. Justin Herbert played and scored 5.46. Lamb plays tonight against Bourbon Lover's Dak Prescott and Sam Darnold.",
-    "Win tonight and it's 8‑5, clinched. Lose and it's 7‑6 going into Week 14 against me. Jake Ferguson was ruled out for tonight; he was on the bench."
+    "Beat Bourbon Lover 116.56-81.40 to clinch. CeeDee Lamb 21.9, Bryce Young 24.2, Tetairoa McMillan 21.4, Jonah Coleman 17.8. Justin Herbert scored 5.46 at superflex.",
+    "8‑5 and in. Lamb is on a Dallas bye and still in the lineup, with Jonathan Taylor (17.5 a game) and Zay Flowers on the bench. Lose to me and The Champ can pass it on points for."
    ]
   },
   {
    "key": "reserve",
    "name": "Jefferson’s Reserve",
    "own": "jmello16",
-   "rec": "6-6",
-   "pf": "1494.86",
-   "ap": "64-68",
+   "rec": "7-6",
+   "pf": "1608.24",
+   "ap": "68-75",
    "since": "2026",
    "titles": 0,
    "past": [],
-   "w7": "Week 13: beat Asian Jim 113.38-55.80 pending Jaxon Smith-Njigba (favored by 32.2). Week 14: vs Hold My DK",
+   "w7": "Week 13: beat Asian Jim 113.38-61.00. Week 14: vs Hold My DK, 31.7-point underdog",
    "inj": [
     "Bhayshul Tuten (out)",
     "Carson Beck (out)",
@@ -605,29 +614,30 @@
     "Chris Godwin Jr. (questionable)"
    ],
    "body": [
-    "Justin Jefferson scored 40.4. Kirk Cousins, throwing to him, scored 29.18 on the bench while Trevor Lawrence (9.56) and C.J. Stroud (13.82) started. Bhayshul Tuten stayed in the lineup and scored zero. Leads by 57.58 anyway.",
-    "That's 7‑6 once tonight's game ends. Week 14 vs Hold My DK, and a win gets jmello16 into the playoffs in his first season."
+    "Beat Asian Jim 113.38-61.00. Justin Jefferson scored 40.4. Kirk Cousins scored 29.18 and Emanuel Wilson 13.2 on the bench.",
+    "7‑6 and 148.20 points for ahead of Asian Jim. A win over Hold My DK gets jmello16 into the playoffs in his first season; a loss means sweating I Chase Brown Kids vs Asian Jim."
    ]
   },
   {
    "key": "objay",
    "name": "OBJAY",
    "own": "JAY2913",
-   "rec": "4-8",
-   "pf": "1370.06",
-   "ap": "50-82",
+   "rec": "4-9",
+   "pf": "1504.14",
+   "ap": "58-85",
    "since": "2024",
    "titles": 0,
    "past": [
     "🤷‍♂️ (2025, 5-9)",
     "Team 13 (2024, third place)"
    ],
-   "w7": "Week 13: lost to Hold My DK 134.08-139.86 (final). Week 14: vs The Champ",
+   "w7": "Week 13: lost to Hold My DK 134.08-139.86. Week 14: vs The Champ, 17.5-point underdog",
    "inj": [
     "Alec Pierce (IR)",
     "Antonio Williams (out)",
     "Cam Skattebo (out)",
     "Jaxson Dart (IR)",
+    "Jordan Addison (questionable)",
     "Michael Wilson (IR)",
     "Omar Cooper Jr. (out)",
     "Tyjae Spears (IR)",
@@ -635,50 +645,50 @@
     "Wan'Dale Robinson (IR)"
    ],
    "body": [
-    "134.08 was the fourth-best score of the week and lost. Pat Bryant 30.0, Bo Nix 28.92, Spencer Rattler 17.56 in his first start of the season. Kyle McCord scored 13.28 on the bench.",
-    "4‑9 and done. Week 14 vs The Champ, which needs it. JAY2913 has six first-round picks over the next three drafts, second only to me."
+    "Lost to Hold My DK 134.08-139.86, the fourth-best score of the week. Pat Bryant 30.0, Bo Nix 28.92, Spencer Rattler 17.56. Kyle McCord scored 13.28 on the taxi squad.",
+    "4‑9, five straight losses, eliminated. Week 14 vs The Champ. JAY2913 owns six first-round picks over the next three drafts, second only to me."
    ]
   },
   {
    "key": "cbk",
    "name": "I Chase Brown Kids",
    "own": "ZachCarroll09",
-   "rec": "5-7",
-   "pf": "1473.80",
-   "ap": "60-72",
+   "rec": "5-8",
+   "pf": "1575.50",
+   "ap": "63-80",
    "since": "2024",
    "titles": 0,
    "past": [
     "I Chase Brown Kids (2025, 4-10)",
     "Bang Bros (2024, 11-3)"
    ],
-   "w7": "Week 13: trails The Champ 95.10-128.86, Javonte Williams left (14.8-point underdog). Week 14: vs Asian Jim",
+   "w7": "Week 13: lost to The Champ 101.70-128.86. Week 14: vs Asian Jim, favored by 13.1 (66%)",
    "inj": [
     "Garrett Nussmeier (out)",
-    "Jayden Daniels (out)",
+    "Jayden Daniels (day-to-day, clean mri)",
     "Jaylin Lane (IR)",
     "Rashod Bateman (questionable)",
     "Xavier Legette (IR)"
    ],
    "body": [
-    "Cam Ward scored 32.1 and Carnell Tate 31.7 in Tennessee's win, with Tate going for 187 yards. Jayden Daniels left with an ankle injury after scoring 0.4; X-rays were negative and he has more tests Monday.",
-    "ZachCarroll09 got the bye-week guys out of the lineup this week. Javonte Williams needs 33.77 tonight. Lose and it's 5‑8 and out of the race."
+    "Lost to The Champ 101.70-128.86. Cam Ward 32.1, Carnell Tate 31.7. Javonte Williams scored 6.6 on Monday night. Blake Corum scored 14.0 on the bench while Brian Thomas Jr. scored 0.0.",
+    "5‑8 and eliminated. Jayden Daniels' MRI came back clean. Week 14 vs Asian Jim, with a chance to end ManicOrientals' season too."
    ]
   },
   {
    "key": "jim",
    "name": "Asian Jim",
    "own": "ManicOrientals",
-   "rec": "6-6",
-   "pf": "1399.04",
-   "ap": "57-75",
+   "rec": "6-7",
+   "pf": "1460.04",
+   "ap": "57-86",
    "since": "2024",
    "titles": 0,
    "past": [
     "Who Shot Rick (2025, 7-7)",
     "Who Shot Rick (2024, 9-5)"
    ],
-   "w7": "Week 13: trails Jefferson’s Reserve 55.80-113.38, Jaxon Smith-Njigba left (32.2-point underdog). Week 14: vs I Chase Brown Kids",
+   "w7": "Week 13: lost to Jefferson’s Reserve 61.00-113.38. Week 14: vs I Chase Brown Kids, 13.1-point underdog",
    "inj": [
     "Elijah Arroyo (IR)",
     "Jack Strand (out)",
@@ -688,24 +698,24 @@
     "Tyler Shough (out)"
    ],
    "body": [
-    "55.80 is the lowest score of the week. Daniel Jones started at quarterback and scored 0. Malachi Fields 3.9, Tre' Harris 1.9, Austin Ekeler 4.7. Hunter Henry scored 11.8 on the bench.",
-    "Smith-Njigba needs 57.58 tonight. A loss makes it 6‑7, and it starts the night 153.40 points for behind Jefferson’s Reserve. Week 14 vs I Chase Brown Kids. Two playoff trips in two years; this would be the first miss."
+    "Lost to Jefferson’s Reserve 61.00-113.38, the lowest score of the week. Daniel Jones started and scored 0; he's on Atlanta's practice squad. Jaxon Smith-Njigba scored 5.2 on Monday night. Hunter Henry scored 11.8 on the bench.",
+    "6‑7. Needs a win, losses by The Champ and Jefferson’s Reserve, and a 148.20-point swing on Jefferson’s Reserve. Jones and Trey McBride (bye) are still starting."
    ]
   },
   {
    "key": "bill",
    "name": "StrngeJhnsonHurtsmyBoutte",
    "own": "Bill_Buttlicker",
-   "rec": "3-9",
-   "pf": "1224.76",
-   "ap": "29-103",
+   "rec": "3-10",
+   "pf": "1343.86",
+   "ap": "35-108",
    "since": "2024",
    "titles": 0,
    "past": [
     "8==👊🏼✊🏼==D💦 🫨 (2025, 4-10)",
     "BTaylor is still my bitch (2024, 3-11)"
    ],
-   "w7": "Week 13: trails LigmaBrocksAndLoveMyPenix 92.10-169.24, Zach Charbonnet left (83.3-point underdog). Week 14: vs Kraft for Cash",
+   "w7": "Week 13: lost to LigmaBrocksAndLoveMyPenix 119.10-173.54. Week 14: vs Kraft for Cash, 31.6-point underdog",
    "inj": [
     "Adam Randall (out)",
     "Brenton Strange (out)",
@@ -715,24 +725,24 @@
     "Parker Washington (out)"
    ],
    "body": [
-    "Benched Brenton Strange. Started Tommy DeVito (25.7) over Shedeur Sanders (29.86). Tyler Allgeier scored 25.3. Charbonnet plays tonight and it doesn't matter.",
-    "3‑10 after tonight. Week 14 vs Kraft for Cash, and Allgeier is on bye with Arizona, still in my lineup as of this morning. Twelve first-round picks over the next three drafts. That's the plan. It has to be."
+    "Lost to LigmaBrocksAndLoveMyPenix 119.10-173.54. Zach Charbonnet 27.0, Tommy DeVito 25.7, Tyler Allgeier 25.3. AJ Barner scored 17.1 on the bench while Dalton Schultz started and scored 1.5. Shedeur Sanders scored 29.86 on the taxi squad.",
+    "3‑10. Week 14 vs Kraft for Cash. Allgeier is on an Arizona bye and still in my lineup. Twelve first-round picks over the next three drafts."
    ]
   },
   {
    "key": "bourbon",
    "name": "Bourbon Lover",
    "own": "paknight12",
-   "rec": "3-9",
-   "pf": "1303.86",
-   "ap": "43-89",
+   "rec": "3-10",
+   "pf": "1385.26",
+   "ap": "45-98",
    "since": "2024",
    "titles": 0,
    "past": [
     "Bourbon Lover (2025, 6-8)",
     "Bourbon Lover (2024, 5-9)"
    ],
-   "w7": "Week 13: trails Kraft for Cash 63.30-94.66, Dak Prescott and Sam Darnold left (8.5-point underdog). Week 14: vs Catfan94’s Farm Team",
+   "w7": "Week 13: lost to Kraft for Cash 81.40-116.56. Week 14: vs Catfan94’s Farm Team, 72.9-point underdog",
    "inj": [
     "Barion Brown (questionable)",
     "Dontayvion Wicks (IR)",
@@ -744,21 +754,21 @@
     "Rico Dowdle (out)"
    ],
    "body": [
-    "Sold Tony Pollard to The Champ Sunday morning for two 2028 second-round picks. That's the right move at 3‑9 with a 29-year-old running back.",
-    "Aaron Jones Sr. 17.8, Khalil Shakir 20.0. Prescott and Darnold need 31.36 more than CeeDee Lamb tonight to knock Kraft for Cash out of a clinch."
+    "Lost to Kraft for Cash 81.40-116.56. Dak Prescott 11.82, Sam Darnold 6.28, Khalil Shakir 20.0, Aaron Jones Sr. 17.8.",
+    "3‑10, five straight losses. Prescott is on bye in Week 14 and Lamar Jackson and Drew Lock are on IR, so paknight12 needs a quarterback off waivers to field a full lineup against Catfan94’s Farm Team."
    ]
   },
   {
    "key": "dell",
    "name": "Dude, Your Getting a Dell",
    "own": "Br0phy",
-   "rec": "1-11",
-   "pf": "959.70",
-   "ap": "7-125",
+   "rec": "1-12",
+   "pf": "1028.86",
+   "ap": "8-135",
    "since": "2026",
    "titles": 0,
    "past": [],
-   "w7": "Week 13: trails Catfan94’s Farm Team 65.46-156.62, Rashid Shaheed left (87.3-point underdog). Week 14: vs LigmaBrocksAndLoveMyPenix",
+   "w7": "Week 13: lost to Catfan94’s Farm Team 69.16-156.62. Week 14: vs LigmaBrocksAndLoveMyPenix, 97.7-point underdog",
    "inj": [
     "Brenen Thompson (IR)",
     "Dallas Goedert (out)",
@@ -772,143 +782,142 @@
     "Tyreek Hill (questionable)"
    ],
    "body": [
-    "Kedon Slovis, picked up Friday, scored 29.86. Rhamondre Stevenson 16.1. Deebo Samuel Sr. and Dallas Goedert started and were both Out.",
-    "1‑11 going to 1‑12. Week 14 vs LigmaBrocksAndLoveMyPenix. Both Samuel and Goedert are still in the Week 14 lineup."
+    "Lost to Catfan94’s Farm Team 69.16-156.62. Kedon Slovis 29.86, Rhamondre Stevenson 16.1. Deebo Samuel Sr. and Dallas Goedert started and scored 0.",
+    "1‑12. Week 14 vs LigmaBrocksAndLoveMyPenix. Slovis is on an Arizona bye and Tyreek Hill has no team; both are on the roster, Slovis in the lineup. Jacoby Brissett is on the bench."
    ]
   }
  ],
  "rumors": [
   {
    "src": "Per league sources",
-   "t": "TJohn91 reportedly made both Sunday-morning trades from the parking lot of a Bass Pro Shops and described the Puka Nacua deal as 'buying the canoe in December so it's ready in April.'"
+   "t": "BTaylor1 reportedly celebrated the clinch by framing CeeDee Lamb's Monday box score next to Dak Prescott's and labeling the pair 'Before' and 'After.'"
   },
   {
    "src": "Sources close to the situation",
-   "t": "TheMoneyTeam2302 is said to have accepted the Nico Collins trade so fast that Sleeper flagged him for being a bot. He passed the CAPTCHA by identifying every square with a traffic light and a 2027 first-round pick he no longer owns."
+   "t": "ManicOrientals is said to have kept Daniel Jones in the lineup after learning practice squads hold practice. 'He's practicing,' ManicOrientals reportedly said. 'What else do you want.'"
   },
   {
    "src": "Per a person familiar",
-   "t": "jmello16 reportedly kept Kirk Cousins on the bench 'so Justin Jefferson wouldn't feel watched.' Jefferson scored 40.4. jmello16 is now considering benching everyone."
+   "t": "TJohn91 has reportedly printed the points-for standings, circled the 6.72-point gap to Kraft for Cash, and taped it to the ceiling above his bed so it's the first thing he sees."
   },
   {
    "src": "League insiders say",
-   "t": "paknight12 has reportedly framed the two 2028 second-round picks from the Tony Pollard trade and hung them in the guest bathroom next to a signed photo of Pollard that turned out to be Tony Romo."
-  },
-  {
-   "src": "Per league sources",
-   "t": "ManicOrientals is said to have kept Daniel Jones in the lineup on the theory that 'third string is just first string spelled differently.' Jones scored 0. The theory is under review."
+   "t": "Catfan94 is said to have tried to bench Saquon Barkley harder, but Sleeper doesn't have a deeper bench. He has asked support for a basement."
   },
   {
    "src": "A source who asked not to be named",
-   "t": "BTaylor1 will reportedly watch Monday Night Football with the sound off and a stopwatch, timing every Dak Prescott pass that doesn't go to CeeDee Lamb as 'a personal attack.'"
+   "t": "paknight12 reportedly asked whether Dak Prescott can start on his bye week 'as a hype man.' Sleeper says no. paknight12 has appealed to the commissioners, Catfan94 and TJohn91, both of whom are busy winning."
   },
   {
    "src": "Per a source in the building",
-   "t": "Br0phy reportedly can't remove Deebo Samuel Sr. and Dallas Goedert from the lineup because he believes the lineup screen is 'view only, like a museum.' Br0phy has been asked to stop touching the glass."
+   "t": "Br0phy is said to believe Kedon Slovis is 'not on bye, just shy,' and plans to leave him in the lineup with a note of encouragement."
+  },
+  {
+   "src": "Per league sources",
+   "t": "jmello16 reportedly offered Justin Jefferson a share of the team name in exchange for another 40-point game. Jefferson’s Reserve would become Jefferson’s Reserve. Negotiations stalled on what changed."
   },
   {
    "src": "Per my own sources (me)",
-   "t": "Bill_Buttlicker reportedly started Tommy DeVito over Shedeur Sanders after flipping a coin, losing, and then flipping it again until it agreed with him. It never agreed with him."
+   "t": "Bill_Buttlicker has reportedly discovered the taxi squad is not, in fact, a waiting room for an actual taxi to the lineup. He has been sitting with Shedeur Sanders in it since August, both of them looking at the door."
   }
  ],
  "trades": [
   {
-   "a": "I Chase Brown Kids",
-   "aget": [
-    "Kirk Cousins"
-   ],
-   "b": "Jefferson’s Reserve",
-   "bget": [
-    "Blake Corum"
-   ],
-   "why": "Jefferson’s Reserve has Cousins on the bench scoring 29.18 and needs a running back with Bhayshul Tuten out. I Chase Brown Kids gets quarterback insurance with Jayden Daniels getting more tests on his ankle.",
-   "tag": "Both sides win"
-  },
-  {
-   "a": "Kraft for Cash",
+   "a": "Jefferson’s Reserve",
    "aget": [
     "Saquon Barkley"
    ],
    "b": "LigmaBrocksAndLoveMyPenix",
    "bget": [
-    "Jalen Coker"
+    "Braelon Allen"
    ],
-   "why": "Barkley is 29 and sitting on a bench that doesn't need him. Coker is 25. Kraft for Cash gets a playoff running back, Catfan94 gets younger.",
+   "why": "Barkley scored 25.3 on a bench that doesn't need him, and Jefferson’s Reserve has a hole at running back for a must-win week. Allen is 22; Barkley is 29. Catfan94 gets younger for nothing he'll miss.",
    "tag": "Contender buys"
   },
   {
-   "a": "Asian Jim",
-   "aget": [
-    "Baker Mayfield"
-   ],
-   "b": "Catfan94’s Farm Team",
-   "bget": [
-    "Ladd McConkey"
-   ],
-   "why": "Asian Jim started a quarterback who scored 0. Catfan94’s Farm Team has Mayfield scoring 22.36 on the bench and could use a 25-year-old receiver.",
-   "tag": "Fair"
-  },
-  {
-   "a": "Hold My DK",
+   "a": "Kraft for Cash",
    "aget": [
     "Aaron Jones Sr."
    ],
    "b": "Bourbon Lover",
    "bget": [
-    "Kyle Williams"
+    "Caleb Douglas"
    ],
-   "why": "Bourbon Lover is selling vets now, starting with Tony Pollard. Jones is 32. Williams is 24 and on the Hold My DK taxi squad, and TheMoneyTeam2302 doesn't do 'later.'",
+   "why": "Bourbon Lover is selling and Jones is 32. Kraft for Cash gets a playoff running back; paknight12 gets a 23-year-old receiver off the taxi squad.",
+   "tag": "Both sides win"
+  },
+  {
+   "a": "The Champ",
+   "aget": [
+    "Josh Downs"
+   ],
+   "b": "Hold My DK",
+   "bget": [
+    "Audric Estime"
+   ],
+   "why": "Downs scored 16.1 on the Hold My DK bench. The Champ needs a receiver with Tee Higgins uncertain. TheMoneyTeam2302 has no picks, so a 23-year-old running back is the closest thing to one.",
+   "tag": "Fair"
+  },
+  {
+   "a": "Catfan94’s Farm Team",
+   "aget": [
+    "Javonte Williams"
+   ],
+   "b": "I Chase Brown Kids",
+   "bget": [
+    "Dylan Sampson"
+   ],
+   "why": "I Chase Brown Kids is eliminated and Williams is 26 and averages 17.98. Catfan94’s Farm Team gets a playoff back for Weeks 15-17; ZachCarroll09 gets a 22-year-old off the taxi squad.",
    "tag": "Rebuild move"
   },
   {
-   "a": "Kraft for Cash",
+   "a": "Asian Jim",
    "aget": [
-    "Jakobi Meyers"
+    "Geno Smith"
    ],
-   "b": "StrngeJhnsonHurtsmyBoutte",
+   "b": "OBJAY",
    "bget": [
-    "Nicholas Singleton"
+    "Michael Mayer"
    ],
-   "why": "I'm 3‑9 and Meyers is 30. Singleton is 22. Kraft for Cash gets a receiver for the stretch run against... me.",
+   "why": "Asian Jim needs a quarterback who isn't on a practice squad. OBJAY is done and Smith is 36. Mayer is 25.",
    "tag": "Both sides win"
   },
   {
    "a": "Dude, Your Getting a Dell",
    "aget": [
-    "Ja'Marr Chase"
+    "Josh Allen"
    ],
    "b": "LigmaBrocksAndLoveMyPenix",
    "bget": [
-    "Kedon Slovis"
+    "Jacoby Brissett"
    ],
-   "why": "Slovis scored 29.86 once. Chase is Ja'Marr Chase. Catfan94 would have to be unconscious.",
+   "why": "Catfan94 swaps a 30.18-point quarterback for the guy who'd be starting for Dude, Your Getting a Dell on bye week. He'd have to lose a bet.",
    "tag": "Atrocious",
    "bad": true
   },
   {
    "a": "OBJAY",
    "aget": [
-    "Christian McCaffrey"
+    "Brock Purdy"
    ],
-   "b": "Hold My DK",
+   "b": "Catfan94’s Farm Team",
    "bget": [
-    "Spencer Rattler"
+    "Kyle McCord"
    ],
-   "why": "TheMoneyTeam2302 sees 'first start of the season, 17.56' and sends a 24.8-point running back for it. Bold. Wrong.",
+   "why": "Purdy scored 36.82 last week. McCord scored 13.28 on a taxi squad. jrsmith1391 would need to be asleep with his thumb on the accept button.",
    "tag": "Atrocious",
    "bad": true
   },
   {
-   "a": "Catfan94’s Farm Team",
+   "a": "StrngeJhnsonHurtsmyBoutte",
    "aget": [
-    "Shedeur Sanders",
-    "Travis Hunter"
+    "Bijan Robinson"
    ],
-   "b": "StrngeJhnsonHurtsmyBoutte",
+   "b": "I Chase Brown Kids",
    "bget": [
-    "Joe Milton"
+    "Chris Rodriguez Jr."
    ],
-   "why": "I give up a 24-year-old who scored 29.86 and a 23-year-old two-way guy for the quarterback who started over Baker Mayfield. This is how I got to 3‑9.",
+   "why": "I'd get a 24-year-old who averages 20.43 for a guy who scored 3.2 in my flex. ZachCarroll09 is rebuilding, not donating.",
    "tag": "Atrocious",
    "bad": true
   }
@@ -917,79 +926,79 @@
   "trying": [
    [
     "Asian Jim",
-    "Started Daniel Jones, who scored 0, in a 6‑6 elimination game. 55.80 is the lowest score of the week. ManicOrientals, Kyler Murray scored 0 too, but Hunter Henry's 11.8 sat on the bench."
+    "Started Daniel Jones, on Atlanta's practice squad, in an elimination game and scored 61.00. Jones and a bye-week Trey McBride are both in the Week 14 lineup. ManicOrientals, the season is still technically alive. Act like it."
    ],
    [
     "Dude, Your Getting a Dell",
-    "Deebo Samuel Sr. and Dallas Goedert were Out and started anyway, again, and they're both in the Week 14 lineup too. Br0phy, it's two clicks."
+    "Deebo Samuel Sr. and Dallas Goedert started and scored 0 again. Now Kedon Slovis is starting on a bye and Jacoby Brissett is on the bench. Br0phy, it's still two clicks."
    ],
    [
     "StrngeJhnsonHurtsmyBoutte",
-    "Fixed the tight end and then picked DeVito over Shedeur Sanders' 29.86. Tyler Allgeier is on bye in Week 14 and still starting. I'm on my own hot seat."
+    "AJ Barner's 17.1 on the bench behind Dalton Schultz's 1.5, Shedeur Sanders' 29.86 on the taxi squad, and Tyler Allgeier starting on a bye. I'm sitting on my own hot seat."
    ]
   ],
   "gfy": [
    [
-    "Hold My DK",
-    "12‑1, beat OBJAY's 134.08, and picked up Nico Collins from the defending champ on Sunday morning. Go f*** yourself, TheMoneyTeam2302."
-   ],
-   [
-    "Jefferson’s Reserve",
-    "Started a guy who was ruled out, benched a 29.18-point quarterback, and leads by 57.58 because Justin Jefferson scored 40.4. Go f*** yourself, jmello16."
-   ],
-   [
     "LigmaBrocksAndLoveMyPenix",
-    "169.24 with 25.3 from Saquon Barkley on the bench and Pickens still to play. Go f*** yourself, Catfan94."
+    "173.54, nine straight wins, a bye locked, and Saquon Barkley's 25.3 on the bench. Go f*** yourself, Catfan94."
+   ],
+   [
+    "Kraft for Cash",
+    "Clinched with CeeDee Lamb outscoring both Bourbon Lover quarterbacks in the same game. Go f*** yourself, BTaylor1."
+   ],
+   [
+    "Catfan94’s Farm Team",
+    "Six straight wins, 156.62, and Brock Purdy at 36.82. Go f*** yourself, jrsmith1391."
    ]
   ]
  },
  "lines": [
   {
-   "fav": "Kraft for Cash",
-   "dog": "Bourbon Lover",
-   "spread": "-8.5",
-   "total": "222.9",
-   "note": "Kraft for Cash leads 94.66 to 63.30 with CeeDee Lamb left. Bourbon Lover has Dak Prescott and Sam Darnold, so it's Cowboys against Cowboys tonight. Season averages make it 115.7 to 107.2, and a Kraft for Cash win clinches a playoff spot.",
-   "prob": 61
-  },
-  {
-   "fav": "The Champ",
-   "dog": "I Chase Brown Kids",
-   "spread": "-14.8",
-   "total": "242.9",
-   "note": "The Champ is done at 128.86, with Tony Pollard scoring 13.7 hours after the trade. I Chase Brown Kids has 95.10 and Javonte Williams tonight, counted at his 18.93 average. He needs 33.77; he scored 33.3 last week.",
-   "prob": 68
-  },
-  {
-   "fav": "Jefferson’s Reserve",
-   "dog": "Asian Jim",
-   "spread": "-32.2",
-   "total": "194.5",
-   "note": "Justin Jefferson scored 40.4 and Jefferson’s Reserve finished at 113.38, zero from Bhayshul Tuten and all. Asian Jim has 55.80 and Jaxon Smith-Njigba tonight, counted at 25.36. He'd need 57.58.",
+   "fav": "Hold My DK",
+   "dog": "Jefferson’s Reserve",
+   "spread": "-31.7",
+   "total": "279.1",
+   "note": "The highest total on the board. Hold My DK averages 155.4 and has a bye locked; Jefferson’s Reserve averages 123.7 and needs this one. Justin Jefferson's 40.4 last week is the only way the line moves.",
    "prob": 85
   },
   {
-   "fav": "Hold My DK",
-   "dog": "OBJAY",
-   "spread": "-5.8",
-   "total": "273.9",
-   "note": "Final: Hold My DK 139.86, OBJAY 134.08. Pat Bryant scored 30.0 and Bo Nix 28.92, and OBJAY still lost. Hold My DK is 12‑1.",
-   "prob": 99
+   "fav": "Kraft for Cash",
+   "dog": "StrngeJhnsonHurtsmyBoutte",
+   "spread": "-31.6",
+   "total": "236.9",
+   "note": "Kraft for Cash clinched and still starts CeeDee Lamb on a Dallas bye; the line assumes Jonathan Taylor moves in. I start Tyler Allgeier on an Arizona bye. If I win, The Champ can pass Kraft for Cash for the 4 seed.",
+   "prob": 85
   },
   {
-   "fav": "LigmaBrocksAndLoveMyPenix",
-   "dog": "StrngeJhnsonHurtsmyBoutte",
-   "spread": "-83.3",
-   "total": "286.2",
-   "note": "LigmaBrocksAndLoveMyPenix leads 169.24 to 92.10. Jordan Love 31.76, Josh Allen 30.18, Rome Odunze 27.9, Ja'Marr Chase 27.2, with Saquon Barkley's 25.3 on the bench. George Pickens and Zach Charbonnet are left, counted at season averages.",
-   "prob": 99
+   "fav": "The Champ",
+   "dog": "OBJAY",
+   "spread": "-17.5",
+   "total": "248.9",
+   "note": "The Champ averages 137.3 to OBJAY's 115.7, nudged down because Tee Higgins is a 'we'll see' with a hamstring. TJohn91 needs the win to stay ahead of Asian Jim and chase the 4 seed.",
+   "prob": 71
   },
   {
    "fav": "Catfan94’s Farm Team",
+   "dog": "Bourbon Lover",
+   "spread": "-72.9",
+   "total": "229.4",
+   "note": "Catfan94’s Farm Team averages 151.1 and has won six straight. Bourbon Lover's Dak Prescott is on bye and every other quarterback on the roster is on IR. Keon Coleman and Rico Dowdle are still starting too.",
+   "prob": 99
+  },
+  {
+   "fav": "I Chase Brown Kids",
+   "dog": "Asian Jim",
+   "spread": "-13.1",
+   "total": "221.6",
+   "note": "The lowest total of the week. Asian Jim's season rides on Daniel Jones, third on Atlanta's depth chart, with Trey McBride on bye. I Chase Brown Kids is out and still favored; Jayden Daniels' MRI came back clean.",
+   "prob": 66
+  },
+  {
+   "fav": "LigmaBrocksAndLoveMyPenix",
    "dog": "Dude, Your Getting a Dell",
-   "spread": "-87.3",
-   "total": "225.9",
-   "note": "Brock Purdy scored 36.82 and Catfan94’s Farm Team finished at 156.62. Dude, Your Getting a Dell has 65.46 with Rashid Shaheed left, after starting Deebo Samuel Sr. and Dallas Goedert, both Out.",
+   "spread": "-97.7",
+   "total": "224.4",
+   "note": "LigmaBrocksAndLoveMyPenix averages 165.6; Dude, Your Getting a Dell averages 79.1 and starts Kedon Slovis on an Arizona bye. The line assumes Jacoby Brissett moves in. It doesn't help much.",
    "prob": 99
   }
  ],
@@ -1003,24 +1012,28 @@
    "https://api.sleeper.com/schedule/nfl/regular/2026"
   ],
   [
-   "Puka Nacua undergoes MCL surgery (4for4)",
-   "https://www.4for4.com/news/puka-nacua-undergoes-mcl-surgery-expected-miss-couple-months"
+   "Cowboys-Seahawks: What we learned from Seattle's 36-10 win (NFL.com)",
+   "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas"
   ],
   [
-   "Commanders QB Jayden Daniels injures ankle in loss to Titans (NFL.com)",
-   "https://www.nfl.com/news/commanders-qb-jayden-daniels-ankle-injury-titans"
+   "Jayden Daniels (ankle) comes back with clean MRI (FantasyPros)",
+   "https://www.fantasypros.com/nfl/news/624986/jayden-daniels-ankle-comes-back-with-clean-mri.php"
   ],
   [
-   "Titans beat Commanders 27-20 (TennesseeTitans.com)",
-   "https://www.tennesseetitans.com/news/titans-beat-commanders-27-20-to-get-second-win-of-season"
+   "Falcons rule out QB Michael Penix Jr. for Week 14 (NFL.com)",
+   "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton"
   ],
   [
-   "Falcons fall to Lions as Penix exits with injury (AJC)",
-   "https://www.ajc.com/sports/2026/12/falcons-fall-to-lions-in-fifth-straight-loss-as-penix-exits-with-injury/"
+   "Patriots Week 14 injury report (Sports Illustrated)",
+   "https://www.si.com/nfl/patriots/onsi/patriots-week-14-injury-report-getting-healthier-ahead-of-vikings-matchup"
   ],
   [
-   "Week 13 Injury Report: Cowboys rule out 5 for Monday night (Inside The Star)",
-   "https://insidethestar.com/week-13-injury-report-cowboys-rule-out-5-for-monday-night"
+   "Tee Higgins status uncertain for Week 14 (FantasyPros)",
+   "https://www.fantasypros.com/nfl/news/624999/tee-higgins-hamstring-status-uncertain-week-14.php"
+  ],
+  [
+   "NFL injury report, Week 14 (Yahoo Sports)",
+   "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-14-latest-news-updates-for-jahmyr-gibbs-jayden-daniels-more-players-for-fantasy-football-183703976.html"
   ]
  ],
  "columnists": [
@@ -1055,88 +1068,89 @@
  ],
  "columns": [
   {
-   "id": "mouth-w13mon",
+   "id": "mouth-w14tue",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "TJohn91 TRADED NICO COLLINS FOR A GUY WHO PLAYS NEXT YEAR!! AND THEN WON!!",
-   "dek": "Hugh G. Rection has been yelling about the Sunday-morning trades since 11:12 AM and has been asked to leave a Dunkin' drive-thru.",
+   "title": "CEEDEE LAMB OUTSCORED HIS OWN QUARTERBACKS AND Kraft for Cash IS IN!!",
+   "dek": "Hugh G. Rection watched Monday night standing up the entire time and has not sat down since.",
    "body": [
-    "SUNDAY MORNING!! 11:11 AM!! The Champ IS 6‑6!! TJohn91 TRADES A HEALTHY NICO COLLINS FOR PUKA NACUA, WHO'S NOT PLAYING AGAIN UNTIL 2027!! IN A PLAYOFF RACE!! I SPILLED A COOLATTA!!",
-    "THEN FORTY MINUTES LATER HE BUYS TONY POLLARD FOR TWO SECONDS!! AND THEN HE SCORES 128.86!! MATTHEW GOLDEN 24.1!! KEENAN ALLEN 22.4!! THE MAN SOLD HIS WR2 AND HIS WRS GOT BETTER!! HOW!!",
-    "AND NICO COLLINS SCORED 3.5 FOR Hold My DK ON SUNDAY NIGHT!! 3.5!! TWO TITLES!! TWO!! THIS IS WHY!! IT'S A DYNASTY LEAGUE, HUGH!! I KNOW!! I KNOW IT'S A DYNASTY LEAGUE!!",
-    "AND Bourbon Lover!! YOU SOLD POLLARD!! GOOD!! NOW DAK AND DARNOLD TONIGHT!! RUIN Kraft for Cash's CLINCH!! DO IT FOR THE CONTENT!!"
+    "MONDAY NIGHT!! Kraft for Cash NEEDS IT!! Bourbon Lover HAS DAK AND DARNOLD IN THE SAME GAME AS LAMB!! THIS IS THE MOST FANTASY THING THAT HAS EVER HAPPENED!!",
+    "DAK THROWS TWO PICKS AND FUMBLES!! 11.82!! DARNOLD 6.28!! LAMB 21.9!! LAMB BEAT BOTH QUARTERBACKS BY HIMSELF!! 116.56 TO 81.40!! CLINCHED!! I KNOCKED OVER A LAMP!!",
+    "AND NOW!! THE LAST WEEK!! The Champ IS 6.72 POINTS FOR BEHIND Kraft for Cash!! SIX POINT SEVEN TWO!! AND Kraft for Cash PLAYS Bill_Buttlicker!! THE 3‑10 GUY IS THE KINGMAKER!! WHAT IS THIS LEAGUE!!",
+    "AND Asian Jim STILL HAS A PRACTICE-SQUAD QUARTERBACK IN THE LINEUP!! IN AN ELIMINATION WEEK!! ManicOrientals!! I'M BEGGING!! TWO CLICKS!!"
    ]
   },
   {
-   "id": "tre-w13mon",
+   "id": "tre-w14tue",
    "by": "tre",
    "kicker": "Column",
-   "title": "Jefferson’s Reserve is winning with a zero in the lineup. Asian Jim is losing with one.",
-   "dek": "Same mistake, two outcomes. One of them had Justin Jefferson.",
+   "title": "Jefferson’s Reserve got here on one man’s back. That won’t work against Hold My DK.",
+   "dek": "Justin Jefferson can’t score 40.4 every week. jmello16 has to manage like it.",
    "body": [
-    "Both 6‑6 teams went into Sunday with a dead spot. Jefferson’s Reserve kept Bhayshul Tuten, ruled out Friday. Asian Jim kept Daniel Jones, third on Atlanta's depth chart. Neither manager moved.",
-    "Jefferson’s Reserve is about to survive because Justin Jefferson scored 40.4. That's not a plan. That's a superstar bailing out his manager. Kirk Cousins threw him the ball and scored 29.18 from jmello16's bench.",
-    "Asian Jim didn't have a 40-point guy. It had 55.80 points and Hunter Henry's 11.8 on the bench. You don't get to be bad at lineups and lucky at the same time. One team got the luck.",
-    "Now jmello16 plays Hold My DK for a playoff spot. Set the lineup like it matters. It does."
+    "Jefferson’s Reserve is 7‑6 because Justin Jefferson scored 40.4 and Asian Jim scored 61.00. That's the truth. Kirk Cousins scored 29.18 on the bench and Emanuel Wilson ran for 87 yards on the bench. The lineup didn't win that game. One player did.",
+    "Hold My DK averages 155.4. Jefferson’s Reserve averages 123.7. That's a 31.7-point gap, and Hold My DK has nothing to play for except the 1 seed. TheMoneyTeam2302 will play to win anyway. That's who he is.",
+    "Here's the good news for jmello16: a loss probably doesn't kill you. Asian Jim needs a 148.20-point swing. But 'probably' is how teams end up watching the playoffs. Set the lineup like it's an elimination game.",
+    "First season in the league, 7‑6, one win from the dance. Don't back in. Win it."
    ]
   },
   {
-   "id": "dale-w13mon",
+   "id": "dale-w14tue",
    "by": "dale",
    "kicker": "Strategy",
-   "title": "4 Monday-night moves from Holden McGroin, who has already watched the game in his head and lost",
+   "title": "5 Week 14 moves from Holden McGroin, who once started a punter at quarterback on purpose",
    "dek": "Confidently wrong since the first lawn chair.",
    "body": [
-    "1. BTaylor1, you need CeeDee Lamb to outscore Dak Prescott and Sam Darnold by less than 31.36. The smart move is to root for Dak. Every pass to Lamb helps you. Every pass to anyone else, call the league office.",
-    "2. ZachCarroll09, Javonte Williams needs 33.77. He scored 33.3 last week. He only has to score 0.47 more than his best game in a month. That's basically a lock. (It is not a lock.)",
-    "3. ManicOrientals, Jaxon Smith-Njigba needs 57.58. He averages 25.36. So he only needs to play the game twice. Call the NFL and ask.",
-    "4. Bill_Buttlicker, Tyler Allgeier is on bye in Week 14. Leave him in. Teams on bye are rested. Rested players score more. I learned this finishing 14th in a 12-team league."
+    "1. BTaylor1, you clinched, so leave CeeDee Lamb in on his bye. A clinched team shouldn't try. Trying is for teams that aren't in. (The Champ is 6.72 points for behind you. Start Jonathan Taylor.)",
+    "2. paknight12, Dak Prescott is on bye and every other quarterback you own is on IR. Start Dak anyway. Byes are just short weeks that last a whole week.",
+    "3. ManicOrientals, you need a 148.20-point swing on Jefferson’s Reserve. Daniel Jones scored 0 last week. If he scores 0 again, that's consistency, and consistency wins championships.",
+    "4. Br0phy, Kedon Slovis scored 29.86 and then Arizona went on bye. That means he's undefeated this week. Never bench an undefeated quarterback.",
+    "5. Bill_Buttlicker, Shedeur Sanders is on your taxi squad. Leave him there. Taxis go places. Your lineup doesn't."
    ]
   },
   {
-   "id": "gary-w13mon",
+   "id": "gary-w14tue",
    "by": "gary",
    "kicker": "Analytics",
-   "title": "Justin Jefferson outscored 72.4 percent of Asian Jim by himself",
-   "dek": "Ivana Humpalot ran Sunday through her spreadsheet and the spreadsheet asked for the day off.",
+   "title": "CeeDee Lamb was 121 percent of his own quarterbacks",
+   "dek": "Ivana Humpalot ran Monday night through the spreadsheet and the spreadsheet asked for a raise.",
    "body": [
-    "Justin Jefferson scored 40.4. Asian Jim scored 55.80. That's 72.4 percent of a whole fantasy team in one guy. By my model, Asian Jim is 1.38 Justin Jeffersons.",
-    "Jefferson’s Reserve's bench quarterbacks, Kirk Cousins (29.18) and J.J. McCarthy (18.02), scored 47.20. That's 84.6 percent of Asian Jim from two guys who weren't even playing for their own fantasy team.",
-    "Shedeur Sanders and Kedon Slovis both scored exactly 29.86. One was on the bench of a 3‑9 team, one started for a 1‑11 team. My model says quarterbacks are worth exactly 29.86 when nobody cares. I stand by it.",
-    "OBJAY scored 134.08 and lost to Hold My DK by 5.78. That's the highest losing score of the week. My model calls this 'moral victory, statistically significant.' JAY2913 calls it 4‑9."
+    "CeeDee Lamb scored 21.9. Dak Prescott and Sam Darnold scored 18.10 combined. So Lamb was 121.0 percent of the quarterbacks throwing to him. By my model, he threw some of his own passes.",
+    "LigmaBrocksAndLoveMyPenix scored 173.54 in Week 13. Asian Jim scored 61.00. That's 2.84 Asian Jims. LigmaBrocksAndLoveMyPenix's all-play record is 122‑21, an 85.3 percent win rate against the whole league. Dude, Your Getting a Dell's is 8‑135, 5.6 percent. Add them together and you get one perfectly average team at 90.9 percent. My model is not great at adding.",
+    "The Champ trails Kraft for Cash by 6.72 points for. That's 0.28 of Matthew Golden's Week 13, or 0.49 of Tony Pollard's first start after the trade. So the 4 seed comes down to half a Pollard. I'm proud of that one.",
+    "Asian Jim needs to outscore Jefferson’s Reserve by 148.20 in one week. Asian Jim's best game this season is 145.68. So it needs its best game, plus 2.52, while Jefferson’s Reserve scores zero. My model rates that 'statistically significant if you squint.'"
    ]
   }
  ],
  "exits": [
   {
-   "p": "Kirk Cousins",
-   "team": "Jefferson’s Reserve",
-   "t": "Scored 29.18 on the bench, throwing to the guy the team is named after, while Trevor Lawrence (9.56) and C.J. Stroud (13.82) started."
-  },
-  {
    "p": "Shedeur Sanders",
    "team": "StrngeJhnsonHurtsmyBoutte",
-   "t": "29.86 on my bench. Tommy DeVito started and scored 25.7. I'd ask for a trade too."
+   "t": "Scored 29.86 on my taxi squad, where I can't start him unless I promote him. I have not promoted him. Tommy DeVito is the Week 14 starter again."
   },
   {
-   "p": "Saquon Barkley",
-   "team": "LigmaBrocksAndLoveMyPenix",
-   "t": "25.3 on the bench while Ollie Gordon II (5.1) and Jameson Williams (3.4) started. On a 169-point team, nobody noticed but Saquon."
+   "p": "AJ Barner",
+   "team": "StrngeJhnsonHurtsmyBoutte",
+   "t": "17.1 on my bench while Dalton Schultz started at tight end and scored 1.5."
   },
   {
-   "p": "Baker Mayfield",
+   "p": "Emanuel Wilson",
+   "team": "Jefferson’s Reserve",
+   "t": "Ran for 87 yards on Monday night and scored 13.2 on the bench while Chris Olave started and scored 1.9."
+  },
+  {
+   "p": "Mason Rudolph",
+   "team": "Hold My DK",
+   "t": "16.14 on the bench while Patrick Mahomes started and scored 13.7."
+  },
+  {
+   "p": "KC Concepcion Jr.",
    "team": "Catfan94’s Farm Team",
-   "t": "22.36 on the bench. Joe Milton started at superflex and scored 14.3."
+   "t": "18.4 on the bench while D'Andre Swift started and scored 4.0."
   },
   {
-   "p": "Hunter Henry",
-   "team": "Asian Jim",
-   "t": "11.8 on the bench while Tre' Harris (1.9) and Austin Ekeler (4.7) started in a 55.80-point week."
-  },
-  {
-   "p": "Blake Corum",
-   "team": "I Chase Brown Kids",
-   "t": "14.0 on the bench. Brian Thomas Jr. started and scored 0.0 in a game I Chase Brown Kids could have used."
+   "p": "Audric Estime",
+   "team": "The Champ",
+   "t": "14.6 on the bench while Jordyn Tyson started and scored 5.8."
   }
  ],
  "history": {
@@ -1159,7 +1173,7 @@
   "facts": [
    [
     "Two for Two",
-    "TJohn91 has won both titles on Sleeper. He went 12-2 in 2024 and 10-4 in 2025, and is 28-12 all time. The Champ leads I Chase Brown Kids 128.86-95.10 with one Monday-night player left, after two trades Sunday morning."
+    "TJohn91 has won both titles on Sleeper. He went 12-2 in 2024 and 10-4 in 2025, and is 29-12 all time. The Champ is 7-6 and needs one more win to make it three playoff trips in three years."
    ],
    [
     "The Bank",
@@ -1171,90 +1185,90 @@
    ],
    [
     "Thirty",
-    "Catfan94 is the first manager to 30 regular-season wins on Sleeper, at 30-10. Bill_Buttlicker is the first to 30 losses, at 10-30."
+    "Catfan94 is the first manager to 30 regular-season wins on Sleeper, at 31-10. Bill_Buttlicker is the first to 30 losses, at 10-31."
    ],
    [
     "39.26",
-    "Br0phy's 39.26 in Week 8 this year is the lowest score in league history by 14.78 points. Dude, Your Getting a Dell finally won in Week 12 and is 1-11."
+    "Br0phy's 39.26 in Week 8 this year is the lowest score in league history by 14.78 points. Dude, Your Getting a Dell is 1-12."
    ]
   ],
   "alltime": [
    [
     "Catfan94",
-    "30-10",
+    "31-10",
     "0",
     "1"
    ],
    [
     "TJohn91",
-    "28-12",
+    "29-12",
     "2",
     "2"
    ],
    [
     "jrsmith1391",
-    "25-15",
+    "26-15",
     "0",
     "1"
    ],
    [
     "BTaylor1",
-    "22-18",
+    "23-18",
     "0",
     "0"
    ],
    [
     "ManicOrientals",
-    "22-18",
+    "22-19",
     "0",
     "0"
    ],
    [
     "TheMoneyTeam2302",
-    "21-19",
+    "22-19",
     "0",
     "0"
    ],
    [
     "ZachCarroll09",
-    "20-20",
+    "20-21",
     "0",
     "0"
    ],
    [
     "JAY2913",
-    "18-22",
+    "18-23",
     "0",
     "0"
    ],
    [
     "paknight12",
-    "14-26",
+    "14-27",
     "0",
     "0"
    ],
    [
     "Bill_Buttlicker",
-    "10-30",
+    "10-31",
     "0",
     "0"
    ],
    [
     "jmello16",
-    "6-6",
+    "7-6",
     "0",
     "0"
    ],
    [
     "Br0phy",
-    "1-11",
+    "1-12",
     "0",
     "0"
    ]
   ]
  },
  "hof": {
-  "note": "Records through Week 12 of 2026, regular season since 2024. Playoff trips count 2024-2025.",
+  "note": "Records through Week 13 of 2026, regular season since 2024. Playoff trips count 2024-2025.",
   "asterisk": "Sleeper history for Gentleman's Dynasty starts in 2024. Anything older is between you and whoever ran it before.",
   "cats": [
    {
@@ -1274,28 +1288,28 @@
     "rows": [
      [
       "Catfan94",
-      "30 wins",
-      "30-10"
+      "31 wins",
+      "31-10"
      ],
      [
       "TJohn91",
-      "28 wins",
-      "28-12"
+      "29 wins",
+      "29-12"
      ],
      [
       "jrsmith1391",
-      "25 wins",
-      "25-15"
+      "26 wins",
+      "26-15"
      ],
      [
       "BTaylor1",
-      "22 wins",
-      "22-18"
+      "23 wins",
+      "23-18"
      ],
      [
       "ManicOrientals",
       "22 wins",
-      "22-18"
+      "22-19"
      ]
     ]
    },
@@ -1305,28 +1319,28 @@
     "rows": [
      [
       "Bill_Buttlicker",
-      "30 losses",
-      "10-30"
+      "31 losses",
+      "10-31"
      ],
      [
       "paknight12",
-      "26 losses",
-      "14-26"
+      "27 losses",
+      "14-27"
      ],
      [
       "JAY2913",
-      "22 losses",
-      "18-22"
+      "23 losses",
+      "18-23"
      ],
      [
       "ZachCarroll09",
-      "20 losses",
-      "20-20"
+      "21 losses",
+      "20-21"
      ],
      [
       "TheMoneyTeam2302",
       "19 losses",
-      "21-19"
+      "22-19"
      ]
     ]
    },
@@ -1433,12 +1447,12 @@
    {
     "t": "The Bank",
     "w": "Bill_Buttlicker",
-    "why": "12 first-round picks over the next three drafts and the worst all-time record in the league at 10-30. Rich and bad."
+    "why": "12 first-round picks over the next three drafts and the worst all-time record in the league at 10-31. Rich and bad."
    },
    {
     "t": "The Mortgage",
     "w": "TheMoneyTeam2302",
-    "why": "Sold every pick in rounds one through four of the next three drafts to go 11-1. Bold. Possibly brilliant. Definitely irreversible."
+    "why": "Sold every pick in rounds one through four of the next three drafts to go 12-1. Bold. Possibly brilliant. Definitely irreversible."
    },
    {
     "t": "The 243",
