@@ -1,5 +1,5 @@
 {
- "updated": "Saturday, Dec 19, 2026 · 7:08 AM ET",
+ "updated": "Sunday, Dec 20, 2026 · 7:08 AM ET",
  "week": 15,
  "ticker": [
   [
@@ -41,98 +41,93 @@
  ],
  "wire": [
   {
-   "h": "jmello16 benches Trevor Lawrence, starts Kirk Cousins",
-   "t": "Jacksonville ruled Trevor Lawrence out Friday, and Quinn Ewers gets the start at Houston. jmello16 has moved Kirk Cousins (20.15 a game) into the Jefferson’s Reserve lineup next to C.J. Stroud. The quarterfinal line drops from 18.6 to 7.9.",
-   "src": "NBC Sports / League matchups",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-two-list-six-as-questionable"
-  },
-  {
-   "h": "Burrow limited Friday, carries no game status",
-   "t": "Joe Burrow (ribs) was limited again Friday but has no game designation for Sunday at Carolina, so he plays. He starts for The Champ. Bryce Young practiced in full and has no status; he starts for Kraft for Cash.",
-   "src": "Bengals.com",
-   "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals"
-  },
-  {
-   "h": "Samaje Perine misses Friday practice, questionable",
-   "t": "Samaje Perine (hip) didn't practice Friday and is questionable for Sunday at 1 p.m. He starts for StrngeJhnsonHurtsmyBoutte. Chase Brown starts for Cincinnati either way.",
-   "src": "Bengals.com",
-   "url": "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals"
-  },
-  {
-   "h": "Charbonnet's status set 90 minutes before kickoff",
-   "t": "Zach Charbonnet (knee) is questionable for Saturday at Philadelphia and is expected to play. Seattle confirms it about 90 minutes before the 5 p.m. ET kickoff. He starts for StrngeJhnsonHurtsmyBoutte.",
-   "src": "Fantasy Footballers",
-   "url": "https://www.thefantasyfootballers.com/news/653775/zach-charbonnet-expected-to-play-saturday-despite-knee-injury/"
-  },
-  {
-   "h": "Darnold's perfect Week 14 was third in Seahawks history",
-   "t": "Sam Darnold went 14-of-18 for 234 yards and five touchdowns against the Giants for a 158.3 passer rating, the third perfect rating in Seattle history. That was 41.36 for Bourbon Lover. He starts again Saturday at Philadelphia.",
-   "src": "NBC Sports",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-week-14-sam-darnold-was-third-seahawks-quarterback-with-a-perfect-passer-rating"
-  },
-  {
-   "h": "DeVito expects to be ready for Monday night",
-   "t": "Tommy DeVito (ribs) sat out Tuesday's practice but said on WEEI he expects to be ready for Monday night at Kansas City. Mike Vrabel: \"I trust Tommy and we'll have a few more days here.\" He's still questionable and starts for StrngeJhnsonHurtsmyBoutte.",
-   "src": "Boston.com",
-   "url": "https://www.boston.com/sports/new-england-patriots/2026/12/15/tommy-devito-injury-practice-update-new-england-patriots-rib-chiefs/"
-  },
-  {
-   "h": "Bieniemy calls out Kelce's sideline conduct",
-   "t": "Eric Bieniemy said Friday that Travis Kelce's sideline exchange during last Sunday's loss to Cincinnati was wrong, and that Kelce came to apologize. Nothing in it touches his availability. Kelce starts for Kraft for Cash Monday night.",
-   "src": "NBC Sports",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-bieniemy-travis-kelces-sideline-conduct-was-wrong-he-needs-to-behave-like-a-captain"
-  },
-  {
-   "h": "Two Saturday games tonight",
-   "t": "Seattle at Philadelphia (5 p.m. ET) and Chicago at Buffalo (8:20 p.m. ET). On the board tonight: D'Andre Swift for Catfan94’s Farm Team, DJ Moore for Kraft for Cash, James Cook III and Luther Burden III for OBJAY, and Sam Darnold for Bourbon Lover.",
+   "h": "DJ Moore scores twice, Kraft for Cash takes the lead",
+   "t": "DJ Moore caught 6 of 8 targets for 113 yards and two touchdowns in Buffalo's 34-28 win over Chicago on Saturday night. That's 28.3 points for Kraft for Cash, which leads The Champ 28.30 to 0.00 and is now a 12.6-point favorite.",
    "src": "ESPN",
-   "url": "https://www.espn.com/nfl/schedule/_/week/15/year/2026/seasontype/2"
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873126"
+  },
+  {
+   "h": "Joe Milton III scores 27.3 on a bench",
+   "t": "Joe Milton III threw for 235 yards and a touchdown and ran for another in Philadelphia's 25-17 loss to Seattle. All 27.3 points sat on the Catfan94’s Farm Team bench, one week after jrsmith1391 started him over Baker Mayfield.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873125"
+  },
+  {
+   "h": "Burrow good to go Sunday at Carolina",
+   "t": "Zac Taylor said Joe Burrow (ribs) is good to go for Sunday at Carolina. Burrow and Tee Higgins start for The Champ in the same 1 p.m. game as Bryce Young and Tetairoa McMillan for Kraft for Cash.",
+   "src": "ESPN injury report",
+   "url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "h": "Hockenson questionable for Sunday night",
+   "t": "T.J. Hockenson (chest/illness) is questionable for Detroit at Minnesota on Sunday night. He starts for Catfan94’s Farm Team in the same game as Kirk Cousins and Justin Jefferson for Jefferson’s Reserve.",
+   "src": "ESPN injury report",
+   "url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "h": "Perine, Boston and DeVito all questionable",
+   "t": "Samaje Perine (hip) and Denzel Boston (quadriceps) are questionable for 1 p.m. games; Cincinnati didn't elevate a back from the practice squad. Tommy DeVito (chest) is questionable for Monday night at Kansas City. All three start for StrngeJhnsonHurtsmyBoutte.",
+   "src": "ESPN injury report",
+   "url": "https://www.espn.com/nfl/injuries"
+  },
+  {
+   "h": "The bye teams outscored everyone who played",
+   "t": "Hold My DK put up 79.54 on its bye (Caleb Williams 35.54, Christian McCaffrey 29.2) and LigmaBrocksAndLoveMyPenix 65.34 (Josh Allen 42.04). The best score among the eight teams actually playing is Bourbon Lover's 55.04.",
+   "src": "League matchups",
+   "url": "https://sleeper.com/leagues/1312534094717943808"
+  },
+  {
+   "h": "Khalil Shakir goes for 24.0 in the consolation bracket",
+   "t": "Khalil Shakir caught five passes for 130 yards and a touchdown. With Sam Darnold's 20.74, Bourbon Lover leads StrngeJhnsonHurtsmyBoutte 55.04 to 8.70.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/nfl/game/_/gameId/401873126"
   }
  ],
  "stories": [
   {
-   "id": "sat-cousins",
+   "id": "sun-moore",
    "kicker": "Quarterfinals",
-   "title": "jmello16 pushed the button: Kirk Cousins starts and the line drops from 18.6 to 7.9",
-   "dek": "Trevor Lawrence was ruled out Friday. Jefferson’s Reserve still trails Catfan94’s Farm Team 31.08 to 15.60, but now it's a game.",
+   "title": "DJ Moore flips it: Kraft for Cash is now a 12.6-point favorite over The Champ",
+   "dek": "Moore scored 28.3 in Buffalo. The Champ hasn't played a down, Joe Burrow is good to go, and Justin Herbert's 27.44 is still on the Kraft for Cash bench.",
    "body": [
-    "For three days this site begged. Friday, Jacksonville ruled Trevor Lawrence out and Quinn Ewers gets the start at Houston. Some time after that, jmello16 moved Kirk Cousins into the Jefferson’s Reserve lineup. Cousins averages 20.15 and plays Sunday night against Detroit. Lawrence is on the bench where he can't hurt anybody.",
-    "That changes the math. Yesterday I took 10 points off Jefferson’s Reserve for the Lawrence situation. That's gone. Current score plus each remaining starter's season average: Catfan94’s Farm Team 134.35, Jefferson’s Reserve 126.47. jrsmith1391 is favored by 7.9, 60 percent. It was 73 yesterday.",
-    "Mike Evans is done for the week, so Jefferson’s Reserve gets nothing more from that slot. C.J. Stroud and Bhayshul Tuten play each other in Houston, which is a weird way to hedge, but it's the only hedge jmello16 has.",
-    "D'Andre Swift goes first for Catfan94’s Farm Team, tonight at Buffalo. Then it's Sunday, and then Cousins, Justin Jefferson and T.J. Hockenson all in the same Sunday night game. Hockenson is questionable and starts for jrsmith1391. That game could decide it from both sides."
+    "Yesterday The Champ was a 6.8-point favorite. Then DJ Moore caught six balls for 113 yards and two touchdowns Saturday night in Buffalo's 34-28 win over Chicago. Moore averages 8.86. He scored 28.3. Kraft for Cash leads 28.30 to 0.00.",
+    "Current score plus each remaining starter's season average: Kraft for Cash 139.64, The Champ 127.04. BTaylor1 by 12.6, 66 percent. And that's with Anthony Richardson Sr. still in the superflex spot and Justin Herbert's 27.44 from Thursday still on the bench.",
+    "TJohn91's whole lineup plays today or tonight. Joe Burrow is good to go at Carolina, and Tee Higgins is in the same 1 p.m. game as Bryce Young and Tetairoa McMillan for the other side. Matthew Stafford and CeeDee Lamb meet at 4:25 in Los Angeles. Travis Kelce closes it Monday night.",
+    "The two-time champ needs about 13 points over his averages. He's done stranger things. He's done it in this league twice."
    ]
   },
   {
-   "id": "sat-tonight",
-   "kicker": "Saturday",
-   "title": "Who plays tonight: Swift, DJ Moore, Darnold, Charbonnet and half of OBJAY",
-   "dek": "Two Saturday games, five fantasy matchups with somebody on the field.",
+   "id": "sun-milton",
+   "kicker": "Quarterfinals",
+   "title": "jrsmith1391 benched Joe Milton III this week. Milton scored 27.3.",
+   "dek": "Last week Milton started and scored 1.96 with Baker Mayfield's 36.24 on the bench. Catfan94’s Farm Team still leads Jefferson’s Reserve 47.08 to 15.60.",
    "body": [
-    "Seattle at Philadelphia, 5 p.m. ET. Sam Darnold starts for Bourbon Lover a week after his 41.36, a perfect passer rating and five touchdowns. Zach Charbonnet starts for me and is expected to play; Seattle confirms it 90 minutes before kickoff. Rashid Shaheed starts for Dude, Your Getting a Dell.",
-    "Chicago at Buffalo, 8:20 p.m. ET. D'Andre Swift for Catfan94’s Farm Team, DJ Moore for Kraft for Cash, and James Cook III, Luther Burden III and Dalton Kincaid for OBJAY. Keon Coleman and Khalil Shakir start for Bourbon Lover. Saquon Barkley and Josh Allen play too, for LigmaBrocksAndLoveMyPenix, on a bye. Those count for nothing.",
-    "If you're paknight12, you've got four guys going tonight and I've got one. That's how you build a 13.8-point lead before I wake up Sunday."
+    "In Week 14, jrsmith1391 started Joe Milton III over Baker Mayfield. Milton scored 1.96. Mayfield scored 36.24. Catfan94’s Farm Team won anyway by 7.18.",
+    "This week jrsmith1391 started Mayfield and benched Milton. Saturday, Milton threw for 235 yards and a touchdown and ran for 34 yards and another score at Philadelphia. 27.3 points, on the bench. Two weeks, wrong both times. That takes skill.",
+    "It hasn't cost him yet. Brock Purdy's 31.08 from Thursday and D'Andre Swift's 16.0 Saturday put Catfan94’s Farm Team up 47.08 to 15.60. Projection: 135.96 to 126.47, jrsmith1391 by 9.5, 62 percent.",
+    "It all ends in Minnesota tonight. Kirk Cousins and Justin Jefferson for Jefferson’s Reserve, T.J. Hockenson (questionable, chest/illness) and Amon-Ra St. Brown for Catfan94’s Farm Team, same field, 8:20 p.m. jmello16 needs Cousins to play like a man who heard about Milton."
    ]
   },
   {
-   "id": "sat-me",
+   "id": "sun-byes",
+   "kicker": "Byes",
+   "title": "The two teams on byes outscored all eight teams that played",
+   "dek": "Caleb Williams 35.54, Christian McCaffrey 29.2, Josh Allen 42.04. None of it counts.",
+   "body": [
+    "Hold My DK scored 79.54 on a bye: Caleb Williams threw for 391 yards and ran one in for 35.54, Christian McCaffrey caught seven for 113 and a touchdown for 29.2, George Kittle added 14.8. Every one of those points goes straight in the trash.",
+    "LigmaBrocksAndLoveMyPenix scored 65.34 on its bye. Josh Allen threw four touchdowns for 42.04. Rome Odunze added 15.2. Catfan94 gets a semifinal next week against whoever survives Kraft for Cash and The Champ.",
+    "The best score among the eight teams actually playing this week is Bourbon Lover's 55.04. In a consolation game. Against me."
+   ]
+  },
+  {
+   "id": "sun-me",
    "kicker": "Consolation Bracket",
-   "title": "Samaje Perine didn't practice Friday. He's still in my lineup.",
-   "dek": "Questionable with a hip. Parker Washington is on my bench for a fifth straight edition, and now he has Quinn Ewers throwing to him.",
+   "title": "Down 55.04 to 8.70 with three questionable starters and 18.9 on my bench",
+   "dek": "Khalil Shakir scored 24.0 for Bourbon Lover. AJ Barner and Makai Lemon scored 18.9 for nobody.",
    "body": [
-    "Samaje Perine was added to Cincinnati's report Thursday as limited. Friday he didn't practice at all, and he's questionable for Sunday at 1 p.m. He's starting for StrngeJhnsonHurtsmyBoutte. He averages 6.9.",
-    "Parker Washington averages 10.69 and is healthy. He's on my bench. Konata Mumpfield (4.25) starts. Washington's quarterback Sunday is Quinn Ewers, making his first start of the season, which is the first actual reason I've had to bench him and I didn't even think of it.",
-    "Tommy DeVito says he expects to be ready for Monday night at Kansas City. Denzel Boston is questionable. Bourbon Lover projects to 84.07, me to 70.26. paknight12 by 13.8. If Perine sits, I'm down a flex until I remember I have a website and a lineup page."
-   ]
-  },
-  {
-   "id": "sat-champ",
-   "kicker": "Quarterfinals",
-   "title": "Joe Burrow carries no game status, and The Champ is still a 6.8-point favorite",
-   "dek": "Burrow was limited again Friday. Bryce Young was a full participant. Justin Herbert's 27.44 is still on the Kraft for Cash bench.",
-   "body": [
-    "Cincinnati's final report lists Joe Burrow as limited Friday with no game status. He plays Sunday at Carolina. Bryce Young, on the other side of that same game, practiced in full. TJohn91 and BTaylor1 have their quarterbacks throwing against each other.",
-    "Nothing else moved. The Champ projects to 127.04, Kraft for Cash to 120.20, 59 percent for TJohn91. Anthony Richardson Sr. still has to beat Justin Herbert's bench 27.44, and DJ Moore gets the first crack at helping tonight in Buffalo.",
-    "Travis Kelce starts for Kraft for Cash Monday night. Eric Bieniemy said Friday that Kelce's sideline blowup last week was wrong and that Kelce apologized. Kelce scored 25.5 in Week 14. BTaylor1 needs that guy again."
+    "Bourbon Lover got 24.0 from Khalil Shakir, 20.74 from Sam Darnold and 10.3 from Keon Coleman on Saturday. I got 8.7 from Zach Charbonnet. AJ Barner (9.5) and Makai Lemon (9.4) scored on my bench in the same game.",
+    "Samaje Perine and Denzel Boston are questionable for 1 p.m. games. Tommy DeVito is questionable for Monday night. All three start. Parker Washington (10.69 a game, no injury designation) and Tyler Allgeier (10.06) are on the bench. Sixth straight edition on Washington.",
+    "Projection: Bourbon Lover 110.94, StrngeJhnsonHurtsmyBoutte 73.12. paknight12 by 37.8, 89 percent. It's the consolation bracket. The prize is nothing. I'm still going to lose it."
    ]
   }
  ],
@@ -351,7 +346,7 @@
    "own": "Catfan94",
    "rec": "13‑1",
    "ap": "132-22",
-   "take": "The 1 seed, on a bye. Josh Allen and Saquon Barkley play tonight for nobody."
+   "take": "The 1 seed, on a bye. Josh Allen threw four touchdowns for 42.04 that count for nothing. Semifinal next week."
   },
   {
    "rk": 2,
@@ -360,7 +355,7 @@
    "own": "TheMoneyTeam2302",
    "rec": "13‑1",
    "ap": "124-30",
-   "take": "The 2 seed, on a bye. Already banked 44.0 bye-week points from McCaffrey and Kittle that will never count."
+   "take": "The 2 seed, on a bye. Scored 79.54 anyway, more than any team that played. Caleb Williams 35.54."
   },
   {
    "rk": 3,
@@ -369,25 +364,25 @@
    "own": "jrsmith1391",
    "rec": "11‑3",
    "ap": "114-40",
-   "take": "Leads 31.08 to 15.60, but Kirk Cousins is in now and the line is down to 7.9. D'Andre Swift plays tonight."
+   "take": "Leads 47.08 to 15.60 and favored by 9.5. Benched Joe Milton III the week he scored 27.3."
   },
   {
    "rk": 4,
-   "prev": 4,
-   "team": "The Champ",
-   "own": "TJohn91",
-   "rec": "8‑6",
-   "ap": "95-59",
-   "take": "Favored by 6.8. Joe Burrow was limited Friday and carries no game status."
-  },
-  {
-   "rk": 5,
    "prev": 5,
    "team": "Kraft for Cash",
    "own": "BTaylor1",
    "rec": "9‑5",
    "ap": "100-54",
-   "take": "A 6.8-point dog with Justin Herbert's 27.44 on the bench. DJ Moore goes tonight."
+   "take": "DJ Moore's 28.3 made it a 12.6-point favorite. Justin Herbert's 27.44 is still on the bench."
+  },
+  {
+   "rk": 5,
+   "prev": 4,
+   "team": "The Champ",
+   "own": "TJohn91",
+   "rec": "8‑6",
+   "ap": "95-59",
+   "take": "Now a 12.6-point dog with the whole lineup still to play. Joe Burrow is good to go."
   },
   {
    "rk": 6,
@@ -396,7 +391,7 @@
    "own": "jmello16",
    "rec": "7‑7",
    "ap": "73-81",
-   "take": "Lawrence was ruled out, jmello16 started Kirk Cousins, and a 27 percent shot became 40."
+   "take": "Down 47.08 to 15.60. Kirk Cousins and Justin Jefferson have Sunday night to fix it."
   },
   {
    "rk": 7,
@@ -405,7 +400,7 @@
    "own": "ZachCarroll09",
    "rec": "6‑8",
    "ap": "70-84",
-   "take": "Consolation bye. Finished seventh, 17.82 points for behind the last playoff spot."
+   "take": "Consolation bye. Fernando Mendoza (5.24 a game) is still the starting quarterback."
   },
   {
    "rk": 8,
@@ -414,7 +409,7 @@
    "own": "ManicOrientals",
    "rec": "6‑8",
    "ap": "61-93",
-   "take": "Consolation bye. Two straight losses to finish."
+   "take": "Consolation bye. Jaxon Smith-Njigba scored 17.0 for the scrimmage."
   },
   {
    "rk": 9,
@@ -423,25 +418,25 @@
    "own": "JAY2913",
    "rec": "4‑10",
    "ap": "64-90",
-   "take": "90 percent. Three starters go tonight in Buffalo. Spencer Rattler is still on the bench."
+   "take": "Leads 34.80 to 10.30, 86 percent. Luther Burden III scored 19.7."
   },
   {
    "rk": 10,
-   "prev": 10,
-   "team": "StrngeJhnsonHurtsmyBoutte",
-   "own": "Bill_Buttlicker",
-   "rec": "3‑11",
-   "ap": "37-117",
-   "take": "A 13.8-point dog. Samaje Perine missed Friday's practice and starts anyway. Parker Washington sits."
-  },
-  {
-   "rk": 11,
    "prev": 11,
    "team": "Bourbon Lover",
    "own": "paknight12",
    "rec": "3‑11",
    "ap": "46-108",
-   "take": "Favored by 13.8 and has four starters going tonight. Sam Darnold is coming off a perfect passer rating."
+   "take": "Leads me 55.04 to 8.70. Khalil Shakir 24.0, Sam Darnold 20.74. Favored by 37.8."
+  },
+  {
+   "rk": 11,
+   "prev": 10,
+   "team": "StrngeJhnsonHurtsmyBoutte",
+   "own": "Bill_Buttlicker",
+   "rec": "3‑11",
+   "ap": "37-117",
+   "take": "Down 55.04 to 8.70 with three questionable starters and Parker Washington on the bench. Again."
   },
   {
    "rk": 12,
@@ -450,7 +445,7 @@
    "own": "Br0phy",
    "rec": "1‑13",
    "ap": "8-146",
-   "take": "Deebo Samuel Sr. scored 8.0. A 10 percent shot."
+   "take": "Down 34.80 to 10.30. Rashid Shaheed scored 2.3."
   }
  ],
  "teams": [
@@ -467,9 +462,8 @@
     "TheyLookedGoodInShorts (2025, 5-9)",
     "The Money Team (2024, 5-9)"
    ],
-   "w7": "Week 14: beat Jefferson’s Reserve 163.90-118.06. Week 15: first-round bye",
+   "w7": "Week 14: beat Jefferson’s Reserve 163.90-118.06. Week 15: first-round bye (79.54 that doesn't count)",
    "inj": [
-    "Brian Robinson Jr. (IR)",
     "Chris Brazzell II (IR)",
     "Darren Waller (doubtful)",
     "Davante Adams (IR)",
@@ -480,7 +474,7 @@
    "body": [
     "Beat Jefferson’s Reserve 163.90 to 118.06 to finish 13-1. Chuba Hubbard 44.0, Drake London 26.1, Caleb Williams 23.88, Patrick Mahomes 17.92.",
     "Never scored below 129.74 all season. Lost the 1 seed to LigmaBrocksAndLoveMyPenix on points for, by 137.42.",
-    "Playoff status: The 2 seed with a first-round bye. Christian McCaffrey (29.2) and George Kittle (14.8) scored 44.0 Thursday on the bye."
+    "First-round bye, and 79.54 points anyway: Caleb Williams 35.54, Christian McCaffrey 29.2, George Kittle 14.8. Semifinal next week against whoever wins Catfan94’s Farm Team vs. Jefferson’s Reserve."
    ]
   },
   {
@@ -496,18 +490,19 @@
     "LigmaBrocksAndLoveMyPenix (2025, 12-2, runner-up)",
     "Yall Love PurdyWhitePenix (2024, 7-7)"
    ],
-   "w7": "Week 14: beat Dude, Your Getting a Dell 168.82-63.62. Week 15: first-round bye",
+   "w7": "Week 14: beat Dude, Your Getting a Dell 168.82-63.62. Week 15: first-round bye (65.34 that doesn't count)",
    "inj": [
     "De'Von Achane (IR)",
     "Jayden Higgins (IR)",
-    "Malik Willis (IR)",
+    "Malik Willis (questionable)",
     "Michael Penix Jr. (IR)",
-    "Ollie Gordon II (questionable)"
+    "Ollie Gordon II (questionable)",
+    "Saquon Barkley (out)"
    ],
    "body": [
     "Beat Dude, Your Getting a Dell 168.82 to 63.62 without Jahmyr Gibbs. Josh Allen 43.14, Jordan Love 35.28, Jameson Williams 30.0. Quentin Johnston scored 25.6 on the bench while Emmett Johnson started and scored 0.4.",
     "Ten scores of 150 or more in 14 weeks, plus the two highest scores in league history (243.58 and 232.54).",
-    "Playoff status: The 1 seed with a first-round bye. Quentin Johnston scored 10.2 on the bench Thursday; Josh Allen and Saquon Barkley play Saturday for nothing."
+    "First-round bye. Josh Allen 42.04, Rome Odunze 15.2. Semifinal next week against the Kraft for Cash vs. The Champ winner."
    ]
   },
   {
@@ -523,21 +518,24 @@
     "Allen’s Degenrates (2025, 6-8)",
     "Team Cheugy (2024, runner-up)"
    ],
-   "w7": "Week 14: beat Bourbon Lover 104.94-97.76. Week 15 quarterfinal: leads Jefferson’s Reserve 31.08-15.60, favored by 7.9 (60%)",
+   "w7": "Week 14: beat Bourbon Lover 104.94-97.76. Week 15 quarterfinal: leads Jefferson’s Reserve 47.08-15.60, favored by 9.5 (62%)",
    "inj": [
     "Bucky Irving (out)",
     "Colston Loveland (out)",
+    "DeVonta Smith (questionable)",
     "Deshaun Watson (IR)",
     "Jadarian Price (IR)",
     "Jayden Reed (IR)",
+    "Joe Milton (questionable)",
     "Sione Vaki (out)",
-    "T.J. Hockenson (questionable)",
+    "Skyler Bell (out)",
+    "T.J. Hockenson (questionable, chest/illness; Sunday night)",
     "Terry McLaurin (IR)"
    ],
    "body": [
     "Beat Bourbon Lover 104.94 to 97.76, its lowest score of the season. Started Joe Milton (1.96) with Baker Mayfield (36.24) and Raheim Sanders (25.7) on the bench. Rico Dowdle needed 10.19 on Monday night and scored 3.0.",
     "Seven straight wins and 147.84 a game, third in the league.",
-    "Playoff status: The 3 seed. Leads Jefferson’s Reserve 31.08 to 15.60, but jmello16 started Kirk Cousins after Trevor Lawrence was ruled out, and the line dropped from 18.6 to 7.9. D'Andre Swift plays tonight at Buffalo; T.J. Hockenson is questionable for Sunday night."
+    "Quarterfinal: leads Jefferson’s Reserve 47.08 to 15.60 behind Brock Purdy (31.08) and D'Andre Swift (16.0). Joe Milton III scored 27.3 on the bench. T.J. Hockenson is questionable for Sunday night. Favored by 9.5."
    ]
   },
   {
@@ -553,18 +551,19 @@
     "The Champ (2025, champion)",
     "Dirty Mike & The Boys (2024, champion)"
    ],
-   "w7": "Week 14: beat OBJAY 161.52-132.00. Week 15 quarterfinal: vs Kraft for Cash, favored by 6.8 (59%)",
+   "w7": "Week 14: beat OBJAY 161.52-132.00. Week 15 quarterfinal: trails Kraft for Cash 0.00-28.30, 12.6-point underdog (34%)",
    "inj": [
     "A.J. Brown (IR)",
     "Isiah Pacheco (out)",
     "Jeremiyah Love (IR)",
     "Puka Nacua (IR)",
-    "TreVeyon Henderson (IR)"
+    "TreVeyon Henderson (IR)",
+    "Will Shipley (questionable)"
    ],
    "body": [
     "Beat OBJAY 161.52 to 132.00. Jared Goff 30.84, Tony Pollard 25.3, Matthew Golden 23.9.",
     "Two wins since the Week 13 trades for Puka Nacua and Tony Pollard. Nacua is on IR.",
-    "Playoff status: The 5 seed. A 6.8-point favorite over Kraft for Cash on starter averages. Joe Burrow was limited Friday with ribs but has no game status."
+    "Quarterfinal: trails Kraft for Cash 28.30 to 0.00 with all nine starters still to play. Joe Burrow is good to go at Carolina. Jared Goff (21.15 a game) sits behind Matthew Stafford. 12.6-point underdog."
    ]
   },
   {
@@ -580,7 +579,7 @@
     "2 Scoops of Herbert (2025, 11-3, third place)",
     "2 Scoops of Herbert (2024, 4-10)"
    ],
-   "w7": "Week 14: beat StrngeJhnsonHurtsmyBoutte 204.26-100.22. Week 15 quarterfinal: vs The Champ, 6.8-point underdog (41%)",
+   "w7": "Week 14: beat StrngeJhnsonHurtsmyBoutte 204.26-100.22. Week 15 quarterfinal: leads The Champ 28.30-0.00, favored by 12.6 (66%)",
    "inj": [
     "Darius Cooper (out)",
     "Isaac Guerendo (PUP)",
@@ -592,7 +591,7 @@
    "body": [
     "Beat StrngeJhnsonHurtsmyBoutte 204.26 to 100.22, the third-highest score in league history. Justin Herbert 43.08, Bryce Young 38.18, Travis Kelce 25.5. Anthony Richardson Sr. scored 33.5 on the bench.",
     "Tucker Kraft, who started at the flex, reportedly has a significant MCL tear. Six scores of 150 or more this year.",
-    "Playoff status: The 4 seed. Plays The Champ. Justin Herbert scored 27.44 Thursday on the bench; DJ Moore plays tonight, and Anthony Richardson Sr. and Bryce Young start Sunday."
+    "Quarterfinal: DJ Moore scored 28.3 Saturday and Kraft for Cash leads The Champ 28.30 to 0.00. Justin Herbert's 27.44 is on the bench; Anthony Richardson Sr. starts. Favored by 12.6."
    ]
   },
   {
@@ -605,17 +604,17 @@
    "since": "2026",
    "titles": 0,
    "past": [],
-   "w7": "Week 14: lost to Hold My DK 118.06-163.90. Week 15 quarterfinal: trails Catfan94’s Farm Team 15.60-31.08, 7.9-point underdog (40%)",
+   "w7": "Week 14: lost to Hold My DK 118.06-163.90. Week 15 quarterfinal: trails Catfan94’s Farm Team 15.60-47.08, 9.5-point underdog (38%)",
    "inj": [
     "Carson Beck (questionable)",
     "Chimere Dike (IR)",
-    "Mike Evans (out, Achilles)",
-    "Trevor Lawrence (out, concussion)"
+    "Mike Evans (out)",
+    "Trevor Lawrence (out)"
    ],
    "body": [
     "Lost to Hold My DK 163.90 to 118.06. Chris Olave 26.6, C.J. Stroud 15.76, Trevor Lawrence 10.2. Cade Otton scored 22.5 on the bench.",
     "In at 7-7 with a -142.94 point differential, the only playoff team in the red. Bhayshul Tuten returned Monday. Lawrence is in the concussion protocol.",
-    "Playoff status: The 6 seed. Trails 31.08 to 15.60. Trevor Lawrence was ruled out Friday and Kirk Cousins (20.15 a game) is now in the lineup, playing Sunday night with Justin Jefferson."
+    "Quarterfinal: trails Catfan94’s Farm Team 47.08 to 15.60. Mike Evans is done. Kirk Cousins and Justin Jefferson play Sunday night in Minnesota; C.J. Stroud and Bhayshul Tuten play each other at 1 p.m. 9.5-point underdog."
    ]
   },
   {
@@ -631,7 +630,7 @@
     "🤷‍♂️ (2025, 5-9)",
     "Team 13 (2024, third place)"
    ],
-   "w7": "Week 14: lost to The Champ 132.00-161.52. Week 15 consolation: vs Dude, Your Getting a Dell, favored by 39.1 (90%)",
+   "w7": "Week 14: lost to The Champ 132.00-161.52. Week 15 consolation: leads Dude, Your Getting a Dell 34.80-10.30, favored by 33.5 (86%)",
    "inj": [
     "Alec Pierce (IR)",
     "Antonio Williams (questionable)",
@@ -644,7 +643,7 @@
    "body": [
     "Lost to The Champ 161.52 to 132.00, the highest losing score of the week. James Cook III 27.2, Bo Nix 20.16. Spencer Rattler scored 34.88 on the bench while Geno Smith started (16.44).",
     "Six straight losses to finish 4-10. Six first-round picks over the next three drafts.",
-    "Consolation bracket: plays Dude, Your Getting a Dell, which has 8.0 after Thursday. James Cook III, Luther Burden III and Dalton Kincaid play Saturday at Buffalo. Spencer Rattler is on the bench again."
+    "Consolation: leads Dude, Your Getting a Dell 34.80 to 10.30. Luther Burden III 19.7, James Cook III 13.5, Dalton Kincaid 1.6. Spencer Rattler is still on the bench."
    ]
   },
   {
@@ -668,7 +667,7 @@
    "body": [
     "Beat Asian Jim 132.98 to 107.90. Cam Ward 26.54, Chase Brown 22.0, Carnell Tate 21.7. Jayden Daniels scored 18.16 on the bench.",
     "Finished seventh on points for, 17.82 behind Jefferson’s Reserve.",
-    "Consolation bracket: bye in Week 15."
+    "Consolation bye. Plays the OBJAY vs. Dude, Your Getting a Dell winner next week."
    ]
   },
   {
@@ -695,7 +694,7 @@
    "body": [
     "Lost to I Chase Brown Kids 132.98 to 107.90 and was eliminated. Jaxon Smith-Njigba 42.6. Daniel Jones started and scored 0.0.",
     "Two straight losses to finish 6-8, eighth place.",
-    "Consolation bracket: bye in Week 15."
+    "Consolation bye. Plays the Bourbon Lover vs. StrngeJhnsonHurtsmyBoutte winner next week."
    ]
   },
   {
@@ -711,20 +710,20 @@
     "8==👊🏼✊🏼==D💦 🫨 (2025, 4-10)",
     "BTaylor is still my bitch (2024, 3-11)"
    ],
-   "w7": "Week 14: lost to Kraft for Cash 100.22-204.26. Week 15 consolation: vs Bourbon Lover, 13.8-point underdog (33%)",
+   "w7": "Week 14: lost to Kraft for Cash 100.22-204.26. Week 15 consolation: trails Bourbon Lover 8.70-55.04, 37.8-point underdog (11%)",
    "inj": [
-    "Denzel Boston (questionable)",
+    "Denzel Boston (questionable, quadriceps)",
     "Drake Maye (out)",
     "Jalen Hurts (IR)",
     "Jaylin Noel (IR)",
-    "Samaje Perine (questionable, hip; no practice Friday)",
-    "Tommy DeVito (questionable, ribs)",
-    "Zach Charbonnet (questionable, knee; expected to play)"
+    "Samaje Perine (questionable, hip)",
+    "Tommy DeVito (questionable, chest; Monday night)",
+    "Zach Charbonnet (out)"
    ],
    "body": [
     "Lost to Kraft for Cash 204.26 to 100.22. Jakobi Meyers 21.8, Shedeur Sanders 18.7, Jacory Croskey-Merritt 17.9. Samaje Perine started (3.1) with Juwan Johnson (14.5) on the bench.",
     "3-11 with the most points against in the league (1,885.00). 12 first-round picks over the next three drafts.",
-    "Consolation bracket: plays Bourbon Lover. Zach Charbonnet is expected to play tonight. Samaje Perine missed Friday's practice and is questionable; Parker Washington is still on the bench."
+    "Consolation: trails Bourbon Lover 55.04 to 8.70. AJ Barner (9.5) and Makai Lemon (9.4) scored on the bench. Samaje Perine, Denzel Boston and Tommy DeVito are questionable starters; Parker Washington and Tyler Allgeier sit."
    ]
   },
   {
@@ -740,7 +739,7 @@
     "Bourbon Lover (2025, 6-8)",
     "Bourbon Lover (2024, 5-9)"
    ],
-   "w7": "Week 14: lost to Catfan94’s Farm Team 97.76-104.94. Week 15 consolation: vs StrngeJhnsonHurtsmyBoutte, favored by 13.8 (67%)",
+   "w7": "Week 14: lost to Catfan94’s Farm Team 97.76-104.94. Week 15 consolation: leads StrngeJhnsonHurtsmyBoutte 55.04-8.70, favored by 37.8 (89%)",
    "inj": [
     "Barion Brown (out)",
     "Dontayvion Wicks (IR)",
@@ -751,7 +750,7 @@
    "body": [
     "Lost to Catfan94’s Farm Team 104.94 to 97.76. Sam Darnold 41.36, Khalil Shakir 18.3. Rico Dowdle needed 10.19 on Monday night and scored 3.0.",
     "Six straight losses to finish 3-11, tenth on points for.",
-    "Consolation bracket: plays StrngeJhnsonHurtsmyBoutte. Sam Darnold, Keon Coleman and Khalil Shakir all play Saturday."
+    "Consolation: leads StrngeJhnsonHurtsmyBoutte 55.04 to 8.70. Khalil Shakir 24.0, Sam Darnold 20.74, Keon Coleman 10.3. Favored by 37.8."
    ]
   },
   {
@@ -764,55 +763,54 @@
    "since": "2026",
    "titles": 0,
    "past": [],
-   "w7": "Week 14: lost to LigmaBrocksAndLoveMyPenix 63.62-168.82. Week 15 consolation: vs OBJAY, 39.1-point underdog (10%)",
+   "w7": "Week 14: lost to LigmaBrocksAndLoveMyPenix 63.62-168.82. Week 15 consolation: trails OBJAY 10.30-34.80, 33.5-point underdog (14%)",
    "inj": [
     "Brenen Thompson (IR)",
     "Dallas Goedert (out)",
     "De'Zhaun Stribling (IR)",
     "Deebo Samuel Sr. (questionable)",
-    "Rhamondre Stevenson (questionable)",
     "Trey Benson (IR)",
     "Tyreek Hill (suspended)"
    ],
    "body": [
     "Lost to LigmaBrocksAndLoveMyPenix 168.82 to 63.62. Jacoby Brissett 27.52 and nobody else above 11.7. Tre Tucker scored 18.7 on the bench.",
     "1-13, 78.03 a game, never above 104.04. Holds the lowest score in league history (39.26).",
-    "Consolation bracket: plays OBJAY. Deebo Samuel Sr. scored 8.0 Thursday; the rest of the lineup averages 52.9."
+    "Consolation: trails OBJAY 34.80 to 10.30. Deebo Samuel Sr. 8.0, Rashid Shaheed 2.3. Emari Demercado still starts."
    ]
   }
  ],
  "rumors": [
   {
    "src": "Per league sources",
-   "t": "jmello16 reportedly made the Kirk Cousins swap while standing in a dark room holding a flashlight under his chin, then refreshed Sleeper 41 times to make sure it saved."
+   "t": "BTaylor1 has reportedly had DJ Moore's 28.3 tattooed on his forearm in a font he describes as 'Buffalo Bold.' The tattoo artist misspelled it 23.8."
   },
   {
    "src": "Sources close to the situation",
-   "t": "jrsmith1391 has reportedly changed his phone background from the 31.08-15.60 score to a picture of the number 7.9 with a red X over it."
+   "t": "jrsmith1391 has reportedly built a two-sided coin with Joe Milton III on both faces so he can be wrong about him in either direction with total confidence."
   },
   {
-   "src": "A person familiar with the situation",
-   "t": "BTaylor1 has hired a sports psychologist for Anthony Richardson Sr.'s fantasy output. The psychologist is a Magic 8-Ball. It said 'Reply hazy.'"
+   "src": "Multiple outlets",
+   "t": "TheMoneyTeam2302 has filed a formal petition asking Sleeper to let bye-week points accrue interest. He has 79.54 in the account and wants 4 percent APY."
   },
   {
-   "src": "League insiders",
-   "t": "TJohn91 has reportedly been practicing his title-trophy pose in the mirror since Thursday night. He's switched to the two-trophy version."
+   "src": "Per a league insider",
+   "t": "Catfan94 watched Josh Allen throw four touchdowns for nobody, then reportedly sent Allen a fruit basket with a card that said 'save some.'"
   },
   {
    "src": "Developing",
-   "t": "paknight12 has reportedly printed Sam Darnold's 158.3 passer rating on a banner and hung it over his garage. The neighbors think it's an address."
-  },
-  {
-   "src": "Per a source who asked not to be named because the source is a lineup page",
-   "t": "Bill_Buttlicker's Sleeper lineup screen has reportedly started showing Parker Washington's name in flashing neon on its own. Bill_Buttlicker turned the phone face down."
-  },
-  {
-   "src": "Unconfirmed",
-   "t": "JAY2913 has told Spencer Rattler he'll start in the consolation final if Rattler can name all five Saturday night OBJAY starters. Rattler said 'there are three.' Benched for insubordination."
+   "t": "TJohn91 has reportedly booked a 12-person room at a steakhouse for tonight under the name 'The Comeback.' He hasn't told anyone. He's also bringing both trophies."
   },
   {
    "src": "Sources",
-   "t": "Br0phy has reportedly asked Sleeper if Deebo Samuel Sr.'s 8.0 can be 'rolled over' into next season like unused cell-phone minutes."
+   "t": "jmello16 has reportedly drawn a 9.5 on a dry-erase board and is erasing a tenth of a point every time Kirk Cousins completes a pass in warmups."
+  },
+  {
+   "src": "Per league sources",
+   "t": "Bill_Buttlicker has reportedly started a GoFundMe-style fundraiser called 'Start Parker Washington' that only he can donate to. It has raised nothing. He also hasn't started Parker Washington."
+  },
+  {
+   "src": "Unconfirmed",
+   "t": "Br0phy has asked the commissioners whether Emari Demercado can be listed as 'emotional support running back' so his 0.71 doesn't count against the team."
   }
  ],
  "trades": [
@@ -841,16 +839,16 @@
    "tag": "QB for depth"
   },
   {
-   "a": "StrngeJhnsonHurtsmyBoutte",
+   "a": "I Chase Brown Kids",
    "aget": [
-    "Kirk Cousins"
+    "Justin Herbert"
    ],
-   "b": "Jefferson’s Reserve",
+   "b": "Kraft for Cash",
    "bget": [
-    "Tyler Allgeier"
+    "Malik Nabers"
    ],
-   "why": "I need a second quarterback who isn't Shedeur Sanders. jmello16 needs Cousins this week, now that he's finally starting him, so this one waits until the season's over. Tyler Allgeier averages 10.1 for whoever needs him.",
-   "tag": "After the playoffs"
+   "why": "I Chase Brown Kids starts Fernando Mendoza (5.24 a game) in a superflex league. Kraft for Cash has Bryce Young and Justin Herbert, and Herbert keeps scoring on the bench. Nabers is 23 and gives BTaylor1 a long-term WR1 next to CeeDee Lamb.",
+   "tag": "Superflex fix"
   },
   {
    "a": "Dude, Your Getting a Dell",
@@ -910,64 +908,64 @@
   "trying": [
    [
     "StrngeJhnsonHurtsmyBoutte",
-    "Samaje Perine didn't practice Friday and is still starting. Parker Washington is still on the bench. I run a website."
+    "Down 55.04 to 8.70. AJ Barner and Makai Lemon scored 18.9 on my bench, three questionable starters, and Parker Washington is still sitting. I run a website."
    ],
    [
-    "Kraft for Cash",
-    "Justin Herbert's 27.44 is still sitting on the bench. Anthony Richardson Sr. has 3.63 a game and one job."
+    "Catfan94’s Farm Team",
+    "Started Joe Milton III for 1.96 last week, benched him for 27.3 this week. Still leads by 31.48, which is the only reason this isn't the lead story."
    ],
    [
     "Dude, Your Getting a Dell",
-    "Emari Demercado (0.71 a game) is still starting at running back in a playoff-adjacent game."
+    "Emari Demercado (0.71 a game) is still starting at running back in an elimination game."
    ]
   ],
   "gfy": [
    [
-    "Jefferson’s Reserve",
-    "Saw the news, started Kirk Cousins, turned 27 percent into 40. Took long enough. Go f*** yourself, jmello16."
+    "Kraft for Cash",
+    "DJ Moore, 8.86 a game, drops 28.3 the one week it matters and flips a quarterfinal. Go f*** yourself, BTaylor1."
+   ],
+   [
+    "Hold My DK",
+    "Scored 79.54 on a bye. More than any team that actually played. Go f*** yourself, TheMoneyTeam2302."
    ],
    [
     "Bourbon Lover",
-    "Four starters on Saturday night and a quarterback with a perfect passer rating last week. Go f*** yourself, paknight12."
-   ],
-   [
-    "LigmaBrocksAndLoveMyPenix",
-    "Josh Allen plays tonight just to stay warm. Go f*** yourself, Catfan94."
+    "Khalil Shakir 24.0, Sam Darnold 20.74, a 46.34-point lead on me before I got out of bed. Go f*** yourself, paknight12."
    ]
   ]
  },
  "lines": [
   {
-   "fav": "The Champ",
-   "dog": "Kraft for Cash",
-   "spread": "-6.8",
-   "total": "247.2",
-   "prob": 59,
-   "note": "Quarterfinal. Neither lineup has played; Justin Herbert's 27.44 came on the Kraft for Cash bench. On season averages, The Champ projects to 127.04 and Kraft for Cash to 120.20. Joe Burrow was limited Friday but has no game status, and DJ Moore goes tonight in Buffalo."
+   "fav": "Kraft for Cash",
+   "dog": "The Champ",
+   "spread": "-12.6",
+   "total": "266.7",
+   "prob": 66,
+   "note": "Quarterfinal. DJ Moore scored 28.3 Saturday and Kraft for Cash leads 28.30 to 0.00; current score plus remaining starters' season averages says 139.64 to 127.04. Joe Burrow is good to go, and Justin Herbert's 27.44 is still on the Kraft for Cash bench."
   },
   {
    "fav": "Catfan94’s Farm Team",
    "dog": "Jefferson’s Reserve",
-   "spread": "-7.9",
-   "total": "260.8",
-   "prob": 60,
-   "note": "Quarterfinal. jmello16 swapped in Kirk Cousins after Trevor Lawrence was ruled out, and the line fell from 18.6. Catfan94’s Farm Team leads 31.08 to 15.60; current score plus remaining starters' season averages, with Mike Evans counted as done. D'Andre Swift plays tonight."
+   "spread": "-9.5",
+   "total": "262.4",
+   "prob": 62,
+   "note": "Quarterfinal. Catfan94’s Farm Team leads 47.08 to 15.60 and projects to 135.96 to 126.47, with Joe Milton III's 27.3 on its bench. Kirk Cousins, Justin Jefferson and a questionable T.J. Hockenson settle it Sunday night in Minnesota."
   },
   {
    "fav": "Bourbon Lover",
    "dog": "StrngeJhnsonHurtsmyBoutte",
-   "spread": "-13.8",
-   "total": "154.3",
-   "prob": 67,
-   "note": "Consolation bracket. Nobody's played. Bourbon Lover's starters average 84.07, mine 70.26. Sam Darnold and Zach Charbonnet go tonight in Philadelphia. Samaje Perine missed Friday's practice and is questionable; Parker Washington is still on my bench."
+   "spread": "-37.8",
+   "total": "184.1",
+   "prob": 89,
+   "note": "Consolation bracket. Bourbon Lover leads 55.04 to 8.70 behind Khalil Shakir's 24.0. Current score plus remaining starters' averages: 110.94 to 73.12, and three of my starters are questionable."
   },
   {
    "fav": "OBJAY",
    "dog": "Dude, Your Getting a Dell",
-   "spread": "-39.1",
-   "total": "160.9",
-   "prob": 90,
-   "note": "Consolation bracket. Dude, Your Getting a Dell has 8.0 from Deebo Samuel Sr. and the rest of its lineup averages 52.9. OBJAY projects to 100.01 and gets three starters going tonight in Buffalo."
+   "spread": "-33.5",
+   "total": "154.0",
+   "prob": 86,
+   "note": "Consolation bracket. OBJAY leads 34.80 to 10.30 after Luther Burden III's 19.7 and James Cook III's 13.5. Projection 93.73 to 60.24; Emari Demercado (0.71 a game) still starts for Dude, Your Getting a Dell."
   }
  ],
  "sources": [
@@ -976,31 +974,23 @@
    "https://sleeper.com/leagues/1312534094717943808"
   ],
   [
-   "Texans rule out two, list six as questionable (NBC Sports) — Jaguars rule out Trevor Lawrence",
-   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-two-list-six-as-questionable"
+   "ESPN box score: Bears at Bills, Week 15 (Bills 34, Bears 28)",
+   "https://www.espn.com/nfl/game/_/gameId/401873126"
   ],
   [
-   "Week 15 injury report: Panthers vs. Bengals (Bengals.com)",
-   "https://www.bengals.com/news/week-15-2026-injury-report-panthers-bengals"
+   "ESPN box score: Seahawks at Eagles, Week 15 (Seahawks 25, Eagles 17)",
+   "https://www.espn.com/nfl/game/_/gameId/401873125"
   ],
   [
-   "Zach Charbonnet expected to play Saturday despite knee injury (Fantasy Footballers)",
-   "https://www.thefantasyfootballers.com/news/653775/zach-charbonnet-expected-to-play-saturday-despite-knee-injury/"
+   "ESPN box score: 49ers at Chargers, Week 15 (49ers 31, Chargers 21)",
+   "https://www.espn.com/nfl/game/_/gameId/401873124"
   ],
   [
-   "In Week 14, Sam Darnold was third Seahawks quarterback with a perfect passer rating (NBC Sports)",
-   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/in-week-14-sam-darnold-was-third-seahawks-quarterback-with-a-perfect-passer-rating"
+   "ESPN NFL injury report (Burrow, Hockenson, Perine, Boston, DeVito, Mahomes)",
+   "https://www.espn.com/nfl/injuries"
   ],
   [
-   "Eric Bieniemy: Travis Kelce's sideline conduct was wrong (NBC Sports)",
-   "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eric-bieniemy-travis-kelces-sideline-conduct-was-wrong-he-needs-to-behave-like-a-captain"
-  ],
-  [
-   "Tommy DeVito injury practice update (Boston.com)",
-   "https://www.boston.com/sports/new-england-patriots/2026/12/15/tommy-devito-injury-practice-update-new-england-patriots-rib-chiefs/"
-  ],
-  [
-   "NFL Week 15 scoreboard and schedule (ESPN)",
+   "ESPN Week 15 schedule: Sunday 1/4:05/4:25 p.m. games, Lions at Vikings Sunday night, Patriots at Chiefs Monday night",
    "https://www.espn.com/nfl/schedule/_/week/15/year/2026/seasontype/2"
   ]
  ],
@@ -1036,55 +1026,54 @@
  ],
  "columns": [
   {
-   "id": "mouth-w15sat",
+   "id": "mouth-w15sun",
    "by": "mouth",
    "kicker": "Opinion",
-   "title": "HE DID IT!! jmello16 STARTED KIRK COUSINS!! THE LINE IS 7.9!!",
-   "dek": "Hugh G. Rection yelled about one button for three days. Somebody finally pushed it.",
+   "title": "DJ MOORE!! 28.3!! Kraft for Cash IS FAVORED!!",
+   "dek": "Hugh G. Rection has been yelling since 11:40 p.m. Saturday.",
    "body": [
-    "TREVOR LAWRENCE RULED OUT FRIDAY!! KIRK COUSINS IN THE LINEUP!! 20.15 A GAME!! SUNDAY NIGHT!! IN MINNESOTA!! WITH JUSTIN JEFFERSON!! jmello16 I'M PROUD OF YOU!! I'M ALSO MAD IT TOOK THIS LONG!!",
-    "18.6 TO 7.9!! 73 PERCENT TO 60!! THIS IS A QUARTERFINAL NOW!! jrsmith1391 STILL LEADS 31.08 TO 15.60!! D'ANDRE SWIFT TONIGHT IN BUFFALO!! THEN HOCKENSON AND COUSINS IN THE SAME GAME SUNDAY NIGHT!! THAT'S CINEMA!!",
-    "AND Bill_Buttlicker!! SAMAJE PERINE DID NOT PRACTICE FRIDAY!! QUESTIONABLE!! STILL IN YOUR LINEUP!! PARKER WASHINGTON STILL ON YOUR BENCH!! jmello16 FIXED HIS!! WHAT'S YOUR EXCUSE!!"
+    "DJ MOORE!! SIX CATCHES!! 113 YARDS!! TWO TOUCHDOWNS!! A GUY WHO AVERAGES 8.86!! IN A QUARTERFINAL!! BTaylor1 I DON'T KNOW WHAT YOU SACRIFICED BUT IT WORKED!!",
+    "The Champ WAS FAVORED BY 6.8 YESTERDAY!! NOW IT'S Kraft for Cash BY 12.6!! 66 PERCENT!! AND JUSTIN HERBERT'S 27.44 IS STILL ON THE BENCH!! ANTHONY RICHARDSON SR. IS STILL STARTING!! THEY'RE WINNING WITH ONE HAND TIED BEHIND THEIR BACK AND THEY TIED IT THEMSELVES!!",
+    "BUT TJohn91 HAS WON THIS THING TWICE!! BURROW IS GOOD TO GO!! NINE GUYS LEFT TO PLAY!! IF YOU COUNT OUT The Champ YOU DESERVE WHAT HAPPENS TONIGHT!!"
    ]
   },
   {
-   "id": "tre-w15sat",
+   "id": "tre-w15sun",
    "by": "tre",
    "kicker": "Column",
-   "title": "jmello16 made the call. Now the hard part.",
-   "dek": "Richard \"Dick\" Gozinya on the Cousins swap, and what Jefferson’s Reserve still needs Sunday night.",
+   "title": "Two weeks, two wrong quarterbacks, and jrsmith1391 is still winning",
+   "dek": "Richard \"Dick\" Gozinya on the luckiest lineup in the bracket.",
    "body": [
-    "Good. That's all I've got on the swap. Your quarterback gets ruled out, you play the healthy one. jmello16 did it. Credit where it's due, even if it came Friday night instead of Tuesday.",
-    "Now look at the scoreboard. Down 15.48, Mike Evans done for the week, and the whole comeback runs through Sunday night in Minnesota. Cousins and Justin Jefferson have to win that game for you. That's two guys carrying a team. I've been on those teams. You don't sleep.",
-    "jrsmith1391, you're still the favorite. Swift tonight, then a full Sunday. Don't count the 31.08 as a win. It's a lead. Leads get taken.",
-    "And Bill_Buttlicker. Your back didn't practice Friday. You have a healthy receiver on the bench averaging 10.69. I don't care if it's the consolation bracket. You play the guys who are going to play."
+    "Week 14, jrsmith1391 started Joe Milton III over Baker Mayfield. Milton 1.96, Mayfield 36.24. Week 15, he flipped it. Milton 27.3 on the bench. That's not a hunch. That's a man playing defense against himself.",
+    "And he's up 47.08 to 15.60 anyway, because Brock Purdy threw three touchdowns Thursday and D'Andre Swift found the end zone Saturday. Good teams survive their coach. Catfan94’s Farm Team is 11-3 and the coach is the weak spot.",
+    "jmello16, you're down 31.48 with Kirk Cousins, Justin Jefferson, C.J. Stroud, Chris Olave and four more to play. That's 9.5 points of work. Stop watching the projection and start watching the film. Sunday night in Minnesota, it's on Cousins."
    ]
   },
   {
-   "id": "dale-w15sat",
+   "id": "dale-w15sun",
    "by": "dale",
-   "kicker": "Strategy",
-   "title": "5 Saturday-night lineup tips from Holden McGroin",
-   "dek": "He once started a punter at quarterback 'for the element of surprise.' He's 0‑92.",
+   "kicker": "Advice",
+   "title": "6 Sunday lineup moves from Holden McGroin",
+   "dek": "Holden McGroin has reviewed your lineups and is confident about all of them.",
    "body": [
-    "1. jmello16, now that Kirk Cousins is in, put Trevor Lawrence back in over C.J. Stroud. A ruled-out player can't score negative points, so zero is technically safe. (Zero is the worst number. Leave it alone.)",
-    "2. paknight12, you have four starters tonight. Bench all of them so they're rested for Sunday. (The games are tonight. Those are the games.)",
-    "3. BTaylor1, DJ Moore plays tonight in Buffalo. If he scores 27.44, Justin Herbert's bench points cancel out. That's the transitive property. (It isn't. Nothing cancels out.)",
-    "4. Bill_Buttlicker, Samaje Perine didn't practice Friday, which means he's fresher than anyone on Sunday. Start him over everybody. (Please put Parker Washington in.)",
-    "5. Br0phy, Deebo Samuel Sr. already played, so his 8.0 is locked in. Lock everyone else in too by not playing them. (That's how you got 1‑13.)"
+    "1. jrsmith1391, Joe Milton III scored 27.3 on your bench. Put him in now. Retroactive starts are a real thing if you email the commissioners in all caps.",
+    "2. BTaylor1, you're up 28.30 to 0.00. Bench everybody else. You can't lose points you don't score.",
+    "3. TJohn91, you need 12.6. Start Jared Goff at kicker. This league doesn't have kickers. That's exactly why nobody will see it coming.",
+    "4. Bill_Buttlicker, Parker Washington averages 10.69 and Konata Mumpfield averages 4.25. Keep Mumpfield. Loyalty is a stat.",
+    "5. Br0phy, Emari Demercado is at 0.71 a game. That's due for regression to the mean. The mean is 1.",
+    "6. TheMoneyTeam2302, you scored 79.54 on a bye. Request a second bye. You're undefeated in those."
    ]
   },
   {
-   "id": "gary-w15fri",
+   "id": "gary-w15sun",
    "by": "gary",
    "kicker": "Analytics",
-   "title": "The Bench Efficiency Ratio says Kraft for Cash is the best team in the playoffs",
-   "dek": "Ivana Humpalot divided bench points by starting points. Nobody asked her to. The results are, she insists, 'actionable.'",
+   "title": "The Rest Index: byes are the best strategy in fantasy football",
+   "dek": "Ivana Humpalot has crunched the Saturday numbers, and the numbers are tired.",
    "body": [
-    "Thursday night, Kraft for Cash scored 27.44 on the bench and 0.00 in the lineup. That's a Bench Efficiency Ratio of infinity. I've never seen infinity before. I put it in a cell and Excel turned red. That means it's good.",
-    "Catfan94’s Farm Team: 31.08 starting, 1.4 on the bench (Keaton Mitchell). Ratio 0.045. Extremely inefficient bench. Some would call that 'setting the right lineup.' I call it a lack of ambition.",
-    "Hold My DK scored 44.0 on a bye: McCaffrey 29.2, Kittle 14.8. My model counts bye-week points as 'stored energy' and adds them to next week at a 3-to-1 rate. So Hold My DK will score 132.0 extra points in the semifinal. I've already told TheMoneyTeam2302. He said 'that's not how it works.' He's not an analyst.",
-    "StrngeJhnsonHurtsmyBoutte projects to 70.26 with Parker Washington (10.7) on the bench. If you add him in, you get 80.96. If you take Konata Mumpfield out, you also get... a better team. My spreadsheet says it's 'too easy' and marked it as an error."
+    "The eight teams with games this week average 24.98 so far. The two teams on first-round byes average 72.44. That's a 190 percent rest advantage, and I've never seen a cleaner signal in my life.",
+    "My model says the optimal playoff strategy is to never play a game. Hold My DK scored 79.54 bye-week points, which on my sheet makes TheMoneyTeam2302 the 2026 champion, pending one formality.",
+    "Counterpoint, for balance: DJ Moore averages 8.86 and scored 28.3, which is 3.19 times his average, which is exactly how many times I've told BTaylor1 to trade him. Correlation is causation if you believe in it hard enough."
    ]
   }
  ],
@@ -1092,17 +1081,17 @@
   {
    "p": "Justin Herbert",
    "team": "Kraft for Cash",
-   "t": "Scored 27.44 on the bench Thursday after 43.08 as a starter in Week 14. BTaylor1 starts Anthony Richardson Sr., who averages 3.63."
+   "t": "Scored 27.44 on the bench Thursday after 43.08 as a starter in Week 14. Anthony Richardson Sr. (3.63 a game) still has the superflex spot."
+  },
+  {
+   "p": "Joe Milton III",
+   "team": "Catfan94’s Farm Team",
+   "t": "Started in Week 14 and scored 1.96. Benched in Week 15 and scored 27.3. Would like to be on a team that guesses right once."
   },
   {
    "p": "Parker Washington",
    "team": "StrngeJhnsonHurtsmyBoutte",
-   "t": "Averages 10.69 and is on my bench again this week while Konata Mumpfield (4.25) starts. Fifth straight edition. I'd want out too."
-  },
-  {
-   "p": "Spencer Rattler",
-   "team": "OBJAY",
-   "t": "Scored 34.88 on the bench in Week 14 and sits again behind Geno Smith (15.92 a game)."
+   "t": "Averages 10.69, no injury designation, and is on my bench again while Konata Mumpfield (4.25) starts. Sixth straight edition. I'd want out too."
   },
   {
    "p": "Jared Goff",
@@ -1110,14 +1099,14 @@
    "t": "Averages 21.15 and scored 30.84 in Week 14. Benched for the quarterfinal behind Matthew Stafford (15.82)."
   },
   {
-   "p": "Tre Tucker",
-   "team": "Dude, Your Getting a Dell",
-   "t": "Averages 9.45 and is on the bench while Emari Demercado (0.71 a game) starts at running back."
+   "p": "Spencer Rattler",
+   "team": "OBJAY",
+   "t": "Scored 34.88 on the bench in Week 14 and sits again behind Geno Smith (15.92 a game)."
   },
   {
-   "p": "Raheim Sanders",
-   "team": "Catfan94’s Farm Team",
-   "t": "Scored 25.7 on the bench in Week 14 and is still on the bench for the quarterfinal."
+   "p": "Tre Tucker",
+   "team": "Dude, Your Getting a Dell",
+   "t": "Averages 9.45 and sits for an elimination game while Emari Demercado (0.71 a game) starts at running back."
   }
  ],
  "history": {
