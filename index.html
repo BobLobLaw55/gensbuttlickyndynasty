@@ -549,7 +549,7 @@ main{padding-top:10px}
 .sheet a:hover,.sheet a:focus-visible{background:var(--felt);outline:none;box-shadow:3px 3px 0 var(--trim)}
 .sheet a[aria-current="page"]{background:var(--wool);color:var(--felt)}
 .sheet a[aria-current="page"]::after{color:var(--trim)}
-.sheet li:last-child:nth-child(odd){grid-column:1/-1}
+.sheet li:last-child:nth-child(even){grid-column:1/-1}
 /* footer, sources, share */
 .sources{text-align:center}
 .sources a,.srclist a{color:var(--red);font-weight:700}
@@ -593,10 +593,98 @@ footer .ftinfo{padding-bottom:0}
 .rd:not(:last-child) .mu::after{display:none}
 }
 @media(max-width:560px){.rd-b,.also,.brgames{grid-template-columns:minmax(0,1fr)}}
-.page{overflow-wrap:break-word}.line .match,.list li,.sec-head{min-width:0;overflow-wrap:anywhere}
-@media(max-width:640px){.line{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 6px}.line .match{grid-column:1/-1}}
-.line .match p span{display:inline;font-size:inherit}.line .match p .tmn{color:var(--team)}.line .match p .mgr{color:var(--red)}
+.page{overflow-wrap:break-word}.list li,.sec-head{min-width:0;overflow-wrap:anywhere}
 @media(min-width:901px){.brk .bt2{font-size:12.5px;gap:6px;padding:8px 7px}.brk .bt2 .pct{font-size:11px}}
+/* Ship Shit: title odds */
+.pe{margin-top:22px;padding:20px 20px 14px;border-radius:12px;background:var(--wool);color:var(--felt);box-shadow:inset 0 0 0 4px var(--trim),inset 0 0 0 8px var(--wool),inset 0 0 0 9px rgba(242,230,201,.4)}
+.pe-k{margin:0;font:400 clamp(38px,11vw,64px)/1 var(--display);text-transform:uppercase;color:var(--felt);text-shadow:2px 2px 0 var(--wool-dk),4px 4px 0 var(--trim)}
+.pe .dek{margin:14px 0 6px;color:var(--trim);font-size:16px}
+.to-r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:end;padding:9px 0;color:inherit;text-decoration:none}
+.to-r b,.to-r small{display:block}.to-r .to-t b{font-size:17px;line-height:1.2;overflow-wrap:anywhere}.to-r small{font-size:13px;color:#E9CFA0}
+.to-r:hover .to-t b{text-decoration:underline}
+.to-n{font:700 22px/1 var(--mono);color:var(--trim)}
+.to-b{grid-column:1/-1;height:8px;border-radius:4px;background:var(--wool-dk);overflow:hidden}.to-b i{display:block;height:100%;background:var(--trim)}
+/* Where Are They Now */
+.wns{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px}
+.wn{display:flex;flex-direction:column;padding:14px 16px 16px;min-width:0;text-decoration:none;color:var(--fg);background:var(--felt);border:2px solid var(--wool);border-radius:6px;box-shadow:4px 4px 0 var(--trim)}
+.wn:hover h3,.wn:focus-visible h3{color:var(--red)}.wn:focus-visible{outline:3px solid var(--wool);outline-offset:3px}
+.wn-l{font:800 11px/1.3 "Archivo Narrow",var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.wn-s{margin:2px 0 10px;padding-bottom:10px;border-bottom:2px dashed #B8A88A;font-size:14px;line-height:1.45;color:var(--soft)}
+.wn h3{margin:0 0 12px;font-size:19px;line-height:1.2}
+.wn-o{margin-top:auto;font-size:14px;font-weight:700;color:var(--team);overflow-wrap:anywhere}
+.wn-page{max-width:760px;margin-inline:auto}.wn-page h1{font-size:clamp(26px,4.4vw,40px)}
+.rap{margin:0 0 22px;padding:4px 18px;background:var(--felt);border:2px solid var(--wool);border-radius:6px}
+.rap div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:2px 14px;padding:10px 0;border-top:1px dashed #B8A88A}
+.rap div:first-child{border-top:0}.rap dt{font-weight:800;font-size:13px;color:var(--red)}.rap dd{margin:0;font-size:15px;overflow-wrap:anywhere}
+.wn-next{display:block;margin-top:22px;padding:16px 18px;border-radius:6px;background:var(--wool);color:var(--felt);text-decoration:none;box-shadow:4px 4px 0 var(--trim)}
+.wn-next+.sharebtn{margin-top:18px}
+.wn-next small{display:block;font-weight:700;color:var(--trim)}.wn-next b{font:400 19px/1.2 var(--display)}
+@media(max-width:560px){.rap div{grid-template-columns:1fr}}
+/* games */
+.gms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.gmc{display:block;padding:18px;border:2px solid var(--wool);border-radius:6px;background:var(--panel);color:var(--fg);text-decoration:none;box-shadow:4px 4px 0 var(--trim)}
+.gmc:hover,.gmc:focus-visible{background:var(--felt);outline:none}
+.gmc h3{margin:12px 0 4px;font-size:23px}.gmc p{margin:0;color:var(--soft)}
+.gm-art{display:flex;gap:6px;align-items:center;height:40px}
+.gm-art b{font:400 32px/1 var(--display);color:var(--wool);width:34px;text-align:center}.gm-art b:nth-child(2){color:var(--gold)}
+.gm-art i{width:34px;height:34px;border-radius:50%;background:var(--trim)}.gm-art i.y{background:var(--wool)}
+.gm-art s{width:28px;height:28px;background:var(--trim)}.gm-art s:nth-child(3){background:var(--wool)}.gm-art s~b{color:var(--green)}
+.gm-tease{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:16px 0 4px;padding:12px 16px;border-radius:6px;background:var(--trim);border:2px solid var(--wool);color:var(--wool-dk);text-decoration:none;font-size:16px;line-height:1.35}
+.gm-tease em{flex:none;font-style:normal;font-weight:800;padding:10px 18px;border-radius:99px;background:var(--wool);color:var(--felt)}
+.gm{max-width:440px;margin-inline:auto;padding-top:14px}
+.gm h1{margin-bottom:4px}
+.gm-say{min-height:3.1em;margin:0 0 8px;font-size:17px;line-height:1.5;color:var(--red);font-weight:600}
+.gm-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}
+.gm-btn{min-height:46px;padding:10px 22px;border:0;border-radius:99px;background:var(--wool);color:var(--felt);font:800 15px var(--body);cursor:pointer}
+.gm-btn:focus-visible,.pad button:focus-visible{outline:3px solid var(--trim);outline-offset:2px}
+.gm-rec{color:var(--soft);font-weight:700}
+.ttt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ttt button{aspect-ratio:1;border:0;border-radius:8px;background:var(--wool);color:var(--trim);font:400 60px/1 var(--display);cursor:pointer;padding:0}
+.ttt button:hover:empty{background:var(--wood2)}.ttt .o{color:var(--felt)}.ttt .hit{background:var(--trim);color:var(--wool-dk)}
+.ttt button:focus-visible,.c4 button:focus-visible{outline:3px solid var(--trim);outline-offset:-3px}
+.c4{display:grid;grid-template-columns:repeat(7,1fr);padding:6px;border-radius:12px;background:var(--wool);border:3px solid var(--trim)}
+.c4 button{display:grid;gap:6px;padding:3px;border:0;border-radius:8px;background:none;cursor:pointer}
+.c4 button:hover{background:var(--wood2)}
+.c4 i{display:block;aspect-ratio:1;border-radius:50%;background:#2A0A10}
+.c4 .you{background:var(--trim)}.c4 .cpu{background:var(--felt)}
+.c4 .hit{box-shadow:0 0 0 3px #fff}
+.c4 .new{animation:dropin .25s ease-in}.c4 .flip{animation:flip .5s 2}
+@keyframes dropin{from{transform:translateY(-160%)}}
+@keyframes flip{50%{transform:scaleX(0);background:var(--trim)}}
+.snk{display:block;width:min(100%,46vh);margin-inline:auto;height:auto;border-radius:8px;border:3px solid var(--trim);touch-action:none}
+.snk-n{margin:8px 0;text-align:center;font-weight:700;color:var(--soft)}
+.pad{display:grid;grid-template-columns:repeat(3,64px);justify-content:center;gap:6px}
+.pad button{height:52px;border:2px solid var(--trim);border-radius:10px;background:var(--wool);color:var(--felt);font-size:19px;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.pad button:active{background:var(--red)}
+.pad button:nth-child(1){grid-column:2}.pad button:nth-child(2){grid-column:1;grid-row:2}.pad button:nth-child(3){grid-column:3;grid-row:2}.pad button:nth-child(4){grid-column:2;grid-row:2}
+/* fake ads: the back page of a game-day program */
+.ad{position:relative;overflow:hidden;display:grid;grid-template-columns:96px minmax(0,1fr);gap:6px 18px;align-items:center;width:100%;margin:22px 0;padding:32px 18px 18px;border:2px solid var(--wool);border-radius:6px;text-align:left;cursor:pointer;font:500 15px/1.4 var(--body);background:var(--felt);color:var(--fg)}
+.ad:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.ad-tag{position:absolute;top:8px;left:18px;font-size:11px;opacity:.8}
+.ad-art svg{display:block;width:100%;height:auto;transition:transform .2s}.ad:hover .ad-art svg{transform:rotate(-5deg)}
+.ad-tx{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+.ad b{font-size:22px;line-height:1.15;font-weight:800}
+.ad-br{font:400 20px/1.1 var(--display);color:var(--red)}
+.ad-cta{margin-top:4px;padding:10px 18px;border-radius:4px;font-weight:800;background:var(--wool);color:var(--felt)}
+.ad-lube,.ad-candle,.ad-loan,.ad-therapy{background:var(--wool);color:var(--felt);box-shadow:inset 0 0 0 3px var(--trim)}
+.ad-lube .ad-br,.ad-candle .ad-br,.ad-loan .ad-br,.ad-therapy .ad-br{color:var(--trim)}
+.ad-lube .ad-cta,.ad-candle .ad-cta,.ad-loan .ad-cta,.ad-therapy .ad-cta{background:var(--trim);color:var(--wool-dk)}
+.ad-polish,.ad-ice,.ad-book{background:var(--trim);color:var(--wool-dk)}.ad-polish .ad-br,.ad-ice .ad-br,.ad-book .ad-br{color:var(--wool)}
+.ad-advice{background:#FFE600;color:#111;border:5px dashed var(--red)}.ad-advice b{color:var(--red);font-size:26px;text-transform:uppercase}.ad-advice .ad-br{color:#111}.ad-advice .ad-cta{background:var(--red);color:#fff;font-size:17px;animation:adpulse 1.1s infinite}
+@keyframes adpulse{50%{transform:scale(1.06)}}
+@media(min-width:760px){.ad{max-width:720px;margin-inline:auto;grid-template-columns:120px minmax(0,1fr);gap:6px 28px;padding:34px 28px 24px}.ad b{font-size:26px}}
+.adlg{border:0;padding:0;width:min(420px,calc(100% - 32px));border-radius:10px;background:var(--panel);color:var(--fg);cursor:pointer;box-shadow:0 0 0 4px var(--trim)}
+.adlg::backdrop{background:rgba(36,25,27,.75)}
+.adlg-in{display:grid;gap:24px;justify-items:center;align-content:center;padding:36px 24px 26px;text-align:center}
+.adlg p{margin:0;font:700 23px/1.25 var(--body);text-wrap:balance}
+.adlg button{min-height:46px;padding:10px 24px;border:0;border-radius:99px;background:var(--wool);color:var(--felt);font:800 15px var(--body);cursor:pointer}
+.adlg.diss{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;border-radius:0;box-shadow:none}
+.adlg.diss .adlg-in{min-height:100vh;min-height:100dvh}
+.adlg.diss p{font-size:clamp(52px,15vw,130px);font-weight:400;line-height:1.08;overflow-wrap:break-word;max-width:100%}
+.adlg.diss p.wide{font-size:clamp(28px,8.5vw,84px);line-height:1.3}
+@media(prefers-reduced-motion:reduce){.ad-advice .ad-cta,.c4 .new,.c4 .flip{animation:none}.ad-art svg{transition:none}}
+.sheet li.wide{grid-column:1/-1}.sheet li.wide a{background:var(--trim)}
+.tab{font-size:10.5px;text-align:center}
 /* tables stack into cards on phones */
 @media(max-width:640px){
 .page .scroll{overflow:visible}
@@ -640,13 +728,13 @@ footer .ftinfo{padding-bottom:0}
     <nav id="nav" aria-label="Pages">
       <div class="navbar">
         <a href="#home">Front Page</a>
-        <a href="#bracket">Bracket</a>
+        <a href="#bracket">Ship Shit</a>
+        <a href="#where">Where Are They Now</a>
+        <a href="#games">Easy Games</a>
         <a href="#recap">Recap</a>
         <a href="#rankings">Rankings &amp; Teams</a>
         <a href="#opinion">The Desk</a>
-        <a href="#trades">Trade Desk</a>
         <a href="#deals">Trade History</a>
-        <a href="#lines">Sportsbook</a>
         <a href="#hof">Hall of Fame</a>
         <a href="#rip">R.I.P.</a>
         <a href="#constitution">Constitution</a>
@@ -668,10 +756,8 @@ footer .ftinfo{padding-bottom:0}
   <section class="page" id="p-teams" hidden></section>
   <section class="page" id="p-team" hidden></section>
   <section class="page" id="p-rumors" hidden></section>
-  <section class="page" id="p-trades" hidden></section>
   <section class="page" id="p-deals" hidden></section>
   <section class="page" id="p-history" hidden></section>
-  <section class="page" id="p-lines" hidden></section>
   <section class="page" id="p-story" hidden></section>
   <section class="page" id="p-opinion" hidden></section>
   <section class="page" id="p-col" hidden></section>
@@ -682,11 +768,16 @@ footer .ftinfo{padding-bottom:0}
   <section class="page" id="p-dynasty" hidden></section>
   <section class="page" id="p-constitution" hidden></section>
   <section class="page" id="p-bracket" hidden></section>
+  <section class="page" id="p-where" hidden></section>
+  <section class="page" id="p-games" hidden></section>
   <section class="page" id="p-sources" hidden></section>
 </main>
 
-<footer><div class="wrap"><span>Bullshittin' with Buttlicker · Gentleman's Dynasty on Sleeper</span><span>Rumors are made up. Stats are real. Lines are for entertainment.</span></div></footer>
+<footer><div class="wrap"><span>Bullshittin' with Buttlicker · Gentleman's Dynasty on Sleeper</span><span>Rumors and ads are made up. Stats are real.</span></div></footer>
 
+<script src="where.js"></script>
+<script src="games.js"></script>
+<script src="ads.js"></script>
 <script>
 (function(){
   var D=null;
@@ -724,13 +815,13 @@ footer .ftinfo{padding-bottom:0}
   function frame(c){var w=who(c.by);return '<a class="frame" href="#col-'+c.id+'">'+(w.img?'<img src="'+esc(w.img)+'" alt="" width="96" height="96">':'')+'<span class="plaque">'+esc(w.name)+'</span><span class="role">'+esc(w.role)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.dek)+'</p><span class="more">Read the column →</span></a>';}
   function board(){
     var L=D.lines||[]; if(!L.length) return "";
-    return L.map(function(l){var p=l.prob!=null?l.prob:50;return '<div class="mini"><div><b>'+tlink(l.fav)+'</b><span>vs. '+tlink(l.dog)+'</span></div><div class="pr">'+esc(l.spread)+'<small>'+p+'%</small></div><div class="odds"><i style="width:'+p+'%"></i></div></div>';}).join("")+'<a class="more" href="#lines" style="margin-top:10px">Full board →</a>';
+    return L.map(function(l){var p=l.prob!=null?l.prob:50;return '<div class="mini"><div><b>'+tlink(l.fav)+'</b><span>vs. '+tlink(l.dog)+'</span></div><div class="pr">'+esc(l.spread)+'<small>'+p+'%</small></div><div class="odds"><i style="width:'+p+'%"></i></div></div>';}).join("");
   }
   function home(){
     var s=D.stories, lead=s[0];
     var h='<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+esc(lead.title)+'</h1><p class="dek">'+esc(lead.dek)+'</p><a class="more" href="#story-'+lead.id+'">Read the full story →</a></article>';
     h+='<aside class="rail"><div class="rt">More top stories</div>'+s.slice(1).map(function(x){return '<a href="#story-'+x.id+'"><div><div class="kicker">'+esc(x.kicker)+'</div><h3>'+esc(x.title)+'</h3></div><span class="arw" aria-hidden="true">→</span></a>';}).join("")+'</aside></div>';
-    h+='<div id="brTease"></div>'+payBox();
+    h=(window.FPGames?FPGames.tease():'')+h+'<div id="brTease"></div>'+payBox();
     var P=shows(); if(P.length) h+='<div class="sec">'+head("The Weekly Report","This week's three games · Week "+D.week)+'<div class="posters">'+P.map(poster).join("")+'</div></div>';
     h+='<div class="sec">'+head("Off the Wire","Bulletins from the press box")+'<div class="bulletins">'+D.wire.map(function(w){return '<div class="bul"><div class="bh"><a href="'+esc(w.url)+'" target="_blank" rel="noopener">'+esc(w.src)+'</a></div>'+(w.h?'<h3>'+esc(w.h)+'</h3>':'')+'<p>'+esc(w.t)+'</p></div>';}).join("")+'</div></div>';
     if(D.columns&&D.columns.length) h+='<div class="sec">'+head("From the Desk","Opinion & the rumor mill",["The Desk","#opinion"])+'<div class="wall">'+D.columns.map(frame).join("")+'</div></div>';
@@ -780,24 +871,12 @@ footer .ftinfo{padding-bottom:0}
     ((D.exits&&D.exits.length)?'<div class="sec">'+head("Locker Room Report","Players who want out. Bad culture, worse management.")+'<div class="exits">'+D.exits.map(function(x){return '<div class="exit"><b>'+esc(x.p)+'</b><span class="tm">Wants out of '+tlink(x.team)+'</span><p>'+esc(x.t)+'</p></div>';}).join("")+'</div><p class="disclaim">Completely made up. These players have no idea who you are.</p></div>':'')+
     '<div class="sec">'+head("Hot Seat","Who needs to start trying, and who can go fuck themselves.")+'<div class="seat"><div class="list try"><h3>Start Trying</h3><ol>'+D.hotseat.trying.map(function(x){return '<li><b>'+tlink(x[0])+'</b><span>'+esc(x[1])+'</span></li>';}).join("")+'</ol></div><div class="list hot"><h3>Go Fuck Yourself</h3><ol>'+D.hotseat.gfy.map(function(x){return '<li><b>'+tlink(x[0])+'</b><span>'+esc(x[1])+'</span></li>';}).join("")+'</ol></div></div></div>';
   }
-  function trades(){
-    var card=function(d){
-      var side=function(team,gets){return '<div class="s"><div class="team">'+tlink(team)+'</div><div class="rcv">Receives</div><ul class="gets">'+gets.map(function(g){return '<li>'+esc(g)+'</li>';}).join("")+'</ul></div>';};
-      return '<div class="deal'+(d.bad?' bad':'')+'"><div class="sides">'+side(d.a,d.aget||[d.ag])+'<div class="swap" aria-hidden="true">⇄</div>'+side(d.b,d.bget||[d.bg])+'</div><div class="why">'+esc(d.why)+' <span class="verdict">'+esc(d.tag)+'</span></div></div>';
-    };
-    var good=D.trades.filter(function(d){return !d.bad;}), bad=D.trades.filter(function(d){return d.bad;});
-    return '<div class="sec">'+head("Trade Desk","Deals that should happen. Nobody here will actually do them.")+'<div class="grid two">'+good.map(card).join("")+'</div></div>'+
-      (bad.length?'<div class="sec">'+head("Trades That Should Get You Removed From the League","Real players, real rosters, unreal stupidity. If you see one of these in your inbox, veto it.")+'<div class="grid two">'+bad.map(card).join("")+'</div></div>':'');
-  }
   function history(skip){
     var H=D.history; skip=skip||[];
     var h='<div class="sec">'+head("Champions","Every season of Gentleman's Dynasty.")+'<div class="scroll"><table class="t champs"><thead><tr><th>Season</th><th>Champion</th><th>Team</th><th>Runner-up</th><th>Third</th></tr></thead><tbody>'+H.champions.map(function(c){return '<tr><td class="num">'+esc(c[0])+'</td><td class="tm">'+esc(c[1])+'</td><td>'+esc(c[2]||"—")+'</td><td>'+esc(c[3])+'</td><td>'+esc(c[4])+'</td></tr>';}).join("")+'</tbody></table></div></div>';
     h+='<div class="sec">'+head("League History","Everything else worth remembering.")+'<div class="grid">'+H.facts.filter(function(f){return skip.indexOf(f[0])<0;}).map(function(f){return '<div class="item"><h3>'+esc(f[0])+'</h3><p>'+esc(f[1])+'</p></div>';}).join("")+'</div></div>';
     h+='<div class="sec">'+head("All-Time","Regular-season records, current managers.")+'<div class="scroll"><table class="t"><thead><tr><th>Manager</th><th>Record</th><th>Titles</th><th>Finals</th></tr></thead><tbody>'+H.alltime.map(function(a){return '<tr><td class="tm">'+esc(a[0])+'</td><td class="num">'+esc(a[1])+'</td><td class="num">'+esc(a[2])+'</td><td>'+esc(a[3])+'</td></tr>';}).join("")+'</tbody></table></div></div>';
     return h;
-  }
-  function lines(){
-    return '<div class="sec">'+head("The Betting Board · Week "+D.week,"Spreads built from season scoring averages, nudged for injuries and byes. Win % is the favorite's chance. For entertainment, obviously.")+D.lines.map(function(l){return '<div class="line"><div class="match"><b>'+tlink(l.fav)+'</b><span>vs. '+tlink(l.dog)+'</span><p>'+esc(l.note)+'</p></div><div class="mk"><small>Spread</small><b>'+esc(l.spread)+'</b></div><div class="mk"><small>Total</small><b>'+esc(l.total)+'</b></div>'+(l.prob!=null?'<div class="mk"><small>Win %</small><b>'+l.prob+'%</b></div>':'')+'</div>';}).join("")+'</div>';
   }
 
   var who=function(k){return (D.columnists||[]).filter(function(c){return c.key===k;})[0]||{name:"Staff",role:"",img:""};};
@@ -988,7 +1067,7 @@ footer .ftinfo{padding-bottom:0}
     var state=x[0], users={}, T={};
     x[1].forEach(function(u){users[u.user_id]=u;});
     x[2].slice().sort(function(a,b){var p=function(r){return (r.settings.fpts||0)+(r.settings.fpts_decimal||0)/100;};return b.settings.wins-a.settings.wins||p(b)-p(a);})
-      .forEach(function(r,i){var u=users[r.owner_id]||{};T[r.roster_id]={id:r.roster_id,seed:i+1,name:((u.metadata&&u.metadata.team_name)||u.display_name||("Team "+r.roster_id)).trim()};});
+      .forEach(function(r,i){var u=users[r.owner_id]||{};T[r.roster_id]={id:r.roster_id,seed:i+1,own:u.display_name||"",name:((u.metadata&&u.metadata.team_name)||u.display_name||("Team "+r.roster_id)).trim()};});
     var pts=[x[5],x[6],x[7]].map(function(m){var o={};(m||[]).forEach(function(r){o[r.roster_id]=r.points||0;});return o;});
     var over=function(r){return L.status==="complete"||+state.season>+L.season||(state.season_type==="regular"&&+state.week>start+r-1);};
     var run=function(raw){
@@ -1038,22 +1117,86 @@ footer .ftinfo{padding-bottom:0}
     return h;
   }
   function brFail(id){var b=document.getElementById(id);if(b) b.innerHTML='<p class="meta">Sleeper didn\'t answer. Refresh the page to try again.</p>';}
-  function bracket(){return '<div id="brBox"><div class="sec">'+head("The Bracket","Pulled live from Sleeper")+'<p class="meta">Pulling the bracket from Sleeper…</p></div></div>';}
+  function bracket(){return '<div id="brBox"><div class="sec">'+head("Ship Shit","Pulled live from Sleeper")+'<p class="meta">Pulling the bracket from Sleeper…</p></div></div>';}
   function fillBracket(){
     loadBracket().then(function(){
       var b=document.getElementById("brBox"); if(!b) return;
-      b.innerHTML='<div class="sec">'+head("The Bracket","Six teams, one trophy")+brTree(BR.win,["Quarterfinals","Semifinals","Championship"],"Champion",{3:"Third-place game",5:"Fifth-place game"})+
-        '<p class="brnote">Pulled live from Sleeper. The league re-seeds, so the top seed left plays the lowest seed left. Percentages are today\'s win odds from the Sportsbook; scores replace them once games start.</p></div>'+
+      b.innerHTML=shipOdds()+'<div class="sec">'+head("The Bracket","Six teams, one ship")+brTree(BR.win,["Quarterfinals","Semifinals","Championship"],"Champion",{3:"Third-place game",5:"Fifth-place game"})+
+        '<p class="brnote">Pulled live from Sleeper. The league re-seeds, so the top seed left plays the lowest seed left. Percentages are this week\'s win odds; scores replace them once games start.</p></div>'+
         '<div class="sec">'+head("Consolation Bracket","Winner gets the 1.01")+brTree(BR.lose,["First Round","Semifinals","Final"],"First pick",{3:"Ninth-place game",5:"Eleventh-place game"})+
-        '<p class="brnote">The pick goes to whoever owns that team\'s first-rounder, not always the team that wins it.</p></div>';
+        '<p class="brnote">The pick goes to whoever owns that team\'s first-rounder, not always the team that wins it.</p></div>'; ads(b,"bracket");
     }).catch(function(){brFail("brBox");});
+  }
+  function ads(el,view){if(window.BBAds){try{BBAds.place(el,view);}catch(e){}}}
+  /* title odds: this week's lines for games on the board, season scoring averages for a final that isn't set yet */
+  function brWin(m,t){
+    if(m.w!=null) return m.w===t?1:0;
+    var a=BR.T[t],b=BR.T[m.a===t?m.b:m.a]; return brProb(a.name,b.name);
+  }
+  function brProb(a,b){
+    var o=brOdds(a,b); if(o) return o[0]/100;
+    var avg=function(n){var r=D.standings.filter(function(x){return x[0]===n;})[0];return r?num(r[3])/r[2].split("-").reduce(function(s,x){return s+ +x;},0):115;};
+    var z=(avg(a)-avg(b))/31, t=1/(1+.2316419*Math.abs(z)), q=.3989423*Math.exp(-z*z/2)*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));
+    return z>0?1-q:q;
+  }
+  function titleOdds(){
+    var S=BR.win.filter(function(m){return m.r===2&&!m.p;}), F=BR.win.filter(function(m){return m.r===3&&m.p===1;})[0];
+    if(BR.week<BR.start||S.length!==2||S.some(function(m){return m.a==null||m.b==null;})) return [];
+    var out=[];
+    S.forEach(function(m,i){var o=S[1-i];[m.a,m.b].forEach(function(t){
+      var p=brWin(m,t); if(!p) return;
+      if(F&&F.w!=null) p=F.w===t?1:0; else p*=[o.a,o.b].reduce(function(s,x){return s+brWin(o,x)*brProb(BR.T[t].name,BR.T[x].name);},0);
+      if(p) out.push({t:BR.T[t],p:p});});});
+    return out.sort(function(a,b){return b.p-a.p;});
+  }
+  function shipOdds(){
+    var L=titleOdds(); if(!L.length) return "";
+    var won=L.length===1;
+    return '<div class="pe"><p class="pe-k">Ship Shit</p><p class="dek">'+(won?esc(L[0].t.name)+" won the ship. Everybody else can shut up.":L.length+" teams left. Here are the odds to win the ship.")+'</p>'+(won?'':L.map(function(x){var k=teamKey(x.t.name),n=Math.round(x.p*100);return '<a class="to-r" href="'+(k?'#team-'+k:'#rankings')+'"><span class="to-t"><b>'+esc(x.t.name)+'</b><small>'+esc(x.t.own)+'</small></span><b class="to-n">'+(n<1?"<1":n)+'%</b><span class="to-b"><i style="width:'+n+'%"></i></span></a>';}).join(""))+'</div>';
+  }
+
+  /* ---- Where Are They Now: where.js, one page per team that can't win the title anymore ---- */
+  function whereList(){
+    var alive={}, seed=function(u){for(var i=0;i<D.standings.length;i++) if(D.standings[i][1]===u) return i+1;return 99;};
+    D.standings.slice(0,6).forEach(function(r){alive[r[1]]=1;});
+    if(D.week<15) return [];
+    if(BR) BR.win.forEach(function(m){if(m.l!=null&&(!m.p||m.p===1)) delete alive[BR.T[m.l].own];});
+    return (window.BBWhere||[]).filter(function(x){return seed(x.own)<99&&!alive[x.own];});
+  }
+  function whereEnd(x){
+    if(x.ended) return x.ended;
+    var L=BR?BR.win.filter(function(m){return m.l!=null&&(!m.p||m.p===1)&&BR.T[m.l].own===x.own;})[0]:null;
+    return L?"Lost the "+["","quarterfinal","semifinal","championship"][L.r]+" to "+BR.T[L.w].name+" "+Math.max(L.pa,L.pb).toFixed(2)+" to "+Math.min(L.pa,L.pb).toFixed(2):"Out";
+  }
+  function whereNext(own){
+    if(!BR) return "";
+    var N=function(m,main){return main?["",main?"First round":"","Consolation semifinal","Consolation final"][m.r]:"";}, out="";
+    [[BR.win,{3:"Third-place game",5:"Fifth-place game"}],[BR.lose,{3:"Ninth-place game",5:"Eleventh-place game"}]].forEach(function(s,i){s[0].forEach(function(m){
+      if(out||m.w!=null||m.a==null||m.b==null) return; var a=BR.T[m.a],b=BR.T[m.b]; if(a.own!==own&&b.own!==own) return;
+      out=(s[1][m.p]||N(m,i===1)||"Playoff game")+", Week "+m.wk+", against "+(a.own===own?b:a).name;});});
+    return out||"Nothing. It's over.";
+  }
+  function whereCard(x){return '<a class="wn" href="#where-'+x.key+'"><span class="wn-l">Last seen</span><p class="wn-s">'+esc(x.seen)+'</p><h3>'+esc(x.title)+'</h3><span class="wn-o">'+esc(teamOf(x.own))+'</span></a>';}
+  function where(){return '<div id="whBox"><div class="sec">'+head("Where Are They Now?","Tracking them down")+'</div></div>';}
+  function fillWhere(k){
+    var draw=function(){
+      var b=document.getElementById("whBox"), pg=document.getElementById("p-where"); if(!b||pg.hidden) return;
+      var L=whereList(), i=-1; L.forEach(function(x,j){if(x.key===k) i=j;});
+      if(i<0) b.innerHTML='<div class="sec">'+head("Where Are They Now?",L.length?L.length+" teams can't win the ship anymore. We tracked them down.":"Everybody's still alive. Check back after Week 14.")+'<div class="wns">'+L.map(whereCard).join("")+'</div><p class="disclaim">None of this happened. The scores did, which is worse.</p></div>';
+      else {
+        var x=L[i], n=L[(i+1)%L.length];
+        b.innerHTML='<div class="sec wn-page"><a class="back" href="#where">← Everybody who\'s out</a><h1>'+esc(x.title)+'</h1><p class="dek">'+esc(x.tag)+'</p><dl class="rap">'+[["Subject",x.own+", "+teamOf(x.own)],["How it ended",whereEnd(x)],["Last seen",x.seen],["Now known for",x.known],["Still has to play",whereNext(x.own)],["Comeback odds",x.comeback]].filter(function(f){return f[1];}).map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>';}).join("")+'</dl><div class="prose">'+paras(x.body)+'</div><p class="disclaim">None of this happened. The scores did, which is worse.</p>'+(n!==x?'<a class="wn-next" href="#where-'+n.key+'"><small>Next one out the door</small><b>'+esc(n.title)+'</b></a>':'')+'</div>';
+      }
+      try{mark(b);}catch(e){} if(i>=0) addShare(b); ads(b,"where");
+    };
+    loadBracket().then(draw,draw);
   }
   function fillBrTease(){
     loadBracket().then(function(){
       var b=document.getElementById("brTease"); if(!b) return;
       var g=BR.win.filter(function(m){return (!m.p||m.p===1)&&m.a!=null&&m.b!=null;}), r=Math.max.apply(null,g.map(function(m){return m.r;}));
       g=g.filter(function(m){return m.r===r;}); if(!g.length||BR.week<BR.start) return;
-      b.innerHTML='<div class="sec">'+head(["","The Quarterfinals","The Semifinals","The Championship"][r],"Week "+g[0].wk,["Full bracket","#bracket"])+'<div class="brgames">'+g.map(brGame).join("")+'</div></div>';
+      b.innerHTML='<div class="sec">'+head("Ship Shit",["","The quarterfinals","The semifinals","The championship"][r]+" · Week "+g[0].wk,["Odds and brackets","#bracket"])+'<div class="brgames">'+g.map(brGame).join("")+'</div></div>';
     }).catch(function(){});
   }
 
@@ -1167,19 +1310,24 @@ footer .ftinfo{padding-bottom:0}
     document.getElementById("cxRes").addEventListener("click",function(e){var b=e.target.closest("[data-go]");if(b)cxJump(b.getAttribute("data-go"));});
     document.querySelectorAll(".cx-toc a").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();cxJump(a.getAttribute("data-jump"));});});
   }
-  var pages=["home","recap","rankings","teams","team","rumors","trades","deals","history","lines","story","opinion","col","payouts","hof","commish","rip","dynasty","constitution","bracket","sources"];
+  var pages=["home","recap","rankings","teams","team","rumors","deals","history","story","opinion","col","payouts","hof","commish","rip","dynasty","constitution","bracket","where","games","sources"];
   function route(){
     if(!D) return;
     var h=(location.hash||"#home").slice(1), view=h, arg=null;
     if(h.indexOf("team-")===0){view="team";arg=h.slice(5);}
     else if(h.indexOf("story-")===0){view="story";arg=h.slice(6);}
     else if(h.indexOf("col-")===0){view="col";arg=h.slice(4);}
+    else if(h.indexOf("where-")===0){view="where";arg=h.slice(6);}
+    else if(h.indexOf("games-")===0){view="games";arg=h.slice(6);}
     if(view==="history") view="hof";
+    if(view==="lines") view="bracket";
+    if(view==="trades") view="deals";
     if(pages.indexOf(view)<0) view="home";
-    var html={home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,trades:trades,deals:deals,history:history,lines:lines,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:commish,rip:ring,dynasty:dynasty,constitution:constitution,bracket:bracket,sources:srcPage}[view]();
-    pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){ el.innerHTML=html; if(p!=="constitution"){ try{ mark(el); }catch(e){} } if(p==="deals") loadDeals(); if(p==="constitution") initConst(); if(p==="bracket") fillBracket(); if(p==="home") fillBrTease(); if(p==="story"||p==="col") addShare(el); }});
+    var html={home:home,recap:recap,rankings:rankings,teams:teams,team:function(){return team(arg);},rumors:rumors,deals:deals,history:history,story:function(){return story(arg);},opinion:opinion,col:function(){return column(arg);},payouts:payouts,hof:hof,commish:commish,rip:ring,dynasty:dynasty,constitution:constitution,bracket:bracket,where:where,games:function(){return window.FPGames?FPGames.page(arg):home();},sources:srcPage}[view]();
+    pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){ el.innerHTML=html; if(p!=="constitution"){ try{ mark(el); }catch(e){} } if(p==="deals") loadDeals(); if(p==="constitution") initConst(); if(p==="bracket") fillBracket(); if(p==="where") fillWhere(arg); else if(!/^(bracket|games|constitution|sources)$/.test(p)) ads(el,p); if(p==="home") fillBrTease(); if(p==="story"||p==="col") addShare(el); }});
     var navKey=(view==="team"||view==="teams")?"rankings":view==="story"?"home":(view==="col"||view==="rumors")?"opinion":view;
     document.querySelectorAll("#nav a").forEach(function(a){if(a.getAttribute("href")==="#"+navKey) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");});
+    if(window.FPGames){if(view==="games"){if(arg&&document.getElementById("gm-board")) FPGames.start(arg);else FPGames.rec();}else FPGames.stop();}
     window.scrollTo(0,0);
   }
   function boot(data){
@@ -1212,15 +1360,15 @@ footer .ftinfo{padding-bottom:0}
 </script>
 <div class="tabbar" id="tabbar" role="navigation" aria-label="App tabs">
   <a class="tab" data-tab="home" href="#home"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></span><span>Home</span></a>
-  <a class="tab" data-tab="lines" href="#lines"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span>Sportsbook</span></a>
+  <a class="tab" data-tab="bracket" href="#bracket"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h5v5H3M3 14h5v5H3"/><path d="M8 7.5h3v9H8M11 12h4"/><path d="M15 9h6v6h-6z"/></svg></span><span>Ship Shit</span></a>
   <a class="tab" data-tab="rankings" href="#rankings"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span>Rankings</span></a>
-  <a class="tab" data-tab="bracket" href="#bracket"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h5v5H3M3 14h5v5H3"/><path d="M8 7.5h3v9H8M11 12h4"/><path d="M15 9h6v6h-6z"/></svg></span><span>Bracket</span></a>
-  <button class="tab" type="button" id="moreBtn" data-tab="more" aria-haspopup="dialog" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg></span><span>More</span></button>
+  <a class="tab" data-tab="where" href="#where"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.500 15.500 21 21"/><path d="M8.700 9a1.900 1.900 0 1 1 2.600 1.800c-.6.2-.8.6-.8 1.200M10.500 14h.01"/></svg></span><span>Where Are<br>They Now</span></a>
+  <button class="tab" type="button" id="moreBtn" data-tab="more" aria-haspopup="dialog" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span>Menu</span></button>
 </div>
 <div class="scrim" id="scrim" hidden></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="More pages" hidden>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
   <div class="grab" aria-hidden="true"></div>
-  <h2>More from Buttlicker</h2>
+  <h2>Menu</h2>
   <ul id="sheetList"></ul>
 </div>
 <script>
@@ -1228,13 +1376,15 @@ footer .ftinfo{padding-bottom:0}
 (function(){
   var $=function(id){return document.getElementById(id);};
   var sheet=$("sheet"),scrim=$("scrim"),btn=$("moreBtn"),list=$("sheetList"),tabs=[].slice.call(document.querySelectorAll("#tabbar .tab"));
-  var TABS=["home","lines","rankings","bracket"];
+  var TABS=["home","bracket","rankings","where"];
   function view(){
     var h=(location.hash||"#home").slice(1);
     if(!h||/^story-/.test(h)||h==="sources") return "home";
     if(/^team-/.test(h)||h==="teams") return "rankings";
     if(/^col-/.test(h)||h==="rumors") return "opinion";
-    return h==="history"?"hof":h;
+    if(/^where-/.test(h)) return "where";
+    if(/^games-/.test(h)) return "games";
+    return {history:"hof",lines:"bracket",trades:"deals"}[h]||h;
   }
   function sync(){
     var v=view(),links=[].slice.call(document.querySelectorAll("#nav a")).map(function(a){return a.getAttribute("href").slice(1);});
@@ -1246,7 +1396,7 @@ footer .ftinfo{padding-bottom:0}
     var v=view();list.innerHTML="";
     document.querySelectorAll("#nav a").forEach(function(a){
       var k=a.getAttribute("href").slice(1);if(TABS.indexOf(k)>=0) return;
-      var li=document.createElement("li"),x=document.createElement("a");x.href="#"+k;x.textContent=a.textContent;if(k===v)x.setAttribute("aria-current","page");li.appendChild(x);list.appendChild(li);
+      var li=document.createElement("li"),x=document.createElement("a");x.href="#"+k;x.textContent=a.textContent;if(k===v)x.setAttribute("aria-current","page");if(k==="games")li.className="wide";li.appendChild(x);list.appendChild(li);
     });
     sheet.hidden=scrim.hidden=false;btn.setAttribute("aria-expanded","true");var f=list.querySelector("a");if(f)f.focus();
   }
