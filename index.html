@@ -620,6 +620,22 @@ footer .ftinfo{padding-bottom:0}
 .wn-next+.sharebtn{margin-top:18px}
 .wn-next small{display:block;font-weight:700;color:var(--trim)}.wn-next b{font:400 19px/1.2 var(--display)}
 @media(max-width:560px){.rap div{grid-template-columns:1fr}}
+/* trade look back */
+#dlBack{margin-bottom:26px}
+.lb-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-bottom:12px}
+.lb-col{min-width:0;border:2px solid var(--wool);border-radius:6px;background:var(--panel);overflow:hidden;align-self:start}
+.lb-col h3{margin:0;padding:12px 16px;font-size:20px;text-transform:uppercase;background:var(--wool);color:var(--trim);border-bottom:4px solid var(--trim)}
+.lb-col.bad h3{color:var(--felt)}
+.lb-col ol{list-style:none;margin:0;padding:0}.lb-col>.meta{margin:0;padding:14px 16px}
+.lb{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:14px 16px;border-top:1px solid var(--line)}.lb:first-child{border-top:0}
+.lb-n{font:400 26px/1 var(--display);color:var(--red)}
+.lb-t{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:18px}.lb-t b{min-width:0;overflow-wrap:anywhere}
+.lb-t em{flex:none;font:700 18px/1 var(--mono);color:var(--green)}.lb-col.bad .lb-t em{color:var(--red)}
+.lb-d{font:700 11.5px/1.4 var(--mono);color:var(--dim);margin-bottom:8px}
+.lb-s{margin-top:8px;font-size:14px}.lb-h{display:flex;gap:4px;font-size:13px;color:var(--soft)}.lb-h>span:last-child{margin-left:auto;font:700 12.5px/1.6 var(--mono);color:var(--fg)}
+.lb-s ul{list-style:none;margin:0;padding:0}.lb-s li{display:flex;justify-content:space-between;gap:10px;padding:2px 0;border-top:1px dashed var(--line);color:var(--fg)}
+.lb-s li span{flex:none;font:700 12px/1.8 var(--mono);color:var(--dim)}
+@media(max-width:760px){.lb-wrap{grid-template-columns:minmax(0,1fr)}}
 /* games */
 .gms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
 .gmc{display:block;padding:18px;border:2px solid var(--wool);border-radius:6px;background:var(--panel);color:var(--fg);text-decoration:none;box-shadow:4px 4px 0 var(--trim)}
@@ -980,7 +996,7 @@ footer .ftinfo{padding-bottom:0}
       var users={};x[0].forEach(function(u){users[u.user_id]=u;});
       var own={};x[1].forEach(function(r){var u=users[r.owner_id]||{};own[r.roster_id]={u:u.display_name||("Team "+r.roster_id),team:((u.metadata&&u.metadata.team_name)||u.display_name||("Team "+r.roster_id)).trim()};});
       var tx=[];x[2].forEach(function(a){(a||[]).forEach(function(t){if(t.type==="trade"&&t.status==="complete") tx.push(t);});});
-      return {season:L.season,own:own,tx:tx};
+      return {season:L.season,id:L.league_id,own:own,tx:tx};
     });
   }
   function ord(n){return n+(["th","st","nd","rd"][(n%100-20)%10]||["th","st","nd","rd"][n%100]||"th");}
@@ -990,12 +1006,12 @@ footer .ftinfo{padding-bottom:0}
       if(seen[t.transaction_id]) return; seen[t.transaction_id]=1;
       var sides={};(t.roster_ids||[]).forEach(function(rid){var o=S.own[rid]||{u:"Team "+rid,team:"Team "+rid};sides[rid]={u:o.u,team:o.team,pl:[],pk:[],faab:0};});
       var side=function(rid){if(!sides[rid]){var o=S.own[rid]||{u:"Team "+rid,team:"Team "+rid};sides[rid]={u:o.u,team:o.team,pl:[],pk:[],faab:0};}return sides[rid];};
-      Object.keys(t.adds||{}).forEach(function(pid){var p=P[pid]||[pid,""];side(t.adds[pid]).pl.push(p);});
-      (t.draft_picks||[]).forEach(function(d){var orig=S.own[d.roster_id];side(d.owner_id).pk.push({y:d.season,r:d.round,via:d.roster_id===d.owner_id?"own":(orig?orig.u:"Team "+d.roster_id)});});
+      Object.keys(t.adds||{}).forEach(function(pid){var p=P[pid]||[pid,""];side(t.adds[pid]).pl.push([p[0],p[1],pid]);});
+      (t.draft_picks||[]).forEach(function(d){var orig=S.own[d.roster_id];side(d.owner_id).pk.push({y:d.season,r:d.round,o:d.roster_id,via:d.roster_id===d.owner_id?"own":(orig?orig.u:"Team "+d.roster_id)});});
       (t.waiver_budget||[]).forEach(function(w){side(w.receiver).faab+=w.amount||0;});
       var when=new Date(t.status_updated||t.created), y=+S.season;
       var off=when<new Date(y,8,1)||when>new Date(y+1,0,20);
-      out.push({s:S.season,wk:off?"Offseason":"Week "+t.leg,d:when,sides:Object.keys(sides).map(function(k){return sides[k];})});
+      out.push({s:S.season,from:!off?[y,t.leg]:when<new Date(y,8,1)?[y,1]:[y+1,1],wk:off?"Offseason":"Week "+t.leg,d:when,sides:Object.keys(sides).map(function(k){return sides[k];})});
     });});
     out.sort(function(a,b){return b.d-a.d;});
     return out;
@@ -1003,8 +1019,49 @@ footer .ftinfo{padding-bottom:0}
   function loadDeals(){
     var box=document.getElementById("dealsBox"); if(!box) return;
     if(DL){renderDeals();return;}
-    if(!DLP) DLP=Promise.all([chain(LEAGUE,[]).then(function(Ls){return Promise.all(Ls.map(season));}),playerMap()]).then(function(x){DL=buildDeals(x[0],x[1]);return DL;});
+    if(!DLP) DLP=Promise.all([chain(LEAGUE,[]).then(function(Ls){return Promise.all(Ls.map(season));}),playerMap()]).then(function(x){DL=buildDeals(x[0],x[1]);gradeDeals(x[0],x[1]);return DL;});
     DLP.then(renderDeals).catch(function(){DLP=null;var b=document.getElementById("dealsBox");if(b) b.innerHTML='<p class="meta">Sleeper didn\'t answer. Refresh the page to try again.</p>';});
+  }
+  /* Look back: every deal graded by the points each side's haul has scored in this league since the trade. Used picks count as the player drafted. */
+  var GR="";
+  function gradeDeals(seasons,P){
+    GR="wait";
+    var pts={}, drafted={}, jobs=[];
+    seasons.forEach(function(S){
+      for(var w=1;w<=17;w++) (function(w){jobs.push(getJ("league/"+S.id+"/matchups/"+w).then(function(M){(M||[]).forEach(function(m){var q=m.players_points||{};for(var id in q) if(q[id]) (pts[id]=pts[id]||[]).push([+S.season*100+w,q[id]]);});}));})(w);
+      jobs.push(getJ("league/"+S.id+"/drafts").then(function(ds){return Promise.all((ds||[]).filter(function(d){return d.status==="complete"&&d.settings.rounds<10;}).map(function(d){
+        return Promise.all([getJ("draft/"+d.draft_id),getJ("draft/"+d.draft_id+"/picks")]).then(function(x){var m=x[0].slot_to_roster_id||{};x[1].forEach(function(p){drafted[d.season+"-"+p.round+"-"+m[p.draft_slot]]=p.player_id;});});}));}));
+    });
+    Promise.all(jobs).then(function(){
+      DL.forEach(function(t){
+        var from=t.from[0]*100+t.from[1], score=function(id){return (pts[id]||[]).reduce(function(a,x){return x[0]>=from?a+x[1]:a;},0);};
+        t.g=t.sides.map(function(x){
+          var g={sum:0,open:0,got:x.pl.map(function(p){return [p[0],score(p[2])];})};
+          x.pk.forEach(function(p){var id=drafted[p.y+"-"+p.r+"-"+p.o], n=p.y+" "+ord(p.r);if(id) g.got.push([(P[id]?P[id][0]:"Player")+" ("+n+")",score(id)]);else{g.open++;g.got.push([n+"-round pick",null]);}});
+          g.got.forEach(function(a){g.sum+=a[1]||0;});g.got.sort(function(a,b){return (b[1]||0)-(a[1]||0);});
+          return g;});
+      });
+      GR="ok"; if(document.getElementById("dlBack")) renderDeals();
+    }).catch(function(){GR="fail"; if(document.getElementById("dlBack")) renderDeals();});
+  }
+  function lookBack(list,fm){
+    var wrap=function(x){return '<div id="dlBack">'+x+'</div>';};
+    if(GR==="wait") return wrap('<p class="meta">Grading every trade. Give it a second…</p>');
+    if(GR!=="ok") return wrap("");
+    /* a side that still has picks to use hasn't lost yet */
+    var R=list.filter(function(t){return t.g&&t.g.length===2;}).map(function(t){var w=t.g[0].sum>=t.g[1].sum?0:1;return {t:t,w:w,net:t.g[w].sum-t.g[1-w].sum};})
+      .filter(function(r){return r.net>=1&&!r.t.g[1-r.w].open;}).sort(function(a,b){return b.net-a.net;});
+    var best=[],worst=[];
+    if(fm) R.forEach(function(r){var L=r.t.sides[r.w].u===fm?best:worst;if(L.length<5) L.push(r);});
+    else R.slice(0,10).forEach(function(r,i){(i%2?worst:best).push(r);});
+    if(!best.length&&!worst.length) return wrap("");
+    var n1=function(v){return Math.round(v).toLocaleString("en-US");};
+    var side=function(r,i){var g=r.t.g[i];return '<div class="lb-s"><div class="lb-h"><b>'+esc(r.t.sides[i].u)+'</b> got<span>'+n1(g.sum)+' pts</span></div><ul>'+g.got.map(function(a){return '<li>'+esc(a[0])+'<span>'+(a[1]==null?"not used yet":n1(a[1]))+'</span></li>';}).join("")+'</ul></div>';};
+    var card=function(good){return function(r,k){var me=good?r.w:1-r.w;
+      return '<li class="lb"><span class="lb-n">'+(k+1)+'</span><div class="lb-b"><div class="lb-t"><b>'+esc(r.t.sides[me].u)+'</b><em>'+(good?"+":"−")+n1(r.net)+'</em></div><div class="lb-d">'+esc(r.t.wk)+' · '+r.t.d.toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})+'</div>'+side(r,me)+side(r,1-me)+'</div></li>';};};
+    var col=function(L,good,t){return '<div class="lb-col '+(good?"good":"bad")+'"><h3>'+t+'</h3>'+(L.length?'<ol>'+L.map(card(good)).join("")+'</ol>':'<p class="meta">'+(good?"No wins to show.":"No losses to show.")+'</p>')+'</div>';};
+    var f=fm?esc(fm)+"\u2019s ":"", nm=function(L,w){return (L.length===5?"Top 5 ":"")+w+(L.length===1?" Trade":" Trades");};
+    return wrap('<div class="lb-wrap">'+col(best,true,f+nm(best,"Best"))+col(worst,false,f+nm(worst,"Worst"))+'</div><p class="meta">Ranked by fantasy points each side\'s haul has scored in this league since the deal. A pick counts as the player drafted with it. Deals where the losing side still has picks to use aren\'t graded yet.'+(fm?"":" Every robbery has a victim, so each deal is only listed once.")+'</p><h3 class="dl-season">Every trade</h3>');
   }
   function renderDeals(){
     var box=document.getElementById("dealsBox"); if(!box||!DL) return;
@@ -1024,7 +1081,7 @@ footer .ftinfo{padding-bottom:0}
       var fp=top.filter(function(u){return u!==fm;})[0];
       if(fm&&fp) h+='<div><b>'+cnt[fp]+'</b><span>favorite partner: '+esc(fp)+'</span></div>';
       if(!fm&&tp[0]) h+='<div><b>'+pair[tp[0]]+'</b><span>busiest pair: '+esc(tp[0])+'</span></div>';
-      h+='</div>';
+      h+='</div>'+lookBack(list,fm);
     } else h+='<p class="meta">No trades match that filter.</p>';
     var last=null;
     list.slice(0,dlShow).forEach(function(t){
