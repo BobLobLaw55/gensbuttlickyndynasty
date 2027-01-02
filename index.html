@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+.histvid video{display:block;width:100%;max-width:860px;height:auto;aspect-ratio:16/9;margin:0 auto;background:#000;border:2px solid var(--ink-line);border-radius:10px}
 </style>
 <title>Bullshittin' with Buttlicker</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -818,9 +819,11 @@ footer .ftinfo{padding-bottom:0}
     var L=D.lines||[]; if(!L.length) return "";
     return L.map(function(l){var p=l.prob!=null?l.prob:50;return '<div class="mini"><div><b>'+tlink(l.fav)+'</b><span>vs. '+tlink(l.dog)+'</span></div><div class="pr">'+esc(l.spread)+'<small>'+p+'%</small></div><div class="odds"><i style="width:'+p+'%"></i></div></div>';}).join("");
   }
+  window.addEventListener("hashchange",function(){document.querySelectorAll(".histvid video").forEach(function(v){v.pause();});});
   function home(){
     var s=D.stories, lead=s[0];
-    var h='<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+esc(lead.title)+'</h1><p class="dek">'+esc(lead.dek)+'</p><a class="more" href="#story-'+lead.id+'">Read the full story →</a></article>';
+    var h='<div class="sec histvid">'+head("Welcome Detroit Andrew","Here\u2019s a history of the entire league I guess")+'<video controls playsinline preload="none" width="1280" height="720" poster="img/history-poster.jpg" aria-label="Cartoon: a history of the entire league"><source src="img/history.mp4" type="video/mp4"></video></div>';
+    h+='<div class="lead"><article class="hero"><div class="kicker">'+esc(lead.kicker)+'</div><h1>'+esc(lead.title)+'</h1><p class="dek">'+esc(lead.dek)+'</p><a class="more" href="#story-'+lead.id+'">Read the full story →</a></article>';
     h+='<aside class="rail"><div class="rt">More top stories</div>'+s.slice(1).map(function(x){return '<a href="#story-'+x.id+'"><div><div class="kicker">'+esc(x.kicker)+'</div><h3>'+esc(x.title)+'</h3></div><span class="arw" aria-hidden="true">→</span></a>';}).join("")+'</aside></div>';
     h=(window.FPGames?FPGames.tease():'')+h+'<div id="brTease"></div>'+payBox();
     var P=shows(); if(P.length) h+='<div class="sec">'+head("The Weekly Report","This week's three games · Week "+D.week)+'<div class="posters">'+P.map(poster).join("")+'</div></div>';
